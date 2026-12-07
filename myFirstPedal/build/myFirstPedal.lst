@@ -1,0 +1,3458 @@
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 1
+
+
+   1              		.cpu cortex-m7
+   2              		.arch armv7e-m
+   3              		.fpu fpv5-d16
+   4              		.eabi_attribute 28, 1
+   5              		.eabi_attribute 20, 1
+   6              		.eabi_attribute 21, 1
+   7              		.eabi_attribute 23, 3
+   8              		.eabi_attribute 24, 1
+   9              		.eabi_attribute 25, 1
+  10              		.eabi_attribute 26, 1
+  11              		.eabi_attribute 30, 2
+  12              		.eabi_attribute 34, 1
+  13              		.eabi_attribute 18, 4
+  14              		.file	"myFirstPedal.cpp"
+  15              		.text
+  16              	.Ltext0:
+  17              		.cfi_sections	.debug_frame
+  18              		.file 1 "myFirstPedal.cpp"
+  19              		.section	.text._ZN5daisy6SwitchD2Ev,"axG",%progbits,_ZN5daisy6SwitchD5Ev,comdat
+  20              		.align	1
+  21              		.p2align 2,,3
+  22              		.weak	_ZN5daisy6SwitchD2Ev
+  23              		.syntax unified
+  24              		.thumb
+  25              		.thumb_func
+  27              	_ZN5daisy6SwitchD2Ev:
+  28              	.LVL0:
+  29              	.LFB1427:
+  30              		.file 2 "../../libDaisy//src/hid/switch.h"
+   1:../../libDaisy//src/hid/switch.h **** #pragma once
+   2:../../libDaisy//src/hid/switch.h **** #ifndef DSY_SWITCH_H
+   3:../../libDaisy//src/hid/switch.h **** #define DSY_SWITCH_H
+   4:../../libDaisy//src/hid/switch.h **** #include "daisy_core.h"
+   5:../../libDaisy//src/hid/switch.h **** #include "per/gpio.h"
+   6:../../libDaisy//src/hid/switch.h **** #include "sys/system.h"
+   7:../../libDaisy//src/hid/switch.h **** 
+   8:../../libDaisy//src/hid/switch.h **** namespace daisy
+   9:../../libDaisy//src/hid/switch.h **** {
+  10:../../libDaisy//src/hid/switch.h **** /** 
+  11:../../libDaisy//src/hid/switch.h ****     Generic Class for handling momentary/latching switches \n 
+  12:../../libDaisy//src/hid/switch.h ****     Inspired/influenced by Mutable Instruments (pichenettes) Switch classes
+  13:../../libDaisy//src/hid/switch.h ****     @author Stephen Hensley
+  14:../../libDaisy//src/hid/switch.h ****     @date December 2019
+  15:../../libDaisy//src/hid/switch.h ****     @ingroup controls
+  16:../../libDaisy//src/hid/switch.h **** */
+  17:../../libDaisy//src/hid/switch.h **** class Switch
+  18:../../libDaisy//src/hid/switch.h **** {
+  19:../../libDaisy//src/hid/switch.h ****   public:
+  20:../../libDaisy//src/hid/switch.h ****     /** Specifies the expected behavior of the switch */
+  21:../../libDaisy//src/hid/switch.h ****     enum Type
+  22:../../libDaisy//src/hid/switch.h ****     {
+  23:../../libDaisy//src/hid/switch.h ****         TYPE_TOGGLE,    /**< & */
+  24:../../libDaisy//src/hid/switch.h ****         TYPE_MOMENTARY, /**< & */
+  25:../../libDaisy//src/hid/switch.h ****     };
+  26:../../libDaisy//src/hid/switch.h ****     /** Specifies whether the pressed is HIGH or LOW. */
+  27:../../libDaisy//src/hid/switch.h ****     enum Polarity
+  28:../../libDaisy//src/hid/switch.h ****     {
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 2
+
+
+  29:../../libDaisy//src/hid/switch.h ****         POLARITY_NORMAL,   /**< & */
+  30:../../libDaisy//src/hid/switch.h ****         POLARITY_INVERTED, /**< & */
+  31:../../libDaisy//src/hid/switch.h ****     };
+  32:../../libDaisy//src/hid/switch.h **** 
+  33:../../libDaisy//src/hid/switch.h ****     /** Specifies whether to use built-in Pull Up/Down resistors to hold button at a given state wh
+  34:../../libDaisy//src/hid/switch.h ****     enum Pull
+  35:../../libDaisy//src/hid/switch.h ****     {
+  36:../../libDaisy//src/hid/switch.h ****         PULL_UP,   /**< & */
+  37:../../libDaisy//src/hid/switch.h ****         PULL_DOWN, /**< & */
+  38:../../libDaisy//src/hid/switch.h ****         PULL_NONE, /**< & */
+  39:../../libDaisy//src/hid/switch.h ****     };
+  40:../../libDaisy//src/hid/switch.h **** 
+  41:../../libDaisy//src/hid/switch.h ****     Switch() {}
+  42:../../libDaisy//src/hid/switch.h ****     ~Switch() {}
+  31              		.loc 2 42 5 view -0
+  32              		.cfi_startproc
+  33              		@ args = 0, pretend = 0, frame = 0
+  34              		@ frame_needed = 0, uses_anonymous_args = 0
+  35              		@ link register save eliminated.
+  36              		.loc 2 42 16 is_stmt 0 view .LVU1
+  37 0000 7047     		bx	lr
+  38              		.cfi_endproc
+  39              	.LFE1427:
+  41              		.weak	_ZN5daisy6SwitchD1Ev
+  42              		.thumb_set _ZN5daisy6SwitchD1Ev,_ZN5daisy6SwitchD2Ev
+  43 0002 00BF     		.section	.text._ZN5daisy9DaisySeedD2Ev,"axG",%progbits,_ZN5daisy9DaisySeedD5Ev,comdat
+  44              		.align	1
+  45              		.p2align 2,,3
+  46              		.weak	_ZN5daisy9DaisySeedD2Ev
+  47              		.syntax unified
+  48              		.thumb
+  49              		.thumb_func
+  51              	_ZN5daisy9DaisySeedD2Ev:
+  52              	.LVL1:
+  53              	.LFB2343:
+  54              		.file 3 "../../libDaisy//src/daisy_seed.h"
+   1:../../libDaisy//src/daisy_seed.h **** #pragma once
+   2:../../libDaisy//src/daisy_seed.h **** #ifndef DSY_SEED_H
+   3:../../libDaisy//src/daisy_seed.h **** #define DSY_SEED_H
+   4:../../libDaisy//src/daisy_seed.h **** 
+   5:../../libDaisy//src/daisy_seed.h **** #include "daisy.h"
+   6:../../libDaisy//src/daisy_seed.h **** 
+   7:../../libDaisy//src/daisy_seed.h **** //Uncomment this out if you're still using the rev2 hardware
+   8:../../libDaisy//src/daisy_seed.h **** //#define SEED_REV2
+   9:../../libDaisy//src/daisy_seed.h **** 
+  10:../../libDaisy//src/daisy_seed.h **** namespace daisy
+  11:../../libDaisy//src/daisy_seed.h **** {
+  12:../../libDaisy//src/daisy_seed.h **** /**
+  13:../../libDaisy//src/daisy_seed.h ****    @brief This is the higher-level interface for the Daisy board. \n 
+  14:../../libDaisy//src/daisy_seed.h ****     All basic peripheral configuration/initialization is setup here. \n
+  15:../../libDaisy//src/daisy_seed.h **** 
+  16:../../libDaisy//src/daisy_seed.h ****    @ingroup boards
+  17:../../libDaisy//src/daisy_seed.h **** */
+  18:../../libDaisy//src/daisy_seed.h **** class DaisySeed
+  19:../../libDaisy//src/daisy_seed.h **** {
+  20:../../libDaisy//src/daisy_seed.h ****   public:
+  21:../../libDaisy//src/daisy_seed.h ****     DaisySeed() {}
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 3
+
+
+  22:../../libDaisy//src/daisy_seed.h ****     ~DaisySeed() {}
+  55              		.loc 3 22 5 is_stmt 1 view -0
+  56              		.cfi_startproc
+  57              		@ args = 0, pretend = 0, frame = 0
+  58              		@ frame_needed = 0, uses_anonymous_args = 0
+  59              		@ link register save eliminated.
+  60              	.LBB191:
+  61              	.LBB192:
+  62              	.LBI192:
+  63              		.file 4 "../../libDaisy//src/sys/system.h"
+   1:../../libDaisy//src/sys/system.h **** #ifndef DSY_SYSTEM_H
+   2:../../libDaisy//src/sys/system.h **** #define DSY_SYSTEM_H
+   3:../../libDaisy//src/sys/system.h **** 
+   4:../../libDaisy//src/sys/system.h **** #ifndef UNIT_TEST // for unit tests, a dummy implementation is provided below
+   5:../../libDaisy//src/sys/system.h **** 
+   6:../../libDaisy//src/sys/system.h **** #include <cstdint>
+   7:../../libDaisy//src/sys/system.h **** #include "per/tim.h"
+   8:../../libDaisy//src/sys/system.h **** 
+   9:../../libDaisy//src/sys/system.h **** namespace daisy
+  10:../../libDaisy//src/sys/system.h **** {
+  11:../../libDaisy//src/sys/system.h **** /** A handle for interacting with the Core System.
+  12:../../libDaisy//src/sys/system.h ****  ** This includes the Clock tree, MPU, global DMA initialization,
+  13:../../libDaisy//src/sys/system.h ****  ** cache handling, and any other necessary global initiailzation
+  14:../../libDaisy//src/sys/system.h ****  **
+  15:../../libDaisy//src/sys/system.h ****  ** @author shensley
+  16:../../libDaisy//src/sys/system.h ****  ** @ingroup system
+  17:../../libDaisy//src/sys/system.h ****  */
+  18:../../libDaisy//src/sys/system.h **** class System
+  19:../../libDaisy//src/sys/system.h **** {
+  20:../../libDaisy//src/sys/system.h ****   public:
+  21:../../libDaisy//src/sys/system.h ****     /** Contains settings for initializing the System */
+  22:../../libDaisy//src/sys/system.h ****     struct Config
+  23:../../libDaisy//src/sys/system.h ****     {
+  24:../../libDaisy//src/sys/system.h ****         /** Specifies the system clock frequency that feeds APB/AHB clocks, etc. */
+  25:../../libDaisy//src/sys/system.h ****         enum class SysClkFreq
+  26:../../libDaisy//src/sys/system.h ****         {
+  27:../../libDaisy//src/sys/system.h ****             FREQ_400MHZ,
+  28:../../libDaisy//src/sys/system.h ****             FREQ_480MHZ,
+  29:../../libDaisy//src/sys/system.h ****         };
+  30:../../libDaisy//src/sys/system.h **** 
+  31:../../libDaisy//src/sys/system.h ****         /** Method to call on the struct to set to defaults
+  32:../../libDaisy//src/sys/system.h ****          ** CPU Freq set to 400MHz
+  33:../../libDaisy//src/sys/system.h ****          ** Cache Enabled
+  34:../../libDaisy//src/sys/system.h ****          ** */
+  35:../../libDaisy//src/sys/system.h ****         void Defaults()
+  36:../../libDaisy//src/sys/system.h ****         {
+  37:../../libDaisy//src/sys/system.h ****             cpu_freq    = SysClkFreq::FREQ_400MHZ;
+  38:../../libDaisy//src/sys/system.h ****             use_dcache  = true;
+  39:../../libDaisy//src/sys/system.h ****             use_icache  = true;
+  40:../../libDaisy//src/sys/system.h ****             skip_clocks = false;
+  41:../../libDaisy//src/sys/system.h ****         }
+  42:../../libDaisy//src/sys/system.h **** 
+  43:../../libDaisy//src/sys/system.h ****         /** Method to call on the struct to set to boost mode:
+  44:../../libDaisy//src/sys/system.h ****          ** CPU Freq set to 480MHz
+  45:../../libDaisy//src/sys/system.h ****          ** Cache Enabled
+  46:../../libDaisy//src/sys/system.h ****          ** */
+  47:../../libDaisy//src/sys/system.h ****         void Boost()
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 4
+
+
+  48:../../libDaisy//src/sys/system.h ****         {
+  49:../../libDaisy//src/sys/system.h ****             cpu_freq    = SysClkFreq::FREQ_480MHZ;
+  50:../../libDaisy//src/sys/system.h ****             use_dcache  = true;
+  51:../../libDaisy//src/sys/system.h ****             use_icache  = true;
+  52:../../libDaisy//src/sys/system.h ****             skip_clocks = false;
+  53:../../libDaisy//src/sys/system.h ****         }
+  54:../../libDaisy//src/sys/system.h **** 
+  55:../../libDaisy//src/sys/system.h ****         SysClkFreq cpu_freq;
+  56:../../libDaisy//src/sys/system.h ****         bool       use_dcache;
+  57:../../libDaisy//src/sys/system.h ****         bool       use_icache;
+  58:../../libDaisy//src/sys/system.h ****         bool       skip_clocks;
+  59:../../libDaisy//src/sys/system.h ****     };
+  60:../../libDaisy//src/sys/system.h **** 
+  61:../../libDaisy//src/sys/system.h ****     /** Describes the different regions of memory available to the Daisy */
+  62:../../libDaisy//src/sys/system.h ****     enum MemoryRegion
+  63:../../libDaisy//src/sys/system.h ****     {
+  64:../../libDaisy//src/sys/system.h ****         INTERNAL_FLASH = 0,
+  65:../../libDaisy//src/sys/system.h ****         ITCMRAM,
+  66:../../libDaisy//src/sys/system.h ****         DTCMRAM,
+  67:../../libDaisy//src/sys/system.h ****         SRAM_D1,
+  68:../../libDaisy//src/sys/system.h ****         SRAM_D2,
+  69:../../libDaisy//src/sys/system.h ****         SRAM_D3,
+  70:../../libDaisy//src/sys/system.h ****         SDRAM,
+  71:../../libDaisy//src/sys/system.h ****         QSPI,
+  72:../../libDaisy//src/sys/system.h ****         INVALID_ADDRESS,
+  73:../../libDaisy//src/sys/system.h ****     };
+  74:../../libDaisy//src/sys/system.h **** 
+  75:../../libDaisy//src/sys/system.h ****     /** Bootloader struct for controlling bootloading parameters */
+  76:../../libDaisy//src/sys/system.h ****     struct BootInfo
+  77:../../libDaisy//src/sys/system.h ****     {
+  78:../../libDaisy//src/sys/system.h ****         enum class Type : uint32_t
+  79:../../libDaisy//src/sys/system.h ****         {
+  80:../../libDaisy//src/sys/system.h ****             INVALID      = 0x00000000,
+  81:../../libDaisy//src/sys/system.h ****             JUMP         = 0xDEADBEEF,
+  82:../../libDaisy//src/sys/system.h ****             SKIP_TIMEOUT = 0x5AFEB007,
+  83:../../libDaisy//src/sys/system.h ****             INF_TIMEOUT  = 0xB0074EFA,
+  84:../../libDaisy//src/sys/system.h ****         } status;
+  85:../../libDaisy//src/sys/system.h ****         uint32_t data;
+  86:../../libDaisy//src/sys/system.h ****         enum class Version : uint32_t
+  87:../../libDaisy//src/sys/system.h ****         {
+  88:../../libDaisy//src/sys/system.h ****             LT_v6_0 = 0, // Less than v6.0
+  89:../../libDaisy//src/sys/system.h ****             NONE,        // No bootloader present
+  90:../../libDaisy//src/sys/system.h ****             v6_0,        // v6.0
+  91:../../libDaisy//src/sys/system.h ****             v6_1,        // v6.1 or greater
+  92:../../libDaisy//src/sys/system.h ****             LAST
+  93:../../libDaisy//src/sys/system.h ****         } version;
+  94:../../libDaisy//src/sys/system.h ****     };
+  95:../../libDaisy//src/sys/system.h **** 
+  96:../../libDaisy//src/sys/system.h ****     System() {}
+  97:../../libDaisy//src/sys/system.h ****     ~System() {}
+  64              		.loc 4 97 5 view .LVU3
+  65              		.loc 4 97 5 is_stmt 0 view .LVU4
+  66              	.LBE192:
+  67              	.LBB193:
+  68              	.LBI193:
+  69              		.file 5 "../../libDaisy//src/hid/usb.h"
+   1:../../libDaisy//src/hid/usb.h **** #pragma once
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 5
+
+
+   2:../../libDaisy//src/hid/usb.h **** #ifndef DSY_HID_USB_H
+   3:../../libDaisy//src/hid/usb.h **** #define DSY_HID_USB_H
+   4:../../libDaisy//src/hid/usb.h **** #include <stdint.h>
+   5:../../libDaisy//src/hid/usb.h **** #include <stdlib.h>
+   6:../../libDaisy//src/hid/usb.h **** 
+   7:../../libDaisy//src/hid/usb.h **** namespace daisy
+   8:../../libDaisy//src/hid/usb.h **** /** @addtogroup human_interface
+   9:../../libDaisy//src/hid/usb.h ****     @{
+  10:../../libDaisy//src/hid/usb.h **** */
+  11:../../libDaisy//src/hid/usb.h **** 
+  12:../../libDaisy//src/hid/usb.h **** {
+  13:../../libDaisy//src/hid/usb.h **** /** 
+  14:../../libDaisy//src/hid/usb.h ****     @brief Interface for initializing and using the USB Peripherals on the daisy
+  15:../../libDaisy//src/hid/usb.h ****     @author Stephen Hensley
+  16:../../libDaisy//src/hid/usb.h ****     @date December 2019
+  17:../../libDaisy//src/hid/usb.h **** */
+  18:../../libDaisy//src/hid/usb.h **** class UsbHandle
+  19:../../libDaisy//src/hid/usb.h **** {
+  20:../../libDaisy//src/hid/usb.h ****   public:
+  21:../../libDaisy//src/hid/usb.h ****     /** Return values for USBHandle Functions */
+  22:../../libDaisy//src/hid/usb.h ****     enum class Result
+  23:../../libDaisy//src/hid/usb.h ****     {
+  24:../../libDaisy//src/hid/usb.h ****         OK,
+  25:../../libDaisy//src/hid/usb.h ****         ERR,
+  26:../../libDaisy//src/hid/usb.h ****     };
+  27:../../libDaisy//src/hid/usb.h **** 
+  28:../../libDaisy//src/hid/usb.h ****     /** Specified which of the two USB Peripherals to initialize. */
+  29:../../libDaisy//src/hid/usb.h ****     enum UsbPeriph
+  30:../../libDaisy//src/hid/usb.h ****     {
+  31:../../libDaisy//src/hid/usb.h ****         FS_INTERNAL, /**< Internal pin */
+  32:../../libDaisy//src/hid/usb.h ****         FS_EXTERNAL, /**< FS External D+ pin is Pin 38 (GPIO32). FS External D- pin is Pin 37 (GPIO
+  33:../../libDaisy//src/hid/usb.h ****         FS_BOTH,     /**< Both */
+  34:../../libDaisy//src/hid/usb.h ****     };
+  35:../../libDaisy//src/hid/usb.h **** 
+  36:../../libDaisy//src/hid/usb.h **** 
+  37:../../libDaisy//src/hid/usb.h ****     /** Function called upon reception of a buffer */
+  38:../../libDaisy//src/hid/usb.h ****     typedef void (*ReceiveCallback)(uint8_t* buff, uint32_t* len);
+  39:../../libDaisy//src/hid/usb.h **** 
+  40:../../libDaisy//src/hid/usb.h ****     UsbHandle() {}
+  41:../../libDaisy//src/hid/usb.h **** 
+  42:../../libDaisy//src/hid/usb.h ****     ~UsbHandle() {}
+  70              		.loc 5 42 5 is_stmt 1 view .LVU5
+  71              		.loc 5 42 5 is_stmt 0 view .LVU6
+  72              	.LBE193:
+  73              	.LBB194:
+  74              	.LBI194:
+  75              		.file 6 "../../libDaisy//src/per/adc.h"
+   1:../../libDaisy//src/per/adc.h **** #pragma once
+   2:../../libDaisy//src/per/adc.h **** #ifndef DSY_ADC_H
+   3:../../libDaisy//src/per/adc.h **** #define DSY_ADC_H /**< Macro */
+   4:../../libDaisy//src/per/adc.h **** #include <stdint.h>
+   5:../../libDaisy//src/per/adc.h **** #include <stdlib.h>
+   6:../../libDaisy//src/per/adc.h **** #include "daisy_core.h"
+   7:../../libDaisy//src/per/adc.h **** #include "per/gpio.h"
+   8:../../libDaisy//src/per/adc.h **** 
+   9:../../libDaisy//src/per/adc.h **** #define DSY_ADC_MAX_CHANNELS 16 /**< Maximum number of ADC channels */
+  10:../../libDaisy//src/per/adc.h **** 
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 6
+
+
+  11:../../libDaisy//src/per/adc.h **** namespace daisy
+  12:../../libDaisy//src/per/adc.h **** {
+  13:../../libDaisy//src/per/adc.h **** /** @addtogroup per_analog
+  14:../../libDaisy//src/per/adc.h ****     @{
+  15:../../libDaisy//src/per/adc.h **** */
+  16:../../libDaisy//src/per/adc.h **** 
+  17:../../libDaisy//src/per/adc.h **** /* While there may not be many configuration options here,
+  18:../../libDaisy//src/per/adc.h **** using a struct like this allows us to add more configuration
+  19:../../libDaisy//src/per/adc.h **** later without breaking existing functionality.
+  20:../../libDaisy//src/per/adc.h **** */
+  21:../../libDaisy//src/per/adc.h **** 
+  22:../../libDaisy//src/per/adc.h **** /** @brief   Configuration Structure for an ADC Channel 
+  23:../../libDaisy//src/per/adc.h ****  *  @details This can be used to configure a a single input, 
+  24:../../libDaisy//src/per/adc.h ****  *           or a multiplexed input, allowing up to 8 inputs on 
+  25:../../libDaisy//src/per/adc.h ****  *           one channel.
+  26:../../libDaisy//src/per/adc.h ****  *  @note    Sharing data lines to multiple muxes _is_ possible, but
+  27:../../libDaisy//src/per/adc.h ****  *           each channel sharing data lines must be set to the maximum
+  28:../../libDaisy//src/per/adc.h ****  *           number of channels, even if some multiplexers have fewer
+  29:../../libDaisy//src/per/adc.h ****  *           inputs connected.
+  30:../../libDaisy//src/per/adc.h **** */
+  31:../../libDaisy//src/per/adc.h **** struct AdcChannelConfig
+  32:../../libDaisy//src/per/adc.h **** {
+  33:../../libDaisy//src/per/adc.h ****     /** Which pin to use for multiplexing */
+  34:../../libDaisy//src/per/adc.h ****     enum MuxPin
+  35:../../libDaisy//src/per/adc.h ****     {
+  36:../../libDaisy//src/per/adc.h ****         MUX_SEL_0,    /**< & */
+  37:../../libDaisy//src/per/adc.h ****         MUX_SEL_1,    /**< & */
+  38:../../libDaisy//src/per/adc.h ****         MUX_SEL_2,    /**< & */
+  39:../../libDaisy//src/per/adc.h ****         MUX_SEL_LAST, /**< & */
+  40:../../libDaisy//src/per/adc.h ****     };
+  41:../../libDaisy//src/per/adc.h **** 
+  42:../../libDaisy//src/per/adc.h ****     /** \brief per channel conversion speed added to fixed time based on bitdepth, etc. */
+  43:../../libDaisy//src/per/adc.h ****     enum ConversionSpeed
+  44:../../libDaisy//src/per/adc.h ****     {
+  45:../../libDaisy//src/per/adc.h ****         SPEED_1CYCLES_5,
+  46:../../libDaisy//src/per/adc.h ****         SPEED_2CYCLES_5,
+  47:../../libDaisy//src/per/adc.h ****         SPEED_8CYCLES_5,
+  48:../../libDaisy//src/per/adc.h ****         SPEED_16CYCLES_5,
+  49:../../libDaisy//src/per/adc.h ****         SPEED_32CYCLES_5,
+  50:../../libDaisy//src/per/adc.h ****         SPEED_64CYCLES_5,
+  51:../../libDaisy//src/per/adc.h ****         SPEED_387CYCLES_5,
+  52:../../libDaisy//src/per/adc.h ****         SPEED_810CYCLES_5,
+  53:../../libDaisy//src/per/adc.h ****     };
+  54:../../libDaisy//src/per/adc.h **** 
+  55:../../libDaisy//src/per/adc.h ****     /** Initializes a single ADC pin as an ADC. 
+  56:../../libDaisy//src/per/adc.h ****     \param pin Pin to init.
+  57:../../libDaisy//src/per/adc.h ****     \param speed conversion speed for this pin defaults to 8.5 cycles
+  58:../../libDaisy//src/per/adc.h ****      */
+  59:../../libDaisy//src/per/adc.h ****     void InitSingle(dsy_gpio_pin pin, ConversionSpeed speed = SPEED_8CYCLES_5);
+  60:../../libDaisy//src/per/adc.h **** 
+  61:../../libDaisy//src/per/adc.h ****     /** 
+  62:../../libDaisy//src/per/adc.h ****     Initializes a single ADC pin as a Multiplexed ADC.
+  63:../../libDaisy//src/per/adc.h ****     Requires a CD405X Multiplexer connected to the pin.
+  64:../../libDaisy//src/per/adc.h ****     You only need to supply the mux pins that are required,
+  65:../../libDaisy//src/per/adc.h ****     e.g. a 4052 mux would only require mux_0 and mux_1.
+  66:../../libDaisy//src/per/adc.h ****     Internal Callbacks handle the pin addressing.
+  67:../../libDaisy//src/per/adc.h ****     \param adc_pin &
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 7
+
+
+  68:../../libDaisy//src/per/adc.h ****     \param mux_channels must be 1-8
+  69:../../libDaisy//src/per/adc.h ****     \param mux_0 First mux pin
+  70:../../libDaisy//src/per/adc.h ****     \param mux_1 Second mux pin
+  71:../../libDaisy//src/per/adc.h ****     \param mux_2 Third mux pin
+  72:../../libDaisy//src/per/adc.h ****     \param speed conversion speed for this pin defaults to 8.5 cycles
+  73:../../libDaisy//src/per/adc.h ****     */
+  74:../../libDaisy//src/per/adc.h ****     void InitMux(dsy_gpio_pin    adc_pin,
+  75:../../libDaisy//src/per/adc.h ****                  size_t          mux_channels,
+  76:../../libDaisy//src/per/adc.h ****                  dsy_gpio_pin    mux_0,
+  77:../../libDaisy//src/per/adc.h ****                  dsy_gpio_pin    mux_1 = {DSY_GPIOX, 0},
+  78:../../libDaisy//src/per/adc.h ****                  dsy_gpio_pin    mux_2 = {DSY_GPIOX, 0},
+  79:../../libDaisy//src/per/adc.h ****                  ConversionSpeed speed = SPEED_8CYCLES_5);
+  80:../../libDaisy//src/per/adc.h **** 
+  81:../../libDaisy//src/per/adc.h ****     dsy_gpio        pin_;                   /**< & */
+  82:../../libDaisy//src/per/adc.h ****     dsy_gpio        mux_pin_[MUX_SEL_LAST]; /**< & */
+  83:../../libDaisy//src/per/adc.h ****     uint8_t         mux_channels_;          /**< & */
+  84:../../libDaisy//src/per/adc.h ****     ConversionSpeed speed_;
+  85:../../libDaisy//src/per/adc.h **** };
+  86:../../libDaisy//src/per/adc.h **** 
+  87:../../libDaisy//src/per/adc.h **** /**
+  88:../../libDaisy//src/per/adc.h ****    @brief Handler for analog to digital conversion
+  89:../../libDaisy//src/per/adc.h **** */
+  90:../../libDaisy//src/per/adc.h **** class AdcHandle
+  91:../../libDaisy//src/per/adc.h **** {
+  92:../../libDaisy//src/per/adc.h ****   public:
+  93:../../libDaisy//src/per/adc.h ****     /** Supported oversampling amounts */
+  94:../../libDaisy//src/per/adc.h ****     enum OverSampling
+  95:../../libDaisy//src/per/adc.h ****     {
+  96:../../libDaisy//src/per/adc.h ****         OVS_NONE, /**< & */
+  97:../../libDaisy//src/per/adc.h ****         OVS_4,    /**< & */
+  98:../../libDaisy//src/per/adc.h ****         OVS_8,    /**< & */
+  99:../../libDaisy//src/per/adc.h ****         OVS_16,   /**< & */
+ 100:../../libDaisy//src/per/adc.h ****         OVS_32,   /**< & */
+ 101:../../libDaisy//src/per/adc.h ****         OVS_64,   /**< & */
+ 102:../../libDaisy//src/per/adc.h ****         OVS_128,  /**< & */
+ 103:../../libDaisy//src/per/adc.h ****         OVS_256,  /**< & */
+ 104:../../libDaisy//src/per/adc.h ****         OVS_512,  /**< & */
+ 105:../../libDaisy//src/per/adc.h ****         OVS_1024, /**< & */
+ 106:../../libDaisy//src/per/adc.h ****         OVS_LAST, /**< & */
+ 107:../../libDaisy//src/per/adc.h ****     };
+ 108:../../libDaisy//src/per/adc.h **** 
+ 109:../../libDaisy//src/per/adc.h ****     AdcHandle() {}
+ 110:../../libDaisy//src/per/adc.h ****     ~AdcHandle() {}
+  76              		.loc 6 110 5 is_stmt 1 view .LVU7
+  77              		.loc 6 110 5 is_stmt 0 view .LVU8
+  78              	.LBE194:
+  79              	.LBB195:
+  80              	.LBI195:
+  81              		.file 7 "../../libDaisy//src/hid/audio.h"
+   1:../../libDaisy//src/hid/audio.h **** #ifndef DSY_AUDIO_H
+   2:../../libDaisy//src/hid/audio.h **** #define DSY_AUDIO_H /**< & */
+   3:../../libDaisy//src/hid/audio.h **** 
+   4:../../libDaisy//src/hid/audio.h **** #include "per/sai.h"
+   5:../../libDaisy//src/hid/audio.h **** 
+   6:../../libDaisy//src/hid/audio.h **** namespace daisy
+   7:../../libDaisy//src/hid/audio.h **** {
+   8:../../libDaisy//src/hid/audio.h **** /** @brief Audio Engine Handle
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 8
+
+
+   9:../../libDaisy//src/hid/audio.h ****  *  @ingroup audio 
+  10:../../libDaisy//src/hid/audio.h ****  *  @details This class allows for higher level access to an audio engine.
+  11:../../libDaisy//src/hid/audio.h ****  *           If you're using a SOM like the DaisySeed or DaisyPatchSM (or any 
+  12:../../libDaisy//src/hid/audio.h ****  *            board that includes one of those objects) then the intialization
+  13:../../libDaisy//src/hid/audio.h ****  *            is already taken  care of.
+  14:../../libDaisy//src/hid/audio.h ****  *           If you're setting up your own custom hardware, or need to make changes
+  15:../../libDaisy//src/hid/audio.h ****  *           you will have to take the following steps:
+  16:../../libDaisy//src/hid/audio.h ****  *             1. Create and Initialize an SaiHandle or two depending on your requirements
+  17:../../libDaisy//src/hid/audio.h ****  *             2. Initialize the Audio Handle with the desired settings and the Initialized SaiHand
+  18:../../libDaisy//src/hid/audio.h ****  *             3. If the connected codec requires special configuration or initialization, do so
+  19:../../libDaisy//src/hid/audio.h ****  *             4. Write a callback method using either the AudioCallback or the InterleavingAudioCa
+  20:../../libDaisy//src/hid/audio.h ****  *             5. Start the Audio using one of the StartAudio function
+  21:../../libDaisy//src/hid/audio.h ****  */
+  22:../../libDaisy//src/hid/audio.h **** class AudioHandle
+  23:../../libDaisy//src/hid/audio.h **** {
+  24:../../libDaisy//src/hid/audio.h ****   public:
+  25:../../libDaisy//src/hid/audio.h ****     /** Manually configurable details about the Audio Engine */
+  26:../../libDaisy//src/hid/audio.h ****     /** TODO: Figure out how to get samplerate in here. */
+  27:../../libDaisy//src/hid/audio.h ****     struct Config
+  28:../../libDaisy//src/hid/audio.h ****     {
+  29:../../libDaisy//src/hid/audio.h ****         /** number of samples to process per callback */
+  30:../../libDaisy//src/hid/audio.h ****         size_t blocksize;
+  31:../../libDaisy//src/hid/audio.h **** 
+  32:../../libDaisy//src/hid/audio.h ****         /**< Sample rate of audio */
+  33:../../libDaisy//src/hid/audio.h ****         SaiHandle::Config::SampleRate samplerate;
+  34:../../libDaisy//src/hid/audio.h **** 
+  35:../../libDaisy//src/hid/audio.h ****         /** factor for adjustment before and after callback for hardware that may have extra headro
+  36:../../libDaisy//src/hid/audio.h ****         float postgain;
+  37:../../libDaisy//src/hid/audio.h **** 
+  38:../../libDaisy//src/hid/audio.h ****         /** factor for additional one-sided compensation to audio path for hardware that may
+  39:../../libDaisy//src/hid/audio.h ****          *  have unequal input/output ranges
+  40:../../libDaisy//src/hid/audio.h ****          */
+  41:../../libDaisy//src/hid/audio.h ****         float output_compensation;
+  42:../../libDaisy//src/hid/audio.h **** 
+  43:../../libDaisy//src/hid/audio.h ****         /** Sets default values for config struct */
+  44:../../libDaisy//src/hid/audio.h ****         Config()
+  45:../../libDaisy//src/hid/audio.h ****         : blocksize(48),
+  46:../../libDaisy//src/hid/audio.h ****           samplerate(SaiHandle::Config::SampleRate::SAI_48KHZ),
+  47:../../libDaisy//src/hid/audio.h ****           postgain(1.f),
+  48:../../libDaisy//src/hid/audio.h ****           output_compensation(1.f)
+  49:../../libDaisy//src/hid/audio.h ****         {
+  50:../../libDaisy//src/hid/audio.h ****         }
+  51:../../libDaisy//src/hid/audio.h ****     };
+  52:../../libDaisy//src/hid/audio.h **** 
+  53:../../libDaisy//src/hid/audio.h ****     enum class Result
+  54:../../libDaisy//src/hid/audio.h ****     {
+  55:../../libDaisy//src/hid/audio.h ****         OK,
+  56:../../libDaisy//src/hid/audio.h ****         ERR,
+  57:../../libDaisy//src/hid/audio.h ****     };
+  58:../../libDaisy//src/hid/audio.h **** 
+  59:../../libDaisy//src/hid/audio.h ****     /** Non-Interleaving input buffer
+  60:../../libDaisy//src/hid/audio.h ****      * Buffer arranged by float[chn][sample] 
+  61:../../libDaisy//src/hid/audio.h ****      * const so that the user can't modify the input
+  62:../../libDaisy//src/hid/audio.h ****      */
+  63:../../libDaisy//src/hid/audio.h ****     typedef const float* const* InputBuffer;
+  64:../../libDaisy//src/hid/audio.h **** 
+  65:../../libDaisy//src/hid/audio.h ****     /** Non-Interleaving output buffer
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 9
+
+
+  66:../../libDaisy//src/hid/audio.h ****      * Arranged by float[chn][sample] 
+  67:../../libDaisy//src/hid/audio.h ****      */
+  68:../../libDaisy//src/hid/audio.h ****     typedef float** OutputBuffer;
+  69:../../libDaisy//src/hid/audio.h **** 
+  70:../../libDaisy//src/hid/audio.h ****     /** Type for a Non-Interleaving audio callback 
+  71:../../libDaisy//src/hid/audio.h ****      * Non-Interleaving audio callbacks in daisy will be of this type
+  72:../../libDaisy//src/hid/audio.h ****      */
+  73:../../libDaisy//src/hid/audio.h ****     typedef void (*AudioCallback)(InputBuffer  in,
+  74:../../libDaisy//src/hid/audio.h ****                                   OutputBuffer out,
+  75:../../libDaisy//src/hid/audio.h ****                                   size_t       size);
+  76:../../libDaisy//src/hid/audio.h **** 
+  77:../../libDaisy//src/hid/audio.h ****     /** Interleaving Input buffer
+  78:../../libDaisy//src/hid/audio.h ****      ** audio is prepared as { L0, R0, L1, R1, . . . LN, RN }]
+  79:../../libDaisy//src/hid/audio.h ****      ** this is const, as the user shouldn't modify it
+  80:../../libDaisy//src/hid/audio.h ****     */
+  81:../../libDaisy//src/hid/audio.h ****     typedef const float* InterleavingInputBuffer;
+  82:../../libDaisy//src/hid/audio.h **** 
+  83:../../libDaisy//src/hid/audio.h ****     /** Interleaving Output buffer 
+  84:../../libDaisy//src/hid/audio.h ****      ** audio is prepared as { L0, R0, L1, R1, . . . LN, RN }
+  85:../../libDaisy//src/hid/audio.h ****     */
+  86:../../libDaisy//src/hid/audio.h ****     typedef float* InterleavingOutputBuffer;
+  87:../../libDaisy//src/hid/audio.h **** 
+  88:../../libDaisy//src/hid/audio.h ****     /** Interleaving Audio Callback 
+  89:../../libDaisy//src/hid/audio.h ****      * Interleaving audio callbacks in daisy must be of this type
+  90:../../libDaisy//src/hid/audio.h ****      */
+  91:../../libDaisy//src/hid/audio.h ****     typedef void (*InterleavingAudioCallback)(InterleavingInputBuffer  in,
+  92:../../libDaisy//src/hid/audio.h ****                                               InterleavingOutputBuffer out,
+  93:../../libDaisy//src/hid/audio.h ****                                               size_t                   size);
+  94:../../libDaisy//src/hid/audio.h **** 
+  95:../../libDaisy//src/hid/audio.h ****     AudioHandle() : pimpl_(nullptr) {}
+  96:../../libDaisy//src/hid/audio.h ****     ~AudioHandle() {}
+  82              		.loc 7 96 5 is_stmt 1 view .LVU9
+  83              		.loc 7 96 5 is_stmt 0 view .LVU10
+  84              	.LBE195:
+  85              	.LBE191:
+  86              		.loc 3 22 19 view .LVU11
+  87 0000 7047     		bx	lr
+  88              		.cfi_endproc
+  89              	.LFE2343:
+  91              		.weak	_ZN5daisy9DaisySeedD1Ev
+  92              		.thumb_set _ZN5daisy9DaisySeedD1Ev,_ZN5daisy9DaisySeedD2Ev
+  93 0002 00BF     		.section	.text._ZN7daisysp6ChorusD2Ev,"axG",%progbits,_ZN7daisysp6ChorusD5Ev,comdat
+  94              		.align	1
+  95              		.p2align 2,,3
+  96              		.weak	_ZN7daisysp6ChorusD2Ev
+  97              		.syntax unified
+  98              		.thumb
+  99              		.thumb_func
+ 101              	_ZN7daisysp6ChorusD2Ev:
+ 102              	.LVL2:
+ 103              	.LFB4380:
+ 104              		.file 8 "../../DaisySP//Source/Effects/chorus.h"
+   1:../../DaisySP//Source/Effects/chorus.h **** /*
+   2:../../DaisySP//Source/Effects/chorus.h **** Copyright (c) 2020 Electrosmith, Corp
+   3:../../DaisySP//Source/Effects/chorus.h **** 
+   4:../../DaisySP//Source/Effects/chorus.h **** Use of this source code is governed by an MIT-style
+   5:../../DaisySP//Source/Effects/chorus.h **** license that can be found in the LICENSE file or at
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 10
+
+
+   6:../../DaisySP//Source/Effects/chorus.h **** https://opensource.org/licenses/MIT.
+   7:../../DaisySP//Source/Effects/chorus.h **** */
+   8:../../DaisySP//Source/Effects/chorus.h **** 
+   9:../../DaisySP//Source/Effects/chorus.h **** #pragma once
+  10:../../DaisySP//Source/Effects/chorus.h **** #ifndef DSY_CHORUS_H
+  11:../../DaisySP//Source/Effects/chorus.h **** #define DSY_CHORUS_H
+  12:../../DaisySP//Source/Effects/chorus.h **** #ifdef __cplusplus
+  13:../../DaisySP//Source/Effects/chorus.h **** 
+  14:../../DaisySP//Source/Effects/chorus.h **** #include <stdint.h>
+  15:../../DaisySP//Source/Effects/chorus.h **** #include "Utility/delayline.h"
+  16:../../DaisySP//Source/Effects/chorus.h **** 
+  17:../../DaisySP//Source/Effects/chorus.h **** /** @file chorus.h */
+  18:../../DaisySP//Source/Effects/chorus.h **** 
+  19:../../DaisySP//Source/Effects/chorus.h **** namespace daisysp
+  20:../../DaisySP//Source/Effects/chorus.h **** {
+  21:../../DaisySP//Source/Effects/chorus.h **** /**  
+  22:../../DaisySP//Source/Effects/chorus.h ****     @brief Single Chorus engine. Used in Chorus.
+  23:../../DaisySP//Source/Effects/chorus.h ****     @author Ben Sergentanis
+  24:../../DaisySP//Source/Effects/chorus.h **** */
+  25:../../DaisySP//Source/Effects/chorus.h **** class ChorusEngine
+  26:../../DaisySP//Source/Effects/chorus.h **** {
+  27:../../DaisySP//Source/Effects/chorus.h ****   public:
+  28:../../DaisySP//Source/Effects/chorus.h ****     ChorusEngine() {}
+  29:../../DaisySP//Source/Effects/chorus.h ****     ~ChorusEngine() {}
+  30:../../DaisySP//Source/Effects/chorus.h **** 
+  31:../../DaisySP//Source/Effects/chorus.h ****     /** Initialize the module
+  32:../../DaisySP//Source/Effects/chorus.h ****         \param sample_rate Audio engine sample rate.
+  33:../../DaisySP//Source/Effects/chorus.h ****     */
+  34:../../DaisySP//Source/Effects/chorus.h ****     void Init(float sample_rate);
+  35:../../DaisySP//Source/Effects/chorus.h **** 
+  36:../../DaisySP//Source/Effects/chorus.h ****     /** Get the next sample
+  37:../../DaisySP//Source/Effects/chorus.h ****         \param in Sample to process
+  38:../../DaisySP//Source/Effects/chorus.h ****     */
+  39:../../DaisySP//Source/Effects/chorus.h ****     float Process(float in);
+  40:../../DaisySP//Source/Effects/chorus.h **** 
+  41:../../DaisySP//Source/Effects/chorus.h ****     /** How much to modulate the delay by.
+  42:../../DaisySP//Source/Effects/chorus.h ****         \param depth Works 0-1.
+  43:../../DaisySP//Source/Effects/chorus.h ****     */
+  44:../../DaisySP//Source/Effects/chorus.h ****     void SetLfoDepth(float depth);
+  45:../../DaisySP//Source/Effects/chorus.h **** 
+  46:../../DaisySP//Source/Effects/chorus.h ****     /** Set lfo frequency.
+  47:../../DaisySP//Source/Effects/chorus.h ****         \param freq Frequency in Hz
+  48:../../DaisySP//Source/Effects/chorus.h ****     */
+  49:../../DaisySP//Source/Effects/chorus.h ****     void SetLfoFreq(float freq);
+  50:../../DaisySP//Source/Effects/chorus.h **** 
+  51:../../DaisySP//Source/Effects/chorus.h ****     /** Set the internal delay rate. 
+  52:../../DaisySP//Source/Effects/chorus.h ****         \param delay Tuned for 0-1. Maps to .1 to 50 ms.
+  53:../../DaisySP//Source/Effects/chorus.h ****     */
+  54:../../DaisySP//Source/Effects/chorus.h ****     void SetDelay(float delay);
+  55:../../DaisySP//Source/Effects/chorus.h **** 
+  56:../../DaisySP//Source/Effects/chorus.h ****     /** Set the delay time in ms.
+  57:../../DaisySP//Source/Effects/chorus.h ****         \param ms Delay time in ms, 0 to 50 ms.
+  58:../../DaisySP//Source/Effects/chorus.h ****     */
+  59:../../DaisySP//Source/Effects/chorus.h ****     void SetDelayMs(float ms);
+  60:../../DaisySP//Source/Effects/chorus.h **** 
+  61:../../DaisySP//Source/Effects/chorus.h ****     /** Set the feedback amount.
+  62:../../DaisySP//Source/Effects/chorus.h ****         \param feedback Amount from 0-1.
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 11
+
+
+  63:../../DaisySP//Source/Effects/chorus.h ****     */
+  64:../../DaisySP//Source/Effects/chorus.h ****     void SetFeedback(float feedback);
+  65:../../DaisySP//Source/Effects/chorus.h **** 
+  66:../../DaisySP//Source/Effects/chorus.h ****   private:
+  67:../../DaisySP//Source/Effects/chorus.h ****     float                    sample_rate_;
+  68:../../DaisySP//Source/Effects/chorus.h ****     static constexpr int32_t kDelayLength
+  69:../../DaisySP//Source/Effects/chorus.h ****         = 2400; // 50 ms at 48kHz = .05 * 48000
+  70:../../DaisySP//Source/Effects/chorus.h **** 
+  71:../../DaisySP//Source/Effects/chorus.h ****     //triangle lfos
+  72:../../DaisySP//Source/Effects/chorus.h ****     float lfo_phase_;
+  73:../../DaisySP//Source/Effects/chorus.h ****     float lfo_freq_;
+  74:../../DaisySP//Source/Effects/chorus.h ****     float lfo_amp_;
+  75:../../DaisySP//Source/Effects/chorus.h **** 
+  76:../../DaisySP//Source/Effects/chorus.h ****     float feedback_;
+  77:../../DaisySP//Source/Effects/chorus.h **** 
+  78:../../DaisySP//Source/Effects/chorus.h ****     float delay_;
+  79:../../DaisySP//Source/Effects/chorus.h **** 
+  80:../../DaisySP//Source/Effects/chorus.h ****     DelayLine<float, kDelayLength> del_;
+  81:../../DaisySP//Source/Effects/chorus.h **** 
+  82:../../DaisySP//Source/Effects/chorus.h ****     float ProcessLfo();
+  83:../../DaisySP//Source/Effects/chorus.h **** };
+  84:../../DaisySP//Source/Effects/chorus.h **** 
+  85:../../DaisySP//Source/Effects/chorus.h **** //wraps up all of the chorus engines
+  86:../../DaisySP//Source/Effects/chorus.h **** /**  
+  87:../../DaisySP//Source/Effects/chorus.h ****     @brief Chorus Effect.
+  88:../../DaisySP//Source/Effects/chorus.h ****     @author Ben Sergentanis
+  89:../../DaisySP//Source/Effects/chorus.h ****     @date Jan 2021
+  90:../../DaisySP//Source/Effects/chorus.h ****     Based on https://www.izotope.com/en/learn/understanding-chorus-flangers-and-phasers-in-audio-pr
+  91:../../DaisySP//Source/Effects/chorus.h ****     and https://www.researchgate.net/publication/236629475_Implementing_Professional_Audio_Effects_
+  92:../../DaisySP//Source/Effects/chorus.h **** */
+  93:../../DaisySP//Source/Effects/chorus.h **** class Chorus
+  94:../../DaisySP//Source/Effects/chorus.h **** {
+  95:../../DaisySP//Source/Effects/chorus.h ****   public:
+  96:../../DaisySP//Source/Effects/chorus.h ****     Chorus() {}
+  97:../../DaisySP//Source/Effects/chorus.h ****     ~Chorus() {}
+ 105              		.loc 8 97 5 is_stmt 1 view -0
+ 106              		.cfi_startproc
+ 107              		@ args = 0, pretend = 0, frame = 0
+ 108              		@ frame_needed = 0, uses_anonymous_args = 0
+ 109              		@ link register save eliminated.
+ 110              		.loc 8 97 16 is_stmt 0 view .LVU13
+ 111 0000 7047     		bx	lr
+ 112              		.cfi_endproc
+ 113              	.LFE4380:
+ 115              		.weak	_ZN7daisysp6ChorusD1Ev
+ 116              		.thumb_set _ZN7daisysp6ChorusD1Ev,_ZN7daisysp6ChorusD2Ev
+ 117 0002 00BF     		.section	.text._ZN7daisysp7OnePoleD2Ev,"axG",%progbits,_ZN7daisysp7OnePoleD5Ev,comdat
+ 118              		.align	1
+ 119              		.p2align 2,,3
+ 120              		.weak	_ZN7daisysp7OnePoleD2Ev
+ 121              		.syntax unified
+ 122              		.thumb
+ 123              		.thumb_func
+ 125              	_ZN7daisysp7OnePoleD2Ev:
+ 126              	.LVL3:
+ 127              	.LFB4458:
+ 128              		.file 9 "../../DaisySP//Source/Filters/onepole.h"
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 12
+
+
+   1:../../DaisySP//Source/Filters/onepole.h **** /*
+   2:../../DaisySP//Source/Filters/onepole.h **** Copyright (c) 2020 Electrosmith, Corp, Emilie Gillet
+   3:../../DaisySP//Source/Filters/onepole.h **** 
+   4:../../DaisySP//Source/Filters/onepole.h **** Use of this source code is governed by an MIT-style
+   5:../../DaisySP//Source/Filters/onepole.h **** license that can be found in the LICENSE file or at
+   6:../../DaisySP//Source/Filters/onepole.h **** https://opensource.org/licenses/MIT.
+   7:../../DaisySP//Source/Filters/onepole.h **** */
+   8:../../DaisySP//Source/Filters/onepole.h **** 
+   9:../../DaisySP//Source/Filters/onepole.h **** #ifndef DSY_ONEPOLE_H
+  10:../../DaisySP//Source/Filters/onepole.h **** #define DSY_ONEPOLE_H
+  11:../../DaisySP//Source/Filters/onepole.h **** 
+  12:../../DaisySP//Source/Filters/onepole.h **** #include "Utility/dsp.h"
+  13:../../DaisySP//Source/Filters/onepole.h **** #include <cmath>
+  14:../../DaisySP//Source/Filters/onepole.h **** #include <algorithm>
+  15:../../DaisySP//Source/Filters/onepole.h **** 
+  16:../../DaisySP//Source/Filters/onepole.h **** namespace daisysp
+  17:../../DaisySP//Source/Filters/onepole.h **** {
+  18:../../DaisySP//Source/Filters/onepole.h **** /**         
+  19:../../DaisySP//Source/Filters/onepole.h ****     @brief One Pole Lowpass / Highpass Filter
+  20:../../DaisySP//Source/Filters/onepole.h ****     @author beserge
+  21:../../DaisySP//Source/Filters/onepole.h ****     @date Dec 2023 
+  22:../../DaisySP//Source/Filters/onepole.h ****     Ported from pichenettes/stmlib/dsp/filter.h \n 
+  23:../../DaisySP//Source/Filters/onepole.h ****     \n to an independent module. \n
+  24:../../DaisySP//Source/Filters/onepole.h ****     Original code written by Emilie Gillet. \n
+  25:../../DaisySP//Source/Filters/onepole.h **** */
+  26:../../DaisySP//Source/Filters/onepole.h **** class OnePole
+  27:../../DaisySP//Source/Filters/onepole.h **** {
+  28:../../DaisySP//Source/Filters/onepole.h ****   public:
+  29:../../DaisySP//Source/Filters/onepole.h ****     OnePole() {}
+  30:../../DaisySP//Source/Filters/onepole.h ****     ~OnePole() {}
+ 129              		.loc 9 30 5 is_stmt 1 view -0
+ 130              		.cfi_startproc
+ 131              		@ args = 0, pretend = 0, frame = 0
+ 132              		@ frame_needed = 0, uses_anonymous_args = 0
+ 133              		@ link register save eliminated.
+ 134              		.loc 9 30 17 is_stmt 0 view .LVU15
+ 135 0000 7047     		bx	lr
+ 136              		.cfi_endproc
+ 137              	.LFE4458:
+ 139              		.weak	_ZN7daisysp7OnePoleD1Ev
+ 140              		.thumb_set _ZN7daisysp7OnePoleD1Ev,_ZN7daisysp7OnePoleD2Ev
+ 141 0002 00BF     		.section	.text._Z12InitalizeADCv,"ax",%progbits
+ 142              		.align	1
+ 143              		.p2align 2,,3
+ 144              		.global	_Z12InitalizeADCv
+ 145              		.syntax unified
+ 146              		.thumb
+ 147              		.thumb_func
+ 149              	_Z12InitalizeADCv:
+ 150              	.LFB4694:
+   1:myFirstPedal.cpp **** #include "daisy_seed.h"
+   2:myFirstPedal.cpp **** #include "daisysp.h"
+   3:myFirstPedal.cpp **** 
+   4:myFirstPedal.cpp **** using namespace daisy;
+   5:myFirstPedal.cpp **** using namespace daisy::seed;
+   6:myFirstPedal.cpp **** using namespace daisysp;
+   7:myFirstPedal.cpp **** 
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 13
+
+
+   8:myFirstPedal.cpp **** DaisySeed hw;
+   9:myFirstPedal.cpp **** 
+  10:myFirstPedal.cpp **** // Add KnobFour for distortion control
+  11:myFirstPedal.cpp **** enum AdcChannel{
+  12:myFirstPedal.cpp **** 	KnobOne,
+  13:myFirstPedal.cpp **** 	KnobTwo,
+  14:myFirstPedal.cpp **** 	KnobThree,
+  15:myFirstPedal.cpp **** 	NUM_ADC_CHANNELS
+  16:myFirstPedal.cpp **** };
+  17:myFirstPedal.cpp **** 
+  18:myFirstPedal.cpp **** void InitalizeADC();
+  19:myFirstPedal.cpp **** void ProcessADC();
+  20:myFirstPedal.cpp **** 
+  21:myFirstPedal.cpp **** //Hardware specifications
+  22:myFirstPedal.cpp **** #define POT1 A11 // was A1
+  23:myFirstPedal.cpp **** #define POT2 A1 // was A11
+  24:myFirstPedal.cpp **** #define POT3 A8 // was A10
+  25:myFirstPedal.cpp **** // #define POT4 TBD .... // Controls distortion amount
+  26:myFirstPedal.cpp **** #define LED D14 // was D8
+  27:myFirstPedal.cpp **** #define SWITCH D5 // footswitch was D13
+  28:myFirstPedal.cpp **** 
+  29:myFirstPedal.cpp **** //Controls distortion amount applied to signal
+  30:myFirstPedal.cpp **** float distortionAmount = 5.0f;
+  31:myFirstPedal.cpp **** bool hardClip = true;
+  32:myFirstPedal.cpp **** 
+  33:myFirstPedal.cpp **** //Chrous Effect - default values
+  34:myFirstPedal.cpp **** OnePole lpf; // low pass filter
+  35:myFirstPedal.cpp **** Chorus chorus;
+  36:myFirstPedal.cpp **** float feedback = 0.3f;
+  37:myFirstPedal.cpp **** float chrous_delayms = 15.0f;
+  38:myFirstPedal.cpp **** float rate = 0.8f;
+  39:myFirstPedal.cpp **** float depth = 0.3f;
+  40:myFirstPedal.cpp **** float cutoff = 10000.0f; 
+  41:myFirstPedal.cpp **** GPIO led;
+  42:myFirstPedal.cpp **** 
+  43:myFirstPedal.cpp **** bool bypass = true; //Starts effects as off
+  44:myFirstPedal.cpp **** Switch footswitch; // Connect to D and GND
+  45:myFirstPedal.cpp **** 
+  46:myFirstPedal.cpp **** 
+  47:myFirstPedal.cpp **** 
+  48:myFirstPedal.cpp **** void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, size_t size)
+  49:myFirstPedal.cpp **** {
+  50:myFirstPedal.cpp **** 	// float distorted_signal; // For distorted signal
+  51:myFirstPedal.cpp **** 	float wet; //For Chorus signal
+  52:myFirstPedal.cpp **** 
+  53:myFirstPedal.cpp **** 	ProcessADC();
+  54:myFirstPedal.cpp **** 
+  55:myFirstPedal.cpp **** 	
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+  57:myFirstPedal.cpp **** 	{	
+  58:myFirstPedal.cpp **** 		//Chrous Effect - processing signal through low pass filter, then adding chorus effect through da
+  59:myFirstPedal.cpp **** 		wet = in[0][i];
+  60:myFirstPedal.cpp **** 		wet = lpf.Process(wet);
+  61:myFirstPedal.cpp **** 		wet = chorus.Process(wet);
+  62:myFirstPedal.cpp **** 		out[0][i] = wet;
+  63:myFirstPedal.cpp **** 
+  64:myFirstPedal.cpp **** 		if(bypass){
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 14
+
+
+  65:myFirstPedal.cpp **** 			out[0][i] = in[0][i];
+  66:myFirstPedal.cpp **** 
+  67:myFirstPedal.cpp **** 		}else{
+  68:myFirstPedal.cpp **** 			out[0][i] = wet;
+  69:myFirstPedal.cpp **** 		}
+  70:myFirstPedal.cpp **** 
+  71:myFirstPedal.cpp **** 	}
+  72:myFirstPedal.cpp **** }
+  73:myFirstPedal.cpp **** 
+  74:myFirstPedal.cpp **** int main(void)
+  75:myFirstPedal.cpp **** {
+  76:myFirstPedal.cpp **** 	hw.Init();
+  77:myFirstPedal.cpp **** 	hw.SetAudioBlockSize(4); // number of samples handled per callback
+  78:myFirstPedal.cpp **** 	hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
+  79:myFirstPedal.cpp **** 	
+  80:myFirstPedal.cpp **** 	//For Chorus...
+  81:myFirstPedal.cpp **** 	float sample_rate = hw.AudioSampleRate();
+  82:myFirstPedal.cpp **** 
+  83:myFirstPedal.cpp **** 	InitalizeADC();
+  84:myFirstPedal.cpp **** 
+  85:myFirstPedal.cpp **** 	// Chrous initilaization - setting parameters and starting audio
+  86:myFirstPedal.cpp **** 	chorus.Init(sample_rate);
+  87:myFirstPedal.cpp **** 	chorus.SetFeedback(feedback);
+  88:myFirstPedal.cpp **** 	chorus.SetDelayMs(chrous_delayms);
+  89:myFirstPedal.cpp **** 	chorus.SetLfoDepth(depth);
+  90:myFirstPedal.cpp **** 	chorus.SetLfoFreq(rate);
+  91:myFirstPedal.cpp **** 
+  92:myFirstPedal.cpp **** 	// Low pass filter
+  93:myFirstPedal.cpp **** 	lpf.Init();
+  94:myFirstPedal.cpp **** 	lpf.SetFilterMode(OnePole::FILTER_MODE_LOW_PASS);
+  95:myFirstPedal.cpp **** 	lpf.SetFrequency(cutoff);
+  96:myFirstPedal.cpp **** 
+  97:myFirstPedal.cpp **** 	hw.StartAudio(AudioCallback);
+  98:myFirstPedal.cpp **** 	// End of Chorus Iniitalization
+  99:myFirstPedal.cpp **** 
+ 100:myFirstPedal.cpp **** 	while(1) {}
+ 101:myFirstPedal.cpp **** }
+ 102:myFirstPedal.cpp **** 
+ 103:myFirstPedal.cpp **** //Initializing analog to digital
+ 104:myFirstPedal.cpp **** void InitalizeADC(){
+ 151              		.loc 1 104 20 is_stmt 1 view -0
+ 152              		.cfi_startproc
+ 153              		@ args = 0, pretend = 0, frame = 72
+ 154              		@ frame_needed = 0, uses_anonymous_args = 0
+ 105:myFirstPedal.cpp **** 
+ 106:myFirstPedal.cpp **** 	// Declaring array of channels for potentiometers
+ 107:myFirstPedal.cpp **** 	AdcChannelConfig adcChannelConfig[NUM_ADC_CHANNELS];
+ 155              		.loc 1 107 2 view .LVU17
+ 108:myFirstPedal.cpp **** 	adcChannelConfig[KnobOne].InitSingle(POT1);
+ 156              		.loc 1 108 2 view .LVU18
+ 104:myFirstPedal.cpp **** 
+ 157              		.loc 1 104 20 is_stmt 0 view .LVU19
+ 158 0000 00B5     		push	{lr}
+ 159              		.cfi_def_cfa_offset 4
+ 160              		.cfi_offset 14, -4
+ 161              		.loc 1 108 38 view .LVU20
+ 162 0002 4FF40073 		mov	r3, #512
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 15
+
+
+ 104:myFirstPedal.cpp **** 
+ 163              		.loc 1 104 20 view .LVU21
+ 164 0006 95B0     		sub	sp, sp, #84
+ 165              		.cfi_def_cfa_offset 88
+ 166              		.loc 1 108 38 view .LVU22
+ 167 0008 0222     		movs	r2, #2
+ 168 000a ADF81430 		strh	r3, [sp, #20]	@ movhi
+ 169 000e 06A8     		add	r0, sp, #24
+ 170 0010 0599     		ldr	r1, [sp, #20]
+ 171 0012 FFF7FEFF 		bl	_ZN5daisy16AdcChannelConfig10InitSingleE12dsy_gpio_pinNS0_15ConversionSpeedE
+ 172              	.LVL4:
+ 109:myFirstPedal.cpp **** 	adcChannelConfig[KnobTwo].InitSingle(POT2);
+ 173              		.loc 1 109 2 is_stmt 1 view .LVU23
+ 174              		.loc 1 109 38 is_stmt 0 view .LVU24
+ 175 0016 4FF44073 		mov	r3, #768
+ 176 001a 0DF12A00 		add	r0, sp, #42
+ 177 001e 0222     		movs	r2, #2
+ 178 0020 ADF81430 		strh	r3, [sp, #20]	@ movhi
+ 179 0024 0599     		ldr	r1, [sp, #20]
+ 180 0026 FFF7FEFF 		bl	_ZN5daisy16AdcChannelConfig10InitSingleE12dsy_gpio_pinNS0_15ConversionSpeedE
+ 181              	.LVL5:
+ 110:myFirstPedal.cpp **** 	adcChannelConfig[KnobThree].InitSingle(POT3);
+ 182              		.loc 1 110 2 is_stmt 1 view .LVU25
+ 183              		.loc 1 110 40 is_stmt 0 view .LVU26
+ 184 002a 4FF48063 		mov	r3, #1024
+ 185 002e 0FA8     		add	r0, sp, #60
+ 186 0030 0222     		movs	r2, #2
+ 187 0032 ADF81430 		strh	r3, [sp, #20]	@ movhi
+ 188 0036 0599     		ldr	r1, [sp, #20]
+ 189 0038 FFF7FEFF 		bl	_ZN5daisy16AdcChannelConfig10InitSingleE12dsy_gpio_pinNS0_15ConversionSpeedE
+ 190              	.LVL6:
+ 111:myFirstPedal.cpp **** 
+ 112:myFirstPedal.cpp **** 	//Initiliazing LED
+ 113:myFirstPedal.cpp **** 	led.Init(LED, GPIO::Mode::OUTPUT, GPIO::Pull::NOPULL);
+ 191              		.loc 1 113 2 is_stmt 1 view .LVU27
+ 192              		.loc 1 113 10 is_stmt 0 view .LVU28
+ 193 003c 40F20171 		movw	r1, #1793
+ 194 0040 0023     		movs	r3, #0
+ 195 0042 0122     		movs	r2, #1
+ 196 0044 ADF81010 		strh	r1, [sp, #16]	@ movhi
+ 197 0048 0499     		ldr	r1, [sp, #16]
+ 198 004a 0093     		str	r3, [sp]
+ 199 004c 1048     		ldr	r0, .L8
+ 200 004e FFF7FEFF 		bl	_ZN5daisy4GPIO4InitENS_3PinENS0_4ModeENS0_4PullENS0_5SpeedE
+ 201              	.LVL7:
+ 114:myFirstPedal.cpp **** 
+ 115:myFirstPedal.cpp **** 	// Initiliazing footswitch
+ 116:myFirstPedal.cpp **** 	footswitch.Init(SWITCH);
+ 202              		.loc 1 116 2 is_stmt 1 view .LVU29
+ 203              		.loc 1 116 17 is_stmt 0 view .LVU30
+ 204 0052 40F20323 		movw	r3, #515
+ 205 0056 9FED0F0A 		vldr.32	s0, .L8+4
+ 206 005a ADF81430 		strh	r3, [sp, #20]	@ movhi
+ 207 005e 0599     		ldr	r1, [sp, #20]
+ 208 0060 0D48     		ldr	r0, .L8+8
+ 209 0062 FFF7FEFF 		bl	_ZN5daisy6Switch4InitE12dsy_gpio_pinf
+ 210              	.LVL8:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 16
+
+
+ 117:myFirstPedal.cpp **** 	
+ 118:myFirstPedal.cpp **** 
+ 119:myFirstPedal.cpp **** 	// LED matches bypass state
+ 120:myFirstPedal.cpp **** 	hw.SetLed(!bypass);
+ 211              		.loc 1 120 2 is_stmt 1 view .LVU31
+ 212              		.loc 1 120 11 is_stmt 0 view .LVU32
+ 213 0066 0D4B     		ldr	r3, .L8+12
+ 214 0068 0D48     		ldr	r0, .L8+16
+ 215 006a 1978     		ldrb	r1, [r3]	@ zero_extendqisi2
+ 216 006c 81F00101 		eor	r1, r1, #1
+ 217 0070 FFF7FEFF 		bl	_ZN5daisy9DaisySeed6SetLedEb
+ 218              	.LVL9:
+ 121:myFirstPedal.cpp **** 
+ 122:myFirstPedal.cpp **** 
+ 123:myFirstPedal.cpp **** 	//Telling what is being used to the hardware
+ 124:myFirstPedal.cpp **** 	hw.adc.Init(adcChannelConfig, NUM_ADC_CHANNELS);
+ 219              		.loc 1 124 2 is_stmt 1 view .LVU33
+ 220              		.loc 1 124 13 is_stmt 0 view .LVU34
+ 221 0074 0B4B     		ldr	r3, .L8+20
+ 222 0076 0322     		movs	r2, #3
+ 223 0078 06A9     		add	r1, sp, #24
+ 224 007a 0393     		str	r3, [sp, #12]
+ 225 007c 0423     		movs	r3, #4
+ 226 007e 0398     		ldr	r0, [sp, #12]
+ 227 0080 FFF7FEFF 		bl	_ZN5daisy9AdcHandle4InitEPNS_16AdcChannelConfigEjNS0_12OverSamplingE
+ 228              	.LVL10:
+ 125:myFirstPedal.cpp **** 	hw.adc.Start();
+ 229              		.loc 1 125 2 is_stmt 1 view .LVU35
+ 230              		.loc 1 125 14 is_stmt 0 view .LVU36
+ 231 0084 0398     		ldr	r0, [sp, #12]
+ 232 0086 FFF7FEFF 		bl	_ZN5daisy9AdcHandle5StartEv
+ 233              	.LVL11:
+ 126:myFirstPedal.cpp **** }
+ 234              		.loc 1 126 1 view .LVU37
+ 235 008a 15B0     		add	sp, sp, #84
+ 236              		.cfi_def_cfa_offset 4
+ 237              		@ sp needed
+ 238 008c 00BD     		pop	{pc}
+ 239              	.L9:
+ 240 008e 00BF     		.align	2
+ 241              	.L8:
+ 242 0090 00000000 		.word	led
+ 243 0094 00000000 		.word	0
+ 244 0098 00000000 		.word	footswitch
+ 245 009c 00000000 		.word	bypass
+ 246 00a0 00000000 		.word	hw
+ 247 00a4 18000000 		.word	hw+24
+ 248              		.cfi_endproc
+ 249              	.LFE4694:
+ 251              		.section	.text.startup.main,"ax",%progbits
+ 252              		.align	1
+ 253              		.p2align 2,,3
+ 254              		.global	main
+ 255              		.syntax unified
+ 256              		.thumb
+ 257              		.thumb_func
+ 259              	main:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 17
+
+
+ 260              	.LFB4693:
+  75:myFirstPedal.cpp **** 	hw.Init();
+ 261              		.loc 1 75 1 is_stmt 1 view -0
+ 262              		.cfi_startproc
+ 263              		@ args = 0, pretend = 0, frame = 0
+ 264              		@ frame_needed = 0, uses_anonymous_args = 0
+  76:myFirstPedal.cpp **** 	hw.SetAudioBlockSize(4); // number of samples handled per callback
+ 265              		.loc 1 76 2 view .LVU39
+  75:myFirstPedal.cpp **** 	hw.Init();
+ 266              		.loc 1 75 1 is_stmt 0 view .LVU40
+ 267 0000 10B5     		push	{r4, lr}
+ 268              		.cfi_def_cfa_offset 8
+ 269              		.cfi_offset 4, -8
+ 270              		.cfi_offset 14, -4
+  76:myFirstPedal.cpp **** 	hw.SetAudioBlockSize(4); // number of samples handled per callback
+ 271              		.loc 1 76 9 view .LVU41
+ 272 0002 0021     		movs	r1, #0
+ 273 0004 2A48     		ldr	r0, .L13
+ 274              	.LBB202:
+ 275              	.LBB203:
+ 276              	.LBB204:
+ 277              	.LBB205:
+  31:../../DaisySP//Source/Filters/onepole.h **** 
+  32:../../DaisySP//Source/Filters/onepole.h ****     /**
+  33:../../DaisySP//Source/Filters/onepole.h ****      * @brief Operational modes of the filter
+  34:../../DaisySP//Source/Filters/onepole.h ****      * - LOW_PASS = cuts out high frequency sound, lets low frequency sound pass through
+  35:../../DaisySP//Source/Filters/onepole.h ****      * - HIGH_PASS = cuts out low frequency sound, lets high frequency sound pass through
+  36:../../DaisySP//Source/Filters/onepole.h ****      */
+  37:../../DaisySP//Source/Filters/onepole.h ****     enum FilterMode
+  38:../../DaisySP//Source/Filters/onepole.h ****     {
+  39:../../DaisySP//Source/Filters/onepole.h ****         FILTER_MODE_LOW_PASS,
+  40:../../DaisySP//Source/Filters/onepole.h ****         FILTER_MODE_HIGH_PASS
+  41:../../DaisySP//Source/Filters/onepole.h ****     };
+  42:../../DaisySP//Source/Filters/onepole.h **** 
+  43:../../DaisySP//Source/Filters/onepole.h ****     /** Initializes the module */
+  44:../../DaisySP//Source/Filters/onepole.h ****     void Init()
+  45:../../DaisySP//Source/Filters/onepole.h ****     {
+  46:../../DaisySP//Source/Filters/onepole.h ****         Reset();
+  47:../../DaisySP//Source/Filters/onepole.h ****         mode_ = FILTER_MODE_LOW_PASS;
+  48:../../DaisySP//Source/Filters/onepole.h ****     }
+  49:../../DaisySP//Source/Filters/onepole.h **** 
+  50:../../DaisySP//Source/Filters/onepole.h ****     /** Reset the module to its default state */
+  51:../../DaisySP//Source/Filters/onepole.h ****     inline void Reset() { state_ = 0.0f; }
+ 278              		.loc 9 51 34 view .LVU42
+ 279 0006 2B4C     		ldr	r4, .L13+4
+ 280              	.LBE205:
+ 281              	.LBE204:
+ 282              	.LBE203:
+ 283              	.LBE202:
+  75:myFirstPedal.cpp **** 	hw.Init();
+ 284              		.loc 1 75 1 view .LVU43
+ 285 0008 2DED028B 		vpush.64	{d8}
+ 286              		.cfi_def_cfa_offset 16
+ 287              		.cfi_offset 80, -16
+ 288              		.cfi_offset 81, -12
+  76:myFirstPedal.cpp **** 	hw.SetAudioBlockSize(4); // number of samples handled per callback
+ 289              		.loc 1 76 9 view .LVU44
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 18
+
+
+ 290 000c FFF7FEFF 		bl	_ZN5daisy9DaisySeed4InitEb
+ 291              	.LVL12:
+  77:myFirstPedal.cpp **** 	hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
+ 292              		.loc 1 77 2 is_stmt 1 view .LVU45
+  77:myFirstPedal.cpp **** 	hw.SetAudioSampleRate(SaiHandle::Config::SampleRate::SAI_48KHZ);
+ 293              		.loc 1 77 22 is_stmt 0 view .LVU46
+ 294 0010 0421     		movs	r1, #4
+ 295 0012 2748     		ldr	r0, .L13
+ 296 0014 FFF7FEFF 		bl	_ZN5daisy9DaisySeed17SetAudioBlockSizeEj
+ 297              	.LVL13:
+  78:myFirstPedal.cpp **** 	
+ 298              		.loc 1 78 2 is_stmt 1 view .LVU47
+  78:myFirstPedal.cpp **** 	
+ 299              		.loc 1 78 23 is_stmt 0 view .LVU48
+ 300 0018 0321     		movs	r1, #3
+ 301 001a 2548     		ldr	r0, .L13
+ 302 001c FFF7FEFF 		bl	_ZN5daisy9DaisySeed18SetAudioSampleRateENS_9SaiHandle6Config10SampleRateE
+ 303              	.LVL14:
+  81:myFirstPedal.cpp **** 
+ 304              		.loc 1 81 2 is_stmt 1 view .LVU49
+  81:myFirstPedal.cpp **** 
+ 305              		.loc 1 81 40 is_stmt 0 view .LVU50
+ 306 0020 2348     		ldr	r0, .L13
+ 307 0022 FFF7FEFF 		bl	_ZN5daisy9DaisySeed15AudioSampleRateEv
+ 308              	.LVL15:
+ 309 0026 B0EE408A 		vmov.f32	s16, s0
+ 310              	.LVL16:
+  83:myFirstPedal.cpp **** 
+ 311              		.loc 1 83 2 is_stmt 1 view .LVU51
+  83:myFirstPedal.cpp **** 
+ 312              		.loc 1 83 14 is_stmt 0 view .LVU52
+ 313 002a FFF7FEFF 		bl	_Z12InitalizeADCv
+ 314              	.LVL17:
+  86:myFirstPedal.cpp **** 	chorus.SetFeedback(feedback);
+ 315              		.loc 1 86 2 is_stmt 1 view .LVU53
+  86:myFirstPedal.cpp **** 	chorus.SetFeedback(feedback);
+ 316              		.loc 1 86 13 is_stmt 0 view .LVU54
+ 317 002e 2248     		ldr	r0, .L13+8
+ 318 0030 B0EE480A 		vmov.f32	s0, s16
+ 319 0034 FFF7FEFF 		bl	_ZN7daisysp6Chorus4InitEf
+ 320              	.LVL18:
+  87:myFirstPedal.cpp **** 	chorus.SetDelayMs(chrous_delayms);
+ 321              		.loc 1 87 2 is_stmt 1 view .LVU55
+  87:myFirstPedal.cpp **** 	chorus.SetDelayMs(chrous_delayms);
+ 322              		.loc 1 87 20 is_stmt 0 view .LVU56
+ 323 0038 204B     		ldr	r3, .L13+12
+ 324 003a 1F48     		ldr	r0, .L13+8
+ 325 003c 93ED000A 		vldr.32	s0, [r3]
+ 326 0040 FFF7FEFF 		bl	_ZN7daisysp6Chorus11SetFeedbackEf
+ 327              	.LVL19:
+  88:myFirstPedal.cpp **** 	chorus.SetLfoDepth(depth);
+ 328              		.loc 1 88 2 is_stmt 1 view .LVU57
+  88:myFirstPedal.cpp **** 	chorus.SetLfoDepth(depth);
+ 329              		.loc 1 88 19 is_stmt 0 view .LVU58
+ 330 0044 1E4B     		ldr	r3, .L13+16
+ 331 0046 1C48     		ldr	r0, .L13+8
+ 332 0048 93ED000A 		vldr.32	s0, [r3]
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 19
+
+
+ 333 004c FFF7FEFF 		bl	_ZN7daisysp6Chorus10SetDelayMsEf
+ 334              	.LVL20:
+  89:myFirstPedal.cpp **** 	chorus.SetLfoFreq(rate);
+ 335              		.loc 1 89 2 is_stmt 1 view .LVU59
+  89:myFirstPedal.cpp **** 	chorus.SetLfoFreq(rate);
+ 336              		.loc 1 89 20 is_stmt 0 view .LVU60
+ 337 0050 1C4B     		ldr	r3, .L13+20
+ 338 0052 1948     		ldr	r0, .L13+8
+ 339 0054 93ED000A 		vldr.32	s0, [r3]
+ 340 0058 FFF7FEFF 		bl	_ZN7daisysp6Chorus11SetLfoDepthEf
+ 341              	.LVL21:
+  90:myFirstPedal.cpp **** 
+ 342              		.loc 1 90 2 is_stmt 1 view .LVU61
+  90:myFirstPedal.cpp **** 
+ 343              		.loc 1 90 19 is_stmt 0 view .LVU62
+ 344 005c 1A4B     		ldr	r3, .L13+24
+ 345 005e 1648     		ldr	r0, .L13+8
+ 346 0060 93ED000A 		vldr.32	s0, [r3]
+ 347 0064 FFF7FEFF 		bl	_ZN7daisysp6Chorus10SetLfoFreqEf
+ 348              	.LVL22:
+  93:myFirstPedal.cpp **** 	lpf.SetFilterMode(OnePole::FILTER_MODE_LOW_PASS);
+ 349              		.loc 1 93 2 is_stmt 1 view .LVU63
+ 350              	.LBB216:
+ 351              	.LBI202:
+  44:../../DaisySP//Source/Filters/onepole.h ****     {
+ 352              		.loc 9 44 10 view .LVU64
+ 353              	.LBB212:
+  46:../../DaisySP//Source/Filters/onepole.h ****         mode_ = FILTER_MODE_LOW_PASS;
+ 354              		.loc 9 46 9 view .LVU65
+ 355              	.LBB209:
+ 356              	.LBI204:
+ 357              		.loc 9 51 17 view .LVU66
+ 358              	.LBB206:
+ 359              		.loc 9 51 27 view .LVU67
+ 360              	.LBE206:
+ 361              	.LBE209:
+ 362              	.LBE212:
+ 363              	.LBE216:
+  95:myFirstPedal.cpp **** 
+ 364              		.loc 1 95 18 is_stmt 0 view .LVU68
+ 365 0068 184B     		ldr	r3, .L13+28
+ 366              	.LBB217:
+ 367              	.LBB218:
+  52:../../DaisySP//Source/Filters/onepole.h **** 
+  53:../../DaisySP//Source/Filters/onepole.h ****     /** Set the filter cutoff frequency
+  54:../../DaisySP//Source/Filters/onepole.h ****     *   \param freq Cutoff frequency. Valid range from 0 to .497f
+  55:../../DaisySP//Source/Filters/onepole.h ****     */
+  56:../../DaisySP//Source/Filters/onepole.h ****     inline void SetFrequency(float freq)
+  57:../../DaisySP//Source/Filters/onepole.h ****     {
+  58:../../DaisySP//Source/Filters/onepole.h ****         // Clip coefficient to about 100.
+  59:../../DaisySP//Source/Filters/onepole.h ****         freq = freq < 0.497f ? freq : 0.497f;
+  60:../../DaisySP//Source/Filters/onepole.h **** 
+  61:../../DaisySP//Source/Filters/onepole.h ****         g_  = tanf(PI_F * freq);
+ 368              		.loc 9 61 19 view .LVU69
+ 369 006a 9FED197A 		vldr.32	s14, .L13+32
+ 370              	.LBE218:
+ 371              	.LBE217:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 20
+
+
+ 372              	.LBB223:
+ 373              	.LBB213:
+ 374              	.LBB210:
+ 375              	.LBB207:
+  51:../../DaisySP//Source/Filters/onepole.h **** 
+ 376              		.loc 9 51 34 view .LVU70
+ 377 006e 0022     		movs	r2, #0
+ 378              	.LBE207:
+ 379              	.LBE210:
+ 380              	.LBE213:
+ 381              	.LBE223:
+  95:myFirstPedal.cpp **** 
+ 382              		.loc 1 95 18 view .LVU71
+ 383 0070 D3ED007A 		vldr.32	s15, [r3]
+ 384              	.LBB224:
+ 385              	.LBB214:
+  47:../../DaisySP//Source/Filters/onepole.h ****     }
+ 386              		.loc 9 47 15 view .LVU72
+ 387 0074 0023     		movs	r3, #0
+ 388              	.LBE214:
+ 389              	.LBE224:
+ 390              	.LBB225:
+ 391              	.LBB219:
+ 392              		.loc 9 61 19 view .LVU73
+ 393 0076 9FED170A 		vldr.32	s0, .L13+36
+ 394 007a B4EEE77A 		vcmpe.f32	s14, s15
+ 395              	.LBE219:
+ 396              	.LBE225:
+ 397              	.LBB226:
+ 398              	.LBB215:
+ 399              	.LBB211:
+ 400              	.LBB208:
+  51:../../DaisySP//Source/Filters/onepole.h **** 
+ 401              		.loc 9 51 34 view .LVU74
+ 402 007e A260     		str	r2, [r4, #8]	@ float
+ 403              	.LVL23:
+  51:../../DaisySP//Source/Filters/onepole.h **** 
+ 404              		.loc 9 51 34 view .LVU75
+ 405              	.LBE208:
+ 406              	.LBE211:
+  47:../../DaisySP//Source/Filters/onepole.h ****     }
+ 407              		.loc 9 47 9 is_stmt 1 view .LVU76
+  47:../../DaisySP//Source/Filters/onepole.h ****     }
+ 408              		.loc 9 47 15 is_stmt 0 view .LVU77
+ 409 0080 2373     		strb	r3, [r4, #12]
+ 410              	.LVL24:
+  47:../../DaisySP//Source/Filters/onepole.h ****     }
+ 411              		.loc 9 47 15 view .LVU78
+ 412              	.LBE215:
+ 413              	.LBE226:
+  94:myFirstPedal.cpp **** 	lpf.SetFrequency(cutoff);
+ 414              		.loc 1 94 2 is_stmt 1 view .LVU79
+  95:myFirstPedal.cpp **** 
+ 415              		.loc 1 95 2 view .LVU80
+ 416              	.LBB227:
+ 417              	.LBI217:
+  56:../../DaisySP//Source/Filters/onepole.h ****     {
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 21
+
+
+ 418              		.loc 9 56 17 view .LVU81
+ 419              	.LBB220:
+  59:../../DaisySP//Source/Filters/onepole.h **** 
+ 420              		.loc 9 59 9 view .LVU82
+ 421              		.loc 9 61 9 view .LVU83
+ 422              		.loc 9 61 19 is_stmt 0 view .LVU84
+ 423 0082 F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 424 0086 77FE877A 		vselgt.f32	s15, s15, s14
+ 425              	.LVL25:
+ 426              		.loc 9 61 19 view .LVU85
+ 427 008a 27EE800A 		vmul.f32	s0, s15, s0
+ 428 008e FFF7FEFF 		bl	tanf
+ 429              	.LVL26:
+  62:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 430              		.loc 9 62 26 view .LVU86
+ 431 0092 F7EE007A 		vmov.f32	s15, #1.0e+0
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 432              		.loc 9 61 13 discriminator 1 view .LVU87
+ 433 0096 84ED000A 		vstr.32	s0, [r4]
+ 434              		.loc 9 62 9 is_stmt 1 view .LVU88
+ 435              	.LBE220:
+ 436              	.LBE227:
+  97:myFirstPedal.cpp **** 	// End of Chorus Iniitalization
+ 437              		.loc 1 97 15 is_stmt 0 view .LVU89
+ 438 009a 0F49     		ldr	r1, .L13+40
+ 439              	.LBB228:
+ 440              	.LBB221:
+ 441              		.loc 9 62 26 view .LVU90
+ 442 009c 30EE270A 		vadd.f32	s0, s0, s15
+ 443              	.LBE221:
+ 444              	.LBE228:
+  97:myFirstPedal.cpp **** 	// End of Chorus Iniitalization
+ 445              		.loc 1 97 15 view .LVU91
+ 446 00a0 0348     		ldr	r0, .L13
+ 447              	.LBB229:
+ 448              	.LBB222:
+ 449              		.loc 9 62 19 view .LVU92
+ 450 00a2 87EE807A 		vdiv.f32	s14, s15, s0
+ 451              		.loc 9 62 13 view .LVU93
+ 452 00a6 84ED017A 		vstr.32	s14, [r4, #4]
+ 453              	.LVL27:
+ 454              		.loc 9 62 13 view .LVU94
+ 455              	.LBE222:
+ 456              	.LBE229:
+  97:myFirstPedal.cpp **** 	// End of Chorus Iniitalization
+ 457              		.loc 1 97 2 is_stmt 1 view .LVU95
+  97:myFirstPedal.cpp **** 	// End of Chorus Iniitalization
+ 458              		.loc 1 97 15 is_stmt 0 view .LVU96
+ 459 00aa FFF7FEFF 		bl	_ZN5daisy9DaisySeed10StartAudioEPFvPKPKfPPfjE
+ 460              	.LVL28:
+ 461              	.L11:
+ 100:myFirstPedal.cpp **** }
+ 462              		.loc 1 100 2 is_stmt 1 view .LVU97
+ 100:myFirstPedal.cpp **** }
+ 463              		.loc 1 100 2 view .LVU98
+ 464 00ae FEE7     		b	.L11
+ 465              	.L14:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 22
+
+
+ 466              		.align	2
+ 467              	.L13:
+ 468 00b0 00000000 		.word	hw
+ 469 00b4 00000000 		.word	lpf
+ 470 00b8 00000000 		.word	chorus
+ 471 00bc 00000000 		.word	feedback
+ 472 00c0 00000000 		.word	chrous_delayms
+ 473 00c4 00000000 		.word	depth
+ 474 00c8 00000000 		.word	rate
+ 475 00cc 00000000 		.word	cutoff
+ 476 00d0 C976FE3E 		.word	1056863945
+ 477 00d4 DB0F4940 		.word	1078530011
+ 478 00d8 00000000 		.word	_Z13AudioCallbackPKPKfPPfj
+ 479              		.cfi_endproc
+ 480              	.LFE4693:
+ 482              		.section	.text._Z10ProcessADCv,"ax",%progbits
+ 483              		.align	1
+ 484              		.p2align 2,,3
+ 485              		.global	_Z10ProcessADCv
+ 486              		.syntax unified
+ 487              		.thumb
+ 488              		.thumb_func
+ 490              	_Z10ProcessADCv:
+ 491              	.LFB4695:
+ 127:myFirstPedal.cpp **** 
+ 128:myFirstPedal.cpp **** //Processing and putting into variables
+ 129:myFirstPedal.cpp **** void ProcessADC(){
+ 492              		.loc 1 129 18 view -0
+ 493              		.cfi_startproc
+ 494              		@ args = 0, pretend = 0, frame = 0
+ 495              		@ frame_needed = 0, uses_anonymous_args = 0
+ 130:myFirstPedal.cpp **** 
+ 131:myFirstPedal.cpp **** 	footswitch.Debounce(); //Check to see if it is on
+ 496              		.loc 1 131 2 view .LVU100
+ 129:myFirstPedal.cpp **** 
+ 497              		.loc 1 129 18 is_stmt 0 view .LVU101
+ 498 0000 70B5     		push	{r4, r5, r6, lr}
+ 499              		.cfi_def_cfa_offset 16
+ 500              		.cfi_offset 4, -16
+ 501              		.cfi_offset 5, -12
+ 502              		.cfi_offset 6, -8
+ 503              		.cfi_offset 14, -4
+ 504              		.loc 1 131 21 view .LVU102
+ 505 0002 404C     		ldr	r4, .L21
+ 129:myFirstPedal.cpp **** 
+ 506              		.loc 1 129 18 view .LVU103
+ 507 0004 2DED028B 		vpush.64	{d8}
+ 508              		.cfi_def_cfa_offset 24
+ 509              		.cfi_offset 80, -24
+ 510              		.cfi_offset 81, -20
+ 511              		.loc 1 131 21 view .LVU104
+ 512 0008 2046     		mov	r0, r4
+ 513 000a FFF7FEFF 		bl	_ZN5daisy6Switch8DebounceEv
+ 514              	.LVL29:
+ 132:myFirstPedal.cpp **** 	bypass ^= footswitch.RisingEdge(); // Changes state of footswitch based on bit-wise operation
+ 515              		.loc 1 132 2 is_stmt 1 view .LVU105
+ 516              	.LBB255:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 23
+
+
+ 517              	.LBI255:
+  43:../../libDaisy//src/hid/switch.h **** 
+  44:../../libDaisy//src/hid/switch.h ****     /** 
+  45:../../libDaisy//src/hid/switch.h ****     Initializes the switch object with a given port/pin combo.
+  46:../../libDaisy//src/hid/switch.h ****     \param pin port/pin object to tell the switch which hardware pin to use.
+  47:../../libDaisy//src/hid/switch.h ****     \param update_rate Does nothing. Backwards compatibility until next breaking update.
+  48:../../libDaisy//src/hid/switch.h ****     \param t switch type -- Default: TYPE_MOMENTARY
+  49:../../libDaisy//src/hid/switch.h ****     \param pol switch polarity -- Default: POLARITY_INVERTED
+  50:../../libDaisy//src/hid/switch.h ****     \param pu switch pull up/down -- Default: PULL_UP
+  51:../../libDaisy//src/hid/switch.h ****     */
+  52:../../libDaisy//src/hid/switch.h ****     void
+  53:../../libDaisy//src/hid/switch.h ****     Init(dsy_gpio_pin pin, float update_rate, Type t, Polarity pol, Pull pu);
+  54:../../libDaisy//src/hid/switch.h **** 
+  55:../../libDaisy//src/hid/switch.h ****     /**
+  56:../../libDaisy//src/hid/switch.h ****        Simplified Init.
+  57:../../libDaisy//src/hid/switch.h ****        \param pin port/pin object to tell the switch which hardware pin to use.
+  58:../../libDaisy//src/hid/switch.h ****        \param update_rate Left for backwards compatibility until next breaking change.
+  59:../../libDaisy//src/hid/switch.h ****     */
+  60:../../libDaisy//src/hid/switch.h ****     void Init(dsy_gpio_pin pin, float update_rate = 0.f);
+  61:../../libDaisy//src/hid/switch.h **** 
+  62:../../libDaisy//src/hid/switch.h ****     /** 
+  63:../../libDaisy//src/hid/switch.h ****     Called at update_rate to debounce and handle timing for the switch.
+  64:../../libDaisy//src/hid/switch.h ****     In order for events not to be missed, its important that the Edge/Pressed checks
+  65:../../libDaisy//src/hid/switch.h ****     be made at the same rate as the debounce function is being called.
+  66:../../libDaisy//src/hid/switch.h ****     */
+  67:../../libDaisy//src/hid/switch.h ****     void Debounce();
+  68:../../libDaisy//src/hid/switch.h **** 
+  69:../../libDaisy//src/hid/switch.h ****     /** \return true if a button was just pressed. */
+  70:../../libDaisy//src/hid/switch.h ****     inline bool RisingEdge() const { return updated_ ? state_ == 0x7f : false; }
+ 518              		.loc 2 70 17 view .LVU106
+ 519              	.LBB256:
+ 520              		.loc 2 70 38 view .LVU107
+ 521              		.loc 2 70 45 is_stmt 0 view .LVU108
+ 522 000e 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 523              		.loc 2 70 54 view .LVU109
+ 524 0010 2BB1     		cbz	r3, .L16
+ 525              		.loc 2 70 73 discriminator 1 view .LVU110
+ 526 0012 A37A     		ldrb	r3, [r4, #10]	@ zero_extendqisi2
+ 527 0014 A3F17F03 		sub	r3, #127
+ 528 0018 B3FA83F3 		clz	r3, r3
+ 529 001c 5B09     		lsrs	r3, r3, #5
+ 530              	.L16:
+ 531              	.LVL30:
+ 532              		.loc 2 70 73 discriminator 1 view .LVU111
+ 533              	.LBE256:
+ 534              	.LBE255:
+ 535              		.loc 1 132 9 discriminator 1 view .LVU112
+ 536 001e 3A4A     		ldr	r2, .L21+4
+ 537              	.LBB257:
+ 538              	.LBB258:
+ 539              	.LBB259:
+ 540              	.LBB260:
+ 541              	.LBB261:
+ 542              		.file 10 "../../DaisySP//Source/Utility/dsp.h"
+   1:../../DaisySP//Source/Utility/dsp.h **** /*
+   2:../../DaisySP//Source/Utility/dsp.h **** Copyright (c) 2020 Electrosmith, Corp, Emilie Gillet
+   3:../../DaisySP//Source/Utility/dsp.h **** 
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 24
+
+
+   4:../../DaisySP//Source/Utility/dsp.h **** Use of this source code is governed by an MIT-style
+   5:../../DaisySP//Source/Utility/dsp.h **** license that can be found in the LICENSE file or at
+   6:../../DaisySP//Source/Utility/dsp.h **** https://opensource.org/licenses/MIT.
+   7:../../DaisySP//Source/Utility/dsp.h **** */
+   8:../../DaisySP//Source/Utility/dsp.h **** 
+   9:../../DaisySP//Source/Utility/dsp.h **** /** Helpful defines, functions, and other utilities for use in/with daisysp modules.
+  10:../../DaisySP//Source/Utility/dsp.h **** */
+  11:../../DaisySP//Source/Utility/dsp.h **** #pragma once
+  12:../../DaisySP//Source/Utility/dsp.h **** #ifndef DSY_CORE_DSP
+  13:../../DaisySP//Source/Utility/dsp.h **** #define DSY_CORE_DSP
+  14:../../DaisySP//Source/Utility/dsp.h **** #include <cassert>
+  15:../../DaisySP//Source/Utility/dsp.h **** #include <cstdint>
+  16:../../DaisySP//Source/Utility/dsp.h **** #include <random>
+  17:../../DaisySP//Source/Utility/dsp.h **** #include <cmath>
+  18:../../DaisySP//Source/Utility/dsp.h **** 
+  19:../../DaisySP//Source/Utility/dsp.h **** /** PIs
+  20:../../DaisySP//Source/Utility/dsp.h **** */
+  21:../../DaisySP//Source/Utility/dsp.h **** #define PI_F 3.1415927410125732421875f
+  22:../../DaisySP//Source/Utility/dsp.h **** #define TWOPI_F (2.0f * PI_F)
+  23:../../DaisySP//Source/Utility/dsp.h **** #define HALFPI_F (PI_F * 0.5f)
+  24:../../DaisySP//Source/Utility/dsp.h **** #define DSY_MIN(in, mn) (in < mn ? in : mn)
+  25:../../DaisySP//Source/Utility/dsp.h **** #define DSY_MAX(in, mx) (in > mx ? in : mx)
+  26:../../DaisySP//Source/Utility/dsp.h **** #define DSY_CLAMP(in, mn, mx) (DSY_MIN(DSY_MAX(in, mn), mx))
+  27:../../DaisySP//Source/Utility/dsp.h **** #define DSY_COUNTOF(_arr) (sizeof(_arr) / sizeof(_arr[0]))
+  28:../../DaisySP//Source/Utility/dsp.h **** 
+  29:../../DaisySP//Source/Utility/dsp.h **** namespace daisysp
+  30:../../DaisySP//Source/Utility/dsp.h **** {
+  31:../../DaisySP//Source/Utility/dsp.h **** //Avoids division for random floats. e.g. rand() * kRandFrac
+  32:../../DaisySP//Source/Utility/dsp.h **** static constexpr float kRandFrac = 1.f / (float)RAND_MAX;
+  33:../../DaisySP//Source/Utility/dsp.h **** 
+  34:../../DaisySP//Source/Utility/dsp.h **** //Convert from semitones to other units. e.g. 2 ^ (kOneTwelfth * x)
+  35:../../DaisySP//Source/Utility/dsp.h **** static constexpr float kOneTwelfth = 1.f / 12.f;
+  36:../../DaisySP//Source/Utility/dsp.h **** 
+  37:../../DaisySP//Source/Utility/dsp.h **** /** efficient floating point min/max
+  38:../../DaisySP//Source/Utility/dsp.h **** c/o stephen mccaul
+  39:../../DaisySP//Source/Utility/dsp.h **** */
+  40:../../DaisySP//Source/Utility/dsp.h **** inline float fmax(float a, float b)
+  41:../../DaisySP//Source/Utility/dsp.h **** {
+  42:../../DaisySP//Source/Utility/dsp.h ****     float r;
+  43:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+  44:../../DaisySP//Source/Utility/dsp.h ****     asm("vmaxnm.f32 %[d], %[n], %[m]" : [d] "=t"(r) : [n] "t"(a), [m] "t"(b) :);
+  45:../../DaisySP//Source/Utility/dsp.h **** #else
+  46:../../DaisySP//Source/Utility/dsp.h ****     r = (a > b) ? a : b;
+  47:../../DaisySP//Source/Utility/dsp.h **** #endif // __arm__
+  48:../../DaisySP//Source/Utility/dsp.h ****     return r;
+  49:../../DaisySP//Source/Utility/dsp.h **** }
+  50:../../DaisySP//Source/Utility/dsp.h **** 
+  51:../../DaisySP//Source/Utility/dsp.h **** inline float fmin(float a, float b)
+  52:../../DaisySP//Source/Utility/dsp.h **** {
+  53:../../DaisySP//Source/Utility/dsp.h ****     float r;
+  54:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+  55:../../DaisySP//Source/Utility/dsp.h ****     asm("vminnm.f32 %[d], %[n], %[m]" : [d] "=t"(r) : [n] "t"(a), [m] "t"(b) :);
+ 543              		.loc 10 55 5 view .LVU113
+ 544 0020 B7EE008A 		vmov.f32	s16, #1.0e+0
+ 545              	.LBE261:
+ 546              	.LBE260:
+ 547              	.LBE259:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 25
+
+
+ 548              	.LBE258:
+ 549              	.LBE257:
+ 133:myFirstPedal.cpp **** 	hw.SetLed(!bypass); // LED is turned on or off based on bypass
+ 550              		.loc 1 133 11 view .LVU114
+ 551 0024 3948     		ldr	r0, .L21+8
+ 132:myFirstPedal.cpp **** 	hw.SetLed(!bypass); // LED is turned on or off based on bypass
+ 552              		.loc 1 132 9 discriminator 1 view .LVU115
+ 553 0026 1178     		ldrb	r1, [r2]	@ zero_extendqisi2
+ 134:myFirstPedal.cpp **** 
+ 135:myFirstPedal.cpp **** 	// Getting distortion amount from knob four
+ 136:myFirstPedal.cpp **** 	// distortionAmount = hw.adc.GetFloat(KnobFour) * 50.0f + 1.0f;
+ 137:myFirstPedal.cpp **** 
+ 138:myFirstPedal.cpp **** 	//For Chorus...
+ 139:myFirstPedal.cpp **** 	rate = fmap(hw.adc.GetFloat(KnobOne), 0.1f, 5.0f, Mapping::EXP);
+ 554              		.loc 1 139 7 discriminator 2 view .LVU116
+ 555 0028 394E     		ldr	r6, .L21+12
+ 132:myFirstPedal.cpp **** 	hw.SetLed(!bypass); // LED is turned on or off based on bypass
+ 556              		.loc 1 132 9 discriminator 1 view .LVU117
+ 557 002a 81EA0304 		eor	r4, r1, r3
+ 133:myFirstPedal.cpp **** 
+ 558              		.loc 1 133 11 view .LVU118
+ 559 002e C91A     		subs	r1, r1, r3
+ 140:myFirstPedal.cpp **** 	depth = fmap(hw.adc.GetFloat(KnobTwo), 0.0f, 1.0f, Mapping::EXP);
+ 560              		.loc 1 140 8 discriminator 2 view .LVU119
+ 561 0030 384D     		ldr	r5, .L21+16
+ 133:myFirstPedal.cpp **** 
+ 562              		.loc 1 133 11 view .LVU120
+ 563 0032 B1FA81F1 		clz	r1, r1
+ 132:myFirstPedal.cpp **** 	hw.SetLed(!bypass); // LED is turned on or off based on bypass
+ 564              		.loc 1 132 9 discriminator 1 view .LVU121
+ 565 0036 1470     		strb	r4, [r2]
+ 133:myFirstPedal.cpp **** 
+ 566              		.loc 1 133 2 is_stmt 1 view .LVU122
+ 141:myFirstPedal.cpp **** 	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you ge
+ 567              		.loc 1 141 9 is_stmt 0 discriminator 2 view .LVU123
+ 568 0038 374C     		ldr	r4, .L21+20
+ 133:myFirstPedal.cpp **** 
+ 569              		.loc 1 133 11 view .LVU124
+ 570 003a 4909     		lsrs	r1, r1, #5
+ 571 003c FFF7FEFF 		bl	_ZN5daisy9DaisySeed6SetLedEb
+ 572              	.LVL31:
+ 139:myFirstPedal.cpp **** 	depth = fmap(hw.adc.GetFloat(KnobTwo), 0.0f, 1.0f, Mapping::EXP);
+ 573              		.loc 1 139 2 is_stmt 1 view .LVU125
+ 139:myFirstPedal.cpp **** 	depth = fmap(hw.adc.GetFloat(KnobTwo), 0.0f, 1.0f, Mapping::EXP);
+ 574              		.loc 1 139 13 is_stmt 0 view .LVU126
+ 575 0040 0021     		movs	r1, #0
+ 576 0042 3648     		ldr	r0, .L21+24
+ 577 0044 FFF7FEFF 		bl	_ZNK5daisy9AdcHandle8GetFloatEh
+ 578              	.LVL32:
+ 579              	.LBB272:
+ 580              	.LBI272:
+  56:../../DaisySP//Source/Utility/dsp.h **** #else
+  57:../../DaisySP//Source/Utility/dsp.h ****     r = (a < b) ? a : b;
+  58:../../DaisySP//Source/Utility/dsp.h **** #endif // __arm__
+  59:../../DaisySP//Source/Utility/dsp.h ****     return r;
+  60:../../DaisySP//Source/Utility/dsp.h **** }
+  61:../../DaisySP//Source/Utility/dsp.h **** 
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 26
+
+
+  62:../../DaisySP//Source/Utility/dsp.h **** /** quick fp clamp
+  63:../../DaisySP//Source/Utility/dsp.h **** */
+  64:../../DaisySP//Source/Utility/dsp.h **** inline float fclamp(float in, float min, float max)
+  65:../../DaisySP//Source/Utility/dsp.h **** {
+  66:../../DaisySP//Source/Utility/dsp.h ****     return fmin(fmax(in, min), max);
+  67:../../DaisySP//Source/Utility/dsp.h **** }
+  68:../../DaisySP//Source/Utility/dsp.h **** 
+  69:../../DaisySP//Source/Utility/dsp.h **** /** From Musicdsp.org "Fast power and root estimates for 32bit floats)
+  70:../../DaisySP//Source/Utility/dsp.h **** Original code by Stefan Stenzel
+  71:../../DaisySP//Source/Utility/dsp.h **** These are approximations
+  72:../../DaisySP//Source/Utility/dsp.h **** */
+  73:../../DaisySP//Source/Utility/dsp.h **** inline float fastpower(float f, int n)
+  74:../../DaisySP//Source/Utility/dsp.h **** {
+  75:../../DaisySP//Source/Utility/dsp.h ****     long *lp, l;
+  76:../../DaisySP//Source/Utility/dsp.h ****     lp = (long *)(&f);
+  77:../../DaisySP//Source/Utility/dsp.h ****     l  = *lp;
+  78:../../DaisySP//Source/Utility/dsp.h ****     l -= 0x3F800000;
+  79:../../DaisySP//Source/Utility/dsp.h ****     l <<= (n - 1);
+  80:../../DaisySP//Source/Utility/dsp.h ****     l += 0x3F800000;
+  81:../../DaisySP//Source/Utility/dsp.h ****     *lp = l;
+  82:../../DaisySP//Source/Utility/dsp.h ****     return f;
+  83:../../DaisySP//Source/Utility/dsp.h **** }
+  84:../../DaisySP//Source/Utility/dsp.h **** 
+  85:../../DaisySP//Source/Utility/dsp.h **** inline float fastroot(float f, int n)
+  86:../../DaisySP//Source/Utility/dsp.h **** {
+  87:../../DaisySP//Source/Utility/dsp.h ****     long *lp, l;
+  88:../../DaisySP//Source/Utility/dsp.h ****     lp = (long *)(&f);
+  89:../../DaisySP//Source/Utility/dsp.h ****     l  = *lp;
+  90:../../DaisySP//Source/Utility/dsp.h ****     l -= 0x3F800000;
+  91:../../DaisySP//Source/Utility/dsp.h ****     l >>= (n - 1);
+  92:../../DaisySP//Source/Utility/dsp.h ****     l += 0x3F800000;
+  93:../../DaisySP//Source/Utility/dsp.h ****     *lp = l;
+  94:../../DaisySP//Source/Utility/dsp.h ****     return f;
+  95:../../DaisySP//Source/Utility/dsp.h **** }
+  96:../../DaisySP//Source/Utility/dsp.h **** 
+  97:../../DaisySP//Source/Utility/dsp.h **** /** Significantly more efficient than fmodf(x, 1.0f) for calculating
+  98:../../DaisySP//Source/Utility/dsp.h ****  *  the decimal part of a floating point value.
+  99:../../DaisySP//Source/Utility/dsp.h ****  */
+ 100:../../DaisySP//Source/Utility/dsp.h **** inline float fastmod1f(float x)
+ 101:../../DaisySP//Source/Utility/dsp.h **** {
+ 102:../../DaisySP//Source/Utility/dsp.h ****     return x - static_cast<int>(x);
+ 103:../../DaisySP//Source/Utility/dsp.h **** }
+ 104:../../DaisySP//Source/Utility/dsp.h **** 
+ 105:../../DaisySP//Source/Utility/dsp.h **** /** From http://openaudio.blogspot.com/2017/02/faster-log10-and-pow.html
+ 106:../../DaisySP//Source/Utility/dsp.h **** No approximation, pow10f(x) gives a 90% speed increase over powf(10.f, x)
+ 107:../../DaisySP//Source/Utility/dsp.h **** */
+ 108:../../DaisySP//Source/Utility/dsp.h **** inline float pow10f(float f)
+ 109:../../DaisySP//Source/Utility/dsp.h **** {
+ 110:../../DaisySP//Source/Utility/dsp.h ****     return expf(2.302585092994046f * f);
+ 111:../../DaisySP//Source/Utility/dsp.h **** }
+ 112:../../DaisySP//Source/Utility/dsp.h **** 
+ 113:../../DaisySP//Source/Utility/dsp.h **** /* Original code for fastlog2f by Dr. Paul Beckmann from the ARM community forum, adapted from the 
+ 114:../../DaisySP//Source/Utility/dsp.h **** About 25% performance increase over std::log10f
+ 115:../../DaisySP//Source/Utility/dsp.h **** */
+ 116:../../DaisySP//Source/Utility/dsp.h **** inline float fastlog2f(float f)
+ 117:../../DaisySP//Source/Utility/dsp.h **** {
+ 118:../../DaisySP//Source/Utility/dsp.h ****     float frac;
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 27
+
+
+ 119:../../DaisySP//Source/Utility/dsp.h ****     int   exp;
+ 120:../../DaisySP//Source/Utility/dsp.h ****     frac = frexpf(fabsf(f), &exp);
+ 121:../../DaisySP//Source/Utility/dsp.h ****     f    = 1.23149591368684f;
+ 122:../../DaisySP//Source/Utility/dsp.h ****     f *= frac;
+ 123:../../DaisySP//Source/Utility/dsp.h ****     f += -4.11852516267426f;
+ 124:../../DaisySP//Source/Utility/dsp.h ****     f *= frac;
+ 125:../../DaisySP//Source/Utility/dsp.h ****     f += 6.02197014179219f;
+ 126:../../DaisySP//Source/Utility/dsp.h ****     f *= frac;
+ 127:../../DaisySP//Source/Utility/dsp.h ****     f += -3.13396450166353f;
+ 128:../../DaisySP//Source/Utility/dsp.h ****     f += exp;
+ 129:../../DaisySP//Source/Utility/dsp.h ****     return (f);
+ 130:../../DaisySP//Source/Utility/dsp.h **** }
+ 131:../../DaisySP//Source/Utility/dsp.h **** 
+ 132:../../DaisySP//Source/Utility/dsp.h **** inline float fastlog10f(float f)
+ 133:../../DaisySP//Source/Utility/dsp.h **** {
+ 134:../../DaisySP//Source/Utility/dsp.h ****     return fastlog2f(f) * 0.3010299956639812f;
+ 135:../../DaisySP//Source/Utility/dsp.h **** }
+ 136:../../DaisySP//Source/Utility/dsp.h **** 
+ 137:../../DaisySP//Source/Utility/dsp.h **** /** Midi to frequency helper
+ 138:../../DaisySP//Source/Utility/dsp.h **** */
+ 139:../../DaisySP//Source/Utility/dsp.h **** inline float mtof(float m)
+ 140:../../DaisySP//Source/Utility/dsp.h **** {
+ 141:../../DaisySP//Source/Utility/dsp.h ****     return powf(2, (m - 69.0f) / 12.0f) * 440.0f;
+ 142:../../DaisySP//Source/Utility/dsp.h **** }
+ 143:../../DaisySP//Source/Utility/dsp.h **** 
+ 144:../../DaisySP//Source/Utility/dsp.h **** 
+ 145:../../DaisySP//Source/Utility/dsp.h **** /** one pole lpf
+ 146:../../DaisySP//Source/Utility/dsp.h **** out is passed by reference, and must be retained between
+ 147:../../DaisySP//Source/Utility/dsp.h **** calls to properly filter the signal
+ 148:../../DaisySP//Source/Utility/dsp.h **** coeff can be calculated:
+ 149:../../DaisySP//Source/Utility/dsp.h **** coeff = 1.0 / (time * sample_rate) ; where time is in seconds
+ 150:../../DaisySP//Source/Utility/dsp.h **** */
+ 151:../../DaisySP//Source/Utility/dsp.h **** inline void fonepole(float &out, float in, float coeff)
+ 152:../../DaisySP//Source/Utility/dsp.h **** {
+ 153:../../DaisySP//Source/Utility/dsp.h ****     out += coeff * (in - out);
+ 154:../../DaisySP//Source/Utility/dsp.h **** }
+ 155:../../DaisySP//Source/Utility/dsp.h **** 
+ 156:../../DaisySP//Source/Utility/dsp.h **** /** Curves to use with the fmap function */
+ 157:../../DaisySP//Source/Utility/dsp.h **** enum class Mapping
+ 158:../../DaisySP//Source/Utility/dsp.h **** {
+ 159:../../DaisySP//Source/Utility/dsp.h ****     LINEAR,
+ 160:../../DaisySP//Source/Utility/dsp.h ****     EXP,
+ 161:../../DaisySP//Source/Utility/dsp.h ****     LOG,
+ 162:../../DaisySP//Source/Utility/dsp.h **** };
+ 163:../../DaisySP//Source/Utility/dsp.h **** 
+ 164:../../DaisySP//Source/Utility/dsp.h **** /** Maps a float between a specified range, using a specified curve.
+ 165:../../DaisySP//Source/Utility/dsp.h ****  *
+ 166:../../DaisySP//Source/Utility/dsp.h ****  *  \param in a value between 0 to 1 that will be mapped to the new range.
+ 167:../../DaisySP//Source/Utility/dsp.h ****  *  \param min the new minimum value
+ 168:../../DaisySP//Source/Utility/dsp.h ****  *  \param max the new maxmimum value
+ 169:../../DaisySP//Source/Utility/dsp.h ****  *  \param curve a Mapping Value to adjust the response curve of the transformation
+ 170:../../DaisySP//Source/Utility/dsp.h ****  *               defaults to Linear. @see Mapping
+ 171:../../DaisySP//Source/Utility/dsp.h ****  *
+ 172:../../DaisySP//Source/Utility/dsp.h ****  *  When using the log curve min and max, must be greater than zero.
+ 173:../../DaisySP//Source/Utility/dsp.h ****  *
+ 174:../../DaisySP//Source/Utility/dsp.h ****  *  \retval returns the transformed float within the new range.
+ 175:../../DaisySP//Source/Utility/dsp.h **** */
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 28
+
+
+ 176:../../DaisySP//Source/Utility/dsp.h **** inline float
+ 177:../../DaisySP//Source/Utility/dsp.h **** fmap(float in, float min, float max, Mapping curve = Mapping::LINEAR)
+ 581              		.loc 10 177 1 is_stmt 1 view .LVU127
+ 178:../../DaisySP//Source/Utility/dsp.h **** {
+ 179:../../DaisySP//Source/Utility/dsp.h ****     switch(curve)
+ 582              		.loc 10 179 5 view .LVU128
+ 583              	.LBB273:
+ 180:../../DaisySP//Source/Utility/dsp.h ****     {
+ 181:../../DaisySP//Source/Utility/dsp.h ****         case Mapping::EXP:
+ 584              		.loc 10 181 9 view .LVU129
+ 182:../../DaisySP//Source/Utility/dsp.h ****             return fclamp(min + (in * in) * (max - min), min, max);
+ 585              		.loc 10 182 13 view .LVU130
+ 586              	.LBB274:
+ 587              	.LBI274:
+  64:../../DaisySP//Source/Utility/dsp.h **** {
+ 588              		.loc 10 64 14 view .LVU131
+  66:../../DaisySP//Source/Utility/dsp.h **** }
+ 589              		.loc 10 66 5 view .LVU132
+ 590              	.LBB275:
+ 591              	.LBI275:
+  40:../../DaisySP//Source/Utility/dsp.h **** {
+ 592              		.loc 10 40 14 view .LVU133
+ 593              	.LBB276:
+  42:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 594              		.loc 10 42 5 view .LVU134
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 595              		.loc 10 44 5 view .LVU135
+ 596 0048 9FED357A 		vldr.32	s14, .L21+28
+ 597              	.LBE276:
+ 598              	.LBE275:
+ 599              	.LBE274:
+ 600              		.loc 10 182 37 is_stmt 0 view .LVU136
+ 601 004c 20EE000A 		vmul.f32	s0, s0, s0
+ 602              	.LVL33:
+ 603              	.LBB285:
+ 604              	.LBB279:
+ 605              	.LBB277:
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 606              		.loc 10 44 5 view .LVU137
+ 607 0050 9FED346A 		vldr.32	s12, .L21+32
+ 608 0054 F0EE477A 		vmov.f32	s15, s14
+ 609              	.LBE277:
+ 610              	.LBE279:
+ 611              	.LBE285:
+ 612              	.LBE273:
+ 613              	.LBE272:
+ 140:myFirstPedal.cpp **** 	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you ge
+ 614              		.loc 1 140 14 view .LVU138
+ 615 0058 0121     		movs	r1, #1
+ 616 005a 3048     		ldr	r0, .L21+24
+ 617              	.LBB288:
+ 618              	.LBB287:
+ 619              	.LBB286:
+ 620              	.LBB280:
+ 621              	.LBB281:
+  55:../../DaisySP//Source/Utility/dsp.h **** #else
+ 622              		.loc 10 55 5 view .LVU139
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 29
+
+
+ 623 005c F1EE046A 		vmov.f32	s13, #5.0e+0
+ 624              	.LBE281:
+ 625              	.LBE280:
+ 626              	.LBB283:
+ 627              	.LBB278:
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 628              		.loc 10 44 5 view .LVU140
+ 629 0060 E0EE067A 		vfma.f32	s15, s0, s12
+ 630              		.syntax unified
+ 631              	@ 44 "../../DaisySP//Source/Utility/dsp.h" 1
+ 632 0064 C7FE877A 		vmaxnm.f32 s15, s15, s14
+ 633              	@ 0 "" 2
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 634              		.loc 10 48 5 is_stmt 1 view .LVU141
+ 635              	.LVL34:
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 636              		.loc 10 48 5 is_stmt 0 view .LVU142
+ 637              		.thumb
+ 638              		.syntax unified
+ 639              	.LBE278:
+ 640              	.LBE283:
+ 641              	.LBB284:
+ 642              	.LBI280:
+  51:../../DaisySP//Source/Utility/dsp.h **** {
+ 643              		.loc 10 51 14 is_stmt 1 view .LVU143
+ 644              	.LBB282:
+  53:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 645              		.loc 10 53 5 view .LVU144
+  55:../../DaisySP//Source/Utility/dsp.h **** #else
+ 646              		.loc 10 55 5 view .LVU145
+ 647              		.syntax unified
+ 648              	@ 55 "../../DaisySP//Source/Utility/dsp.h" 1
+ 649 0068 C7FEE67A 		vminnm.f32 s15, s15, s13
+ 650              	@ 0 "" 2
+ 651              	.LVL35:
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 652              		.loc 10 59 5 view .LVU146
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 653              		.loc 10 59 5 is_stmt 0 view .LVU147
+ 654              		.thumb
+ 655              		.syntax unified
+ 656              	.LBE282:
+ 657              	.LBE284:
+ 658              	.LBE286:
+ 659              	.LBE287:
+ 660              	.LBE288:
+ 139:myFirstPedal.cpp **** 	depth = fmap(hw.adc.GetFloat(KnobTwo), 0.0f, 1.0f, Mapping::EXP);
+ 661              		.loc 1 139 7 discriminator 2 view .LVU148
+ 662 006c C6ED007A 		vstr.32	s15, [r6]
+ 140:myFirstPedal.cpp **** 	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you ge
+ 663              		.loc 1 140 2 is_stmt 1 view .LVU149
+ 140:myFirstPedal.cpp **** 	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you ge
+ 664              		.loc 1 140 14 is_stmt 0 view .LVU150
+ 665 0070 FFF7FEFF 		bl	_ZNK5daisy9AdcHandle8GetFloatEh
+ 666              	.LVL36:
+ 667              	.LBB289:
+ 668              	.LBI257:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 30
+
+
+ 177:../../DaisySP//Source/Utility/dsp.h **** {
+ 669              		.loc 10 177 1 is_stmt 1 view .LVU151
+ 179:../../DaisySP//Source/Utility/dsp.h ****     {
+ 670              		.loc 10 179 5 view .LVU152
+ 671              	.LBB270:
+ 181:../../DaisySP//Source/Utility/dsp.h ****             return fclamp(min + (in * in) * (max - min), min, max);
+ 672              		.loc 10 181 9 view .LVU153
+ 673              		.loc 10 182 13 view .LVU154
+ 674              	.LBB268:
+ 675              	.LBI259:
+  64:../../DaisySP//Source/Utility/dsp.h **** {
+ 676              		.loc 10 64 14 view .LVU155
+  66:../../DaisySP//Source/Utility/dsp.h **** }
+ 677              		.loc 10 66 5 view .LVU156
+ 678              	.LBB263:
+ 679              	.LBI263:
+  40:../../DaisySP//Source/Utility/dsp.h **** {
+ 680              		.loc 10 40 14 view .LVU157
+ 681              	.LBB264:
+  42:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 682              		.loc 10 42 5 view .LVU158
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 683              		.loc 10 44 5 view .LVU159
+ 684 0074 9FED2C7A 		vldr.32	s14, .L21+36
+ 685              	.LBE264:
+ 686              	.LBE263:
+ 687              	.LBE268:
+ 688              	.LBE270:
+ 689              	.LBE289:
+ 690              		.loc 1 141 15 is_stmt 0 view .LVU160
+ 691 0078 0221     		movs	r1, #2
+ 692 007a 2848     		ldr	r0, .L21+24
+ 693              	.LBB290:
+ 694              	.LBB271:
+ 695              	.LBB269:
+ 696              	.LBB266:
+ 697              	.LBB265:
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 698              		.loc 10 44 5 view .LVU161
+ 699 007c F0EE477A 		vmov.f32	s15, s14
+ 700 0080 E0EE007A 		vfma.f32	s15, s0, s0
+ 701              		.syntax unified
+ 702              	@ 44 "../../DaisySP//Source/Utility/dsp.h" 1
+ 703 0084 C7FE877A 		vmaxnm.f32 s15, s15, s14
+ 704              	@ 0 "" 2
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 705              		.loc 10 48 5 is_stmt 1 view .LVU162
+ 706              	.LVL37:
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 707              		.loc 10 48 5 is_stmt 0 view .LVU163
+ 708              		.thumb
+ 709              		.syntax unified
+ 710              	.LBE265:
+ 711              	.LBE266:
+ 712              	.LBB267:
+ 713              	.LBI260:
+  51:../../DaisySP//Source/Utility/dsp.h **** {
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 31
+
+
+ 714              		.loc 10 51 14 is_stmt 1 view .LVU164
+ 715              	.LBB262:
+  53:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 716              		.loc 10 53 5 view .LVU165
+  55:../../DaisySP//Source/Utility/dsp.h **** #else
+ 717              		.loc 10 55 5 view .LVU166
+ 718              		.syntax unified
+ 719              	@ 55 "../../DaisySP//Source/Utility/dsp.h" 1
+ 720 0088 C7FEC87A 		vminnm.f32 s15, s15, s16
+ 721              	@ 0 "" 2
+ 722              	.LVL38:
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 723              		.loc 10 59 5 view .LVU167
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 724              		.loc 10 59 5 is_stmt 0 view .LVU168
+ 725              		.thumb
+ 726              		.syntax unified
+ 727              	.LBE262:
+ 728              	.LBE267:
+ 729              	.LBE269:
+ 730              	.LBE271:
+ 731              	.LBE290:
+ 140:myFirstPedal.cpp **** 	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you ge
+ 732              		.loc 1 140 8 discriminator 2 view .LVU169
+ 733 008c C5ED007A 		vstr.32	s15, [r5]
+ 734              		.loc 1 141 2 is_stmt 1 view .LVU170
+ 735              		.loc 1 141 15 is_stmt 0 view .LVU171
+ 736 0090 FFF7FEFF 		bl	_ZNK5daisy9AdcHandle8GetFloatEh
+ 737              	.LVL39:
+ 738              	.LBB291:
+ 739              	.LBI291:
+ 177:../../DaisySP//Source/Utility/dsp.h **** {
+ 740              		.loc 10 177 1 is_stmt 1 view .LVU172
+ 179:../../DaisySP//Source/Utility/dsp.h ****     {
+ 741              		.loc 10 179 5 view .LVU173
+ 742              	.LBB292:
+ 181:../../DaisySP//Source/Utility/dsp.h ****             return fclamp(min + (in * in) * (max - min), min, max);
+ 743              		.loc 10 181 9 view .LVU174
+ 744              		.loc 10 182 13 view .LVU175
+ 745              	.LBB293:
+ 746              	.LBI293:
+  64:../../DaisySP//Source/Utility/dsp.h **** {
+ 747              		.loc 10 64 14 view .LVU176
+  66:../../DaisySP//Source/Utility/dsp.h **** }
+ 748              		.loc 10 66 5 view .LVU177
+ 749              	.LBB294:
+ 750              	.LBI294:
+  40:../../DaisySP//Source/Utility/dsp.h **** {
+ 751              		.loc 10 40 14 view .LVU178
+ 752              	.LBB295:
+  42:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 753              		.loc 10 42 5 view .LVU179
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 754              		.loc 10 44 5 view .LVU180
+ 755 0094 DFED256A 		vldr.32	s13, .L21+40
+ 756              	.LBE295:
+ 757              	.LBE294:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 32
+
+
+ 758              	.LBE293:
+ 759              		.loc 10 182 37 is_stmt 0 view .LVU181
+ 760 0098 20EE007A 		vmul.f32	s14, s0, s0
+ 761              	.LBB304:
+ 762              	.LBB298:
+ 763              	.LBB296:
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 764              		.loc 10 44 5 view .LVU182
+ 765 009c DFED245A 		vldr.32	s11, .L21+44
+ 766 00a0 F0EE667A 		vmov.f32	s15, s13
+ 767              	.LBE296:
+ 768              	.LBE298:
+ 769              	.LBE304:
+ 770              	.LBE292:
+ 771              	.LBE291:
+ 142:myFirstPedal.cpp **** 
+ 143:myFirstPedal.cpp **** 	chorus.SetLfoFreq(rate);
+ 772              		.loc 1 143 19 view .LVU183
+ 773 00a4 96ED000A 		vldr.32	s0, [r6]
+ 774              	.LVL40:
+ 775              		.loc 1 143 19 view .LVU184
+ 776 00a8 2248     		ldr	r0, .L21+48
+ 777              	.LBB307:
+ 778              	.LBB306:
+ 779              	.LBB305:
+ 780              	.LBB299:
+ 781              	.LBB300:
+  55:../../DaisySP//Source/Utility/dsp.h **** #else
+ 782              		.loc 10 55 5 view .LVU185
+ 783 00aa 9FED236A 		vldr.32	s12, .L21+52
+ 784              	.LBE300:
+ 785              	.LBE299:
+ 786              	.LBB302:
+ 787              	.LBB297:
+  44:../../DaisySP//Source/Utility/dsp.h **** #else
+ 788              		.loc 10 44 5 view .LVU186
+ 789 00ae E7EE257A 		vfma.f32	s15, s14, s11
+ 790              		.syntax unified
+ 791              	@ 44 "../../DaisySP//Source/Utility/dsp.h" 1
+ 792 00b2 C7FEA67A 		vmaxnm.f32 s15, s15, s13
+ 793              	@ 0 "" 2
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 794              		.loc 10 48 5 is_stmt 1 view .LVU187
+ 795              	.LVL41:
+  48:../../DaisySP//Source/Utility/dsp.h **** }
+ 796              		.loc 10 48 5 is_stmt 0 view .LVU188
+ 797              		.thumb
+ 798              		.syntax unified
+ 799              	.LBE297:
+ 800              	.LBE302:
+ 801              	.LBB303:
+ 802              	.LBI299:
+  51:../../DaisySP//Source/Utility/dsp.h **** {
+ 803              		.loc 10 51 14 is_stmt 1 view .LVU189
+ 804              	.LBB301:
+  53:../../DaisySP//Source/Utility/dsp.h **** #ifdef __arm__
+ 805              		.loc 10 53 5 view .LVU190
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 33
+
+
+  55:../../DaisySP//Source/Utility/dsp.h **** #else
+ 806              		.loc 10 55 5 view .LVU191
+ 807              		.syntax unified
+ 808              	@ 55 "../../DaisySP//Source/Utility/dsp.h" 1
+ 809 00b6 C7FEC67A 		vminnm.f32 s15, s15, s12
+ 810              	@ 0 "" 2
+ 811              	.LVL42:
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 812              		.loc 10 59 5 view .LVU192
+  59:../../DaisySP//Source/Utility/dsp.h **** }
+ 813              		.loc 10 59 5 is_stmt 0 view .LVU193
+ 814              		.thumb
+ 815              		.syntax unified
+ 816              	.LBE301:
+ 817              	.LBE303:
+ 818              	.LBE305:
+ 819              	.LBE306:
+ 820              	.LBE307:
+ 141:myFirstPedal.cpp **** 
+ 821              		.loc 1 141 9 discriminator 2 view .LVU194
+ 822 00ba C4ED007A 		vstr.32	s15, [r4]
+ 823              		.loc 1 143 2 is_stmt 1 view .LVU195
+ 824              		.loc 1 143 19 is_stmt 0 view .LVU196
+ 825 00be FFF7FEFF 		bl	_ZN7daisysp6Chorus10SetLfoFreqEf
+ 826              	.LVL43:
+ 144:myFirstPedal.cpp **** 	chorus.SetLfoDepth(depth);
+ 827              		.loc 1 144 2 is_stmt 1 view .LVU197
+ 828              		.loc 1 144 20 is_stmt 0 view .LVU198
+ 829 00c2 1C48     		ldr	r0, .L21+48
+ 830 00c4 95ED000A 		vldr.32	s0, [r5]
+ 831 00c8 FFF7FEFF 		bl	_ZN7daisysp6Chorus11SetLfoDepthEf
+ 832              	.LVL44:
+ 145:myFirstPedal.cpp **** 	lpf.SetFrequency(cutoff);
+ 833              		.loc 1 145 2 is_stmt 1 view .LVU199
+ 834              	.LBB308:
+ 835              	.LBB309:
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 836              		.loc 9 61 19 is_stmt 0 view .LVU200
+ 837 00cc 9FED1B7A 		vldr.32	s14, .L21+56
+ 838              	.LBE309:
+ 839              	.LBE308:
+ 840              		.loc 1 145 18 view .LVU201
+ 841 00d0 D4ED007A 		vldr.32	s15, [r4]
+ 842              	.LVL45:
+ 843              	.LBB312:
+ 844              	.LBI308:
+  56:../../DaisySP//Source/Filters/onepole.h ****     {
+ 845              		.loc 9 56 17 is_stmt 1 view .LVU202
+ 846              	.LBB310:
+  59:../../DaisySP//Source/Filters/onepole.h **** 
+ 847              		.loc 9 59 9 view .LVU203
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 848              		.loc 9 61 9 view .LVU204
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 849              		.loc 9 61 19 is_stmt 0 view .LVU205
+ 850 00d4 9FED1A0A 		vldr.32	s0, .L21+60
+ 851 00d8 B4EEE77A 		vcmpe.f32	s14, s15
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 34
+
+
+ 852 00dc F1EE10FA 		vmrs	APSR_nzcv, FPSCR
+ 853 00e0 77FE877A 		vselgt.f32	s15, s15, s14
+ 854              	.LVL46:
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 855              		.loc 9 61 19 view .LVU206
+ 856 00e4 27EE800A 		vmul.f32	s0, s15, s0
+ 857 00e8 FFF7FEFF 		bl	tanf
+ 858              	.LVL47:
+ 859              		.loc 9 62 26 view .LVU207
+ 860 00ec 30EE087A 		vadd.f32	s14, s0, s16
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 861              		.loc 9 61 13 discriminator 1 view .LVU208
+ 862 00f0 144B     		ldr	r3, .L21+64
+ 863              		.loc 9 62 19 view .LVU209
+ 864 00f2 C8EE077A 		vdiv.f32	s15, s16, s14
+  61:../../DaisySP//Source/Filters/onepole.h ****         gi_ = 1.f / (1.f + g_);
+ 865              		.loc 9 61 13 discriminator 1 view .LVU210
+ 866 00f6 83ED000A 		vstr.32	s0, [r3]
+ 867              		.loc 9 62 9 is_stmt 1 view .LVU211
+ 868              	.LBE310:
+ 869              	.LBE312:
+ 146:myFirstPedal.cpp **** 
+ 147:myFirstPedal.cpp **** }...
+ 870              		.loc 1 147 1 is_stmt 0 view .LVU212
+ 871 00fa BDEC028B 		vldm	sp!, {d8}
+ 872              		.cfi_restore 80
+ 873              		.cfi_restore 81
+ 874              		.cfi_def_cfa_offset 16
+ 875              	.LBB313:
+ 876              	.LBB311:
+ 877              		.loc 9 62 13 view .LVU213
+ 878 00fe C3ED017A 		vstr.32	s15, [r3, #4]
+ 879              	.LVL48:
+ 880              		.loc 9 62 13 view .LVU214
+ 881              	.LBE311:
+ 882              	.LBE313:
+ 883              		.loc 1 147 1 view .LVU215
+ 884 0102 70BD     		pop	{r4, r5, r6, pc}
+ 885              	.L22:
+ 886              		.align	2
+ 887              	.L21:
+ 888 0104 00000000 		.word	footswitch
+ 889 0108 00000000 		.word	bypass
+ 890 010c 00000000 		.word	hw
+ 891 0110 00000000 		.word	rate
+ 892 0114 00000000 		.word	depth
+ 893 0118 00000000 		.word	cutoff
+ 894 011c 18000000 		.word	hw+24
+ 895 0120 CDCCCC3D 		.word	1036831949
+ 896 0124 CDCC9C40 		.word	1084017869
+ 897 0128 00000000 		.word	0
+ 898 012c 0000FA43 		.word	1140457472
+ 899 0130 00906246 		.word	1180864512
+ 900 0134 00000000 		.word	chorus
+ 901 0138 00606A46 		.word	1181376512
+ 902 013c C976FE3E 		.word	1056863945
+ 903 0140 DB0F4940 		.word	1078530011
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 35
+
+
+ 904 0144 00000000 		.word	lpf
+ 905              		.cfi_endproc
+ 906              	.LFE4695:
+ 908              		.section	.text._Z13AudioCallbackPKPKfPPfj,"ax",%progbits
+ 909              		.align	1
+ 910              		.p2align 2,,3
+ 911              		.global	_Z13AudioCallbackPKPKfPPfj
+ 912              		.syntax unified
+ 913              		.thumb
+ 914              		.thumb_func
+ 916              	_Z13AudioCallbackPKPKfPPfj:
+ 917              	.LVL49:
+ 918              	.LFB4692:
+  49:myFirstPedal.cpp **** {
+ 919              		.loc 1 49 1 is_stmt 1 view -0
+ 920              		.cfi_startproc
+ 921              		@ args = 0, pretend = 0, frame = 0
+ 922              		@ frame_needed = 0, uses_anonymous_args = 0
+  51:myFirstPedal.cpp **** 	float wet; //For Chorus signal
+ 923              		.loc 1 51 2 view .LVU217
+  53:myFirstPedal.cpp **** 	ProcessADC();
+ 924              		.loc 1 53 2 view .LVU218
+  49:myFirstPedal.cpp **** {
+ 925              		.loc 1 49 1 is_stmt 0 view .LVU219
+ 926 0000 2DE9F047 		push	{r4, r5, r6, r7, r8, r9, r10, lr}
+ 927              		.cfi_def_cfa_offset 32
+ 928              		.cfi_offset 4, -32
+ 929              		.cfi_offset 5, -28
+ 930              		.cfi_offset 6, -24
+ 931              		.cfi_offset 7, -20
+ 932              		.cfi_offset 8, -16
+ 933              		.cfi_offset 9, -12
+ 934              		.cfi_offset 10, -8
+ 935              		.cfi_offset 14, -4
+  49:myFirstPedal.cpp **** {
+ 936              		.loc 1 49 1 view .LVU220
+ 937 0004 1646     		mov	r6, r2
+ 938 0006 8146     		mov	r9, r0
+ 939 0008 0F46     		mov	r7, r1
+  53:myFirstPedal.cpp **** 	ProcessADC();
+ 940              		.loc 1 53 12 view .LVU221
+ 941 000a FFF7FEFF 		bl	_Z10ProcessADCv
+ 942              	.LVL50:
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 943              		.loc 1 56 2 is_stmt 1 view .LVU222
+ 944              	.LBB317:
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 945              		.loc 1 56 23 discriminator 1 view .LVU223
+ 946 000e B6B3     		cbz	r6, .L23
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 947              		.loc 1 56 14 is_stmt 0 view .LVU224
+ 948 0010 0025     		movs	r5, #0
+ 949 0012 1C4C     		ldr	r4, .L40
+ 950 0014 DFF87880 		ldr	r8, .L40+12
+ 951              	.LVL51:
+ 952              	.L27:
+  59:myFirstPedal.cpp **** 		wet = in[0][i];
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 36
+
+
+ 953              		.loc 1 59 3 is_stmt 1 view .LVU225
+  59:myFirstPedal.cpp **** 		wet = in[0][i];
+ 954              		.loc 1 59 7 is_stmt 0 view .LVU226
+ 955 0018 D9F80030 		ldr	r3, [r9]
+ 956 001c 4FEA850A 		lsl	r10, r5, #2
+ 957              	.LBB318:
+ 958              	.LBB319:
+  63:../../DaisySP//Source/Filters/onepole.h ****     }
+  64:../../DaisySP//Source/Filters/onepole.h **** 
+  65:../../DaisySP//Source/Filters/onepole.h ****     /** Set the filter mode
+  66:../../DaisySP//Source/Filters/onepole.h ****     *   \param mode Filter mode. Can be lowpass or highpass
+  67:../../DaisySP//Source/Filters/onepole.h ****     */
+  68:../../DaisySP//Source/Filters/onepole.h ****     inline void SetFilterMode(FilterMode mode) { mode_ = mode; }
+  69:../../DaisySP//Source/Filters/onepole.h **** 
+  70:../../DaisySP//Source/Filters/onepole.h ****     /** Process audio through the filter
+  71:../../DaisySP//Source/Filters/onepole.h ****     *   \param in The next sample to be processed
+  72:../../DaisySP//Source/Filters/onepole.h ****     */
+  73:../../DaisySP//Source/Filters/onepole.h ****     inline float Process(float in)
+  74:../../DaisySP//Source/Filters/onepole.h ****     {
+  75:../../DaisySP//Source/Filters/onepole.h ****         float lp;
+  76:../../DaisySP//Source/Filters/onepole.h ****         lp     = (g_ * in + state_) * gi_;
+ 959              		.loc 9 76 19 view .LVU227
+ 960 0020 94ED007A 		vldr.32	s14, [r4]
+ 961              	.LBE319:
+ 962              	.LBE318:
+  59:myFirstPedal.cpp **** 		wet = in[0][i];
+ 963              		.loc 1 59 7 view .LVU228
+ 964 0024 03EB8503 		add	r3, r3, r5, lsl #2
+ 965              	.LBB323:
+ 966              	.LBB320:
+ 967              		.loc 9 76 16 view .LVU229
+ 968 0028 94ED020A 		vldr.32	s0, [r4, #8]
+ 969 002c D4ED016A 		vldr.32	s13, [r4, #4]
+ 970              	.LBE320:
+ 971              	.LBE323:
+  59:myFirstPedal.cpp **** 		wet = in[0][i];
+ 972              		.loc 1 59 7 view .LVU230
+ 973 0030 D3ED007A 		vldr.32	s15, [r3]
+ 974              	.LVL52:
+  60:myFirstPedal.cpp **** 		wet = lpf.Process(wet);
+ 975              		.loc 1 60 3 is_stmt 1 view .LVU231
+ 976              	.LBB324:
+ 977              	.LBI318:
+  73:../../DaisySP//Source/Filters/onepole.h ****     {
+ 978              		.loc 9 73 18 view .LVU232
+ 979              	.LBB321:
+  75:../../DaisySP//Source/Filters/onepole.h ****         lp     = (g_ * in + state_) * gi_;
+ 980              		.loc 9 75 9 view .LVU233
+ 981              		.loc 9 76 9 view .LVU234
+  77:../../DaisySP//Source/Filters/onepole.h ****         state_ = g_ * (in - lp) + lp;
+  78:../../DaisySP//Source/Filters/onepole.h **** 
+  79:../../DaisySP//Source/Filters/onepole.h ****         switch(mode_)
+ 982              		.loc 9 79 16 is_stmt 0 view .LVU235
+ 983 0034 227B     		ldrb	r2, [r4, #12]	@ zero_extendqisi2
+  76:../../DaisySP//Source/Filters/onepole.h ****         state_ = g_ * (in - lp) + lp;
+ 984              		.loc 9 76 16 view .LVU236
+ 985 0036 A7EE870A 		vfma.f32	s0, s15, s14
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 37
+
+
+ 986              	.LBE321:
+ 987              	.LBE324:
+  61:myFirstPedal.cpp **** 		wet = chorus.Process(wet);
+ 988              		.loc 1 61 23 view .LVU237
+ 989 003a 1348     		ldr	r0, .L40+4
+ 990              	.LBB325:
+ 991              	.LBB322:
+  80:../../DaisySP//Source/Filters/onepole.h ****         {
+  81:../../DaisySP//Source/Filters/onepole.h ****             case FILTER_MODE_LOW_PASS: return lp;
+  82:../../DaisySP//Source/Filters/onepole.h ****             case FILTER_MODE_HIGH_PASS: return in - lp;
+  83:../../DaisySP//Source/Filters/onepole.h ****         }
+  84:../../DaisySP//Source/Filters/onepole.h **** 
+  85:../../DaisySP//Source/Filters/onepole.h ****         return 0.0f;
+ 992              		.loc 9 85 16 view .LVU238
+ 993 003c 9FED136A 		vldr.32	s12, .L40+8
+  76:../../DaisySP//Source/Filters/onepole.h ****         state_ = g_ * (in - lp) + lp;
+ 994              		.loc 9 76 16 view .LVU239
+ 995 0040 20EE260A 		vmul.f32	s0, s0, s13
+ 996              	.LVL53:
+  77:../../DaisySP//Source/Filters/onepole.h **** 
+ 997              		.loc 9 77 9 is_stmt 1 view .LVU240
+  77:../../DaisySP//Source/Filters/onepole.h **** 
+ 998              		.loc 9 77 27 is_stmt 0 view .LVU241
+ 999 0044 77EEC07A 		vsub.f32	s15, s15, s0
+ 1000              	.LVL54:
+  77:../../DaisySP//Source/Filters/onepole.h **** 
+ 1001              		.loc 9 77 16 view .LVU242
+ 1002 0048 F0EE406A 		vmov.f32	s13, s0
+ 1003 004c E7EE276A 		vfma.f32	s13, s14, s15
+ 1004 0050 C4ED026A 		vstr.32	s13, [r4, #8]
+ 1005              	.LVL55:
+  79:../../DaisySP//Source/Filters/onepole.h ****         {
+ 1006              		.loc 9 79 9 is_stmt 1 view .LVU243
+ 1007 0054 12B1     		cbz	r2, .L25
+ 1008              		.loc 9 85 16 is_stmt 0 view .LVU244
+ 1009 0056 012A     		cmp	r2, #1
+ 1010 0058 07FE860A 		vseleq.f32	s0, s15, s12
+ 1011              	.LVL56:
+ 1012              	.L25:
+ 1013              		.loc 9 85 16 view .LVU245
+ 1014              	.LBE322:
+ 1015              	.LBE325:
+  61:myFirstPedal.cpp **** 		wet = chorus.Process(wet);
+ 1016              		.loc 1 61 3 is_stmt 1 view .LVU246
+  61:myFirstPedal.cpp **** 		wet = chorus.Process(wet);
+ 1017              		.loc 1 61 23 is_stmt 0 view .LVU247
+ 1018 005c FFF7FEFF 		bl	_ZN7daisysp6Chorus7ProcessEf
+ 1019              	.LVL57:
+  65:myFirstPedal.cpp **** 			out[0][i] = in[0][i];
+ 1020              		.loc 1 65 4 is_stmt 1 view .LVU248
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 1021              		.loc 1 56 2 discriminator 2 view .LVU249
+  62:myFirstPedal.cpp **** 		out[0][i] = wet;
+ 1022              		.loc 1 62 3 view .LVU250
+  62:myFirstPedal.cpp **** 		out[0][i] = wet;
+ 1023              		.loc 1 62 11 is_stmt 0 view .LVU251
+ 1024 0060 3B68     		ldr	r3, [r7]
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 38
+
+
+  64:myFirstPedal.cpp **** 		if(bypass){
+ 1025              		.loc 1 64 3 view .LVU252
+ 1026 0062 98F80020 		ldrb	r2, [r8]	@ zero_extendqisi2
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 1027              		.loc 1 56 2 discriminator 2 view .LVU253
+ 1028 0066 0135     		adds	r5, r5, #1
+ 1029              	.LVL58:
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 1030              		.loc 1 56 23 is_stmt 1 discriminator 1 view .LVU254
+  62:myFirstPedal.cpp **** 		out[0][i] = wet;
+ 1031              		.loc 1 62 11 is_stmt 0 view .LVU255
+ 1032 0068 5344     		add	r3, r3, r10
+  62:myFirstPedal.cpp **** 		out[0][i] = wet;
+ 1033              		.loc 1 62 13 view .LVU256
+ 1034 006a 83ED000A 		vstr.32	s0, [r3]
+  64:myFirstPedal.cpp **** 		if(bypass){
+ 1035              		.loc 1 64 3 is_stmt 1 view .LVU257
+ 1036 006e 22B1     		cbz	r2, .L26
+  65:myFirstPedal.cpp **** 			out[0][i] = in[0][i];
+ 1037              		.loc 1 65 23 is_stmt 0 view .LVU258
+ 1038 0070 D9F80020 		ldr	r2, [r9]
+ 1039 0074 5244     		add	r2, r2, r10
+ 1040 0076 1268     		ldr	r2, [r2]	@ float
+  65:myFirstPedal.cpp **** 			out[0][i] = in[0][i];
+ 1041              		.loc 1 65 14 view .LVU259
+ 1042 0078 1A60     		str	r2, [r3]	@ float
+ 1043              	.L26:
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 1044              		.loc 1 56 23 discriminator 1 view .LVU260
+ 1045 007a AE42     		cmp	r6, r5
+ 1046 007c CCD1     		bne	.L27
+ 1047              	.LVL59:
+ 1048              	.L23:
+  56:myFirstPedal.cpp **** 	for (size_t i = 0; i < size; i++)
+ 1049              		.loc 1 56 23 discriminator 1 view .LVU261
+ 1050              	.LBE317:
+  72:myFirstPedal.cpp **** }
+ 1051              		.loc 1 72 1 view .LVU262
+ 1052 007e BDE8F087 		pop	{r4, r5, r6, r7, r8, r9, r10, pc}
+ 1053              	.LVL60:
+ 1054              	.L41:
+  72:myFirstPedal.cpp **** }
+ 1055              		.loc 1 72 1 view .LVU263
+ 1056 0082 00BF     		.align	2
+ 1057              	.L40:
+ 1058 0084 00000000 		.word	lpf
+ 1059 0088 00000000 		.word	chorus
+ 1060 008c 00000000 		.word	0
+ 1061 0090 00000000 		.word	bypass
+ 1062              		.cfi_endproc
+ 1063              	.LFE4692:
+ 1065              		.section	.text.startup._GLOBAL__sub_I_hw,"ax",%progbits
+ 1066              		.align	1
+ 1067              		.p2align 2,,3
+ 1068              		.syntax unified
+ 1069              		.thumb
+ 1070              		.thumb_func
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 39
+
+
+ 1072              	_GLOBAL__sub_I_hw:
+ 1073              	.LFB5322:
+ 1074              		.loc 1 147 1 is_stmt 1 view -0
+ 1075              		.cfi_startproc
+ 1076              		@ args = 0, pretend = 0, frame = 0
+ 1077              		@ frame_needed = 0, uses_anonymous_args = 0
+ 1078              		@ link register save eliminated.
+ 1079              	.LBB363:
+ 1080              	.LBI363:
+ 1081              		.loc 1 147 1 view .LVU265
+ 1082              	.LVL61:
+ 1083              	.LBB364:
+ 1084              	.LBB365:
+ 1085              	.LBI365:
+  21:../../libDaisy//src/daisy_seed.h ****     ~DaisySeed() {}
+ 1086              		.loc 3 21 5 view .LVU266
+ 1087              	.LBB366:
+ 1088              	.LBB367:
+ 1089              	.LBI367:
+ 1090              		.file 11 "../../libDaisy//src/per/qspi.h"
+   1:../../libDaisy//src/per/qspi.h **** #ifndef DSY_QSPI
+   2:../../libDaisy//src/per/qspi.h **** #define DSY_QSPI /**< Macro */
+   3:../../libDaisy//src/per/qspi.h **** 
+   4:../../libDaisy//src/per/qspi.h **** #ifndef UNIT_TEST // for unit tests, a dummy implementation
+   5:../../libDaisy//src/per/qspi.h **** 
+   6:../../libDaisy//src/per/qspi.h **** #include <cstdint>
+   7:../../libDaisy//src/per/qspi.h **** #include "daisy_core.h" // Added for dsy_gpio_pin typedef
+   8:../../libDaisy//src/per/qspi.h **** 
+   9:../../libDaisy//src/per/qspi.h **** #define DSY_QSPI_TEXT       \
+  10:../../libDaisy//src/per/qspi.h ****     __attribute__((section( \
+  11:../../libDaisy//src/per/qspi.h ****         ".qspiflash_text"))) /**< used for reading memory in memory_mapped mode. */
+  12:../../libDaisy//src/per/qspi.h **** #define DSY_QSPI_DATA       \
+  13:../../libDaisy//src/per/qspi.h ****     __attribute__((section( \
+  14:../../libDaisy//src/per/qspi.h ****         ".qspiflash_data"))) /**< used for reading memory in memory_mapped mode. */
+  15:../../libDaisy//src/per/qspi.h **** #define DSY_QSPI_BSS        \
+  16:../../libDaisy//src/per/qspi.h ****     __attribute__((section( \
+  17:../../libDaisy//src/per/qspi.h ****         ".qspiflash_bss"))) /**< used for reading memory in memory_mapped mode. */
+  18:../../libDaisy//src/per/qspi.h **** 
+  19:../../libDaisy//src/per/qspi.h **** namespace daisy
+  20:../../libDaisy//src/per/qspi.h **** {
+  21:../../libDaisy//src/per/qspi.h **** /** @addtogroup serial
+  22:../../libDaisy//src/per/qspi.h **** @{
+  23:../../libDaisy//src/per/qspi.h **** */
+  24:../../libDaisy//src/per/qspi.h **** 
+  25:../../libDaisy//src/per/qspi.h **** /** 
+  26:../../libDaisy//src/per/qspi.h ****  Driver for QSPI peripheral to interface with external flash memory. \n 
+  27:../../libDaisy//src/per/qspi.h ****     Currently supported QSPI Devices: \n 
+  28:../../libDaisy//src/per/qspi.h ****     * IS25LP080D
+  29:../../libDaisy//src/per/qspi.h **** */
+  30:../../libDaisy//src/per/qspi.h **** class QSPIHandle
+  31:../../libDaisy//src/per/qspi.h **** {
+  32:../../libDaisy//src/per/qspi.h ****   public:
+  33:../../libDaisy//src/per/qspi.h ****     enum Result
+  34:../../libDaisy//src/per/qspi.h ****     {
+  35:../../libDaisy//src/per/qspi.h ****         OK = 0,
+  36:../../libDaisy//src/per/qspi.h ****         ERR
+  37:../../libDaisy//src/per/qspi.h ****     };
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 40
+
+
+  38:../../libDaisy//src/per/qspi.h **** 
+  39:../../libDaisy//src/per/qspi.h ****     /** Indicates the current status of the module. 
+  40:../../libDaisy//src/per/qspi.h ****          *  Warnings are indicated by a leading W.
+  41:../../libDaisy//src/per/qspi.h ****          *  Errors are indicated by a leading E and cause an immediate exit.
+  42:../../libDaisy//src/per/qspi.h ****          * 
+  43:../../libDaisy//src/per/qspi.h ****          *  \param GOOD - No errors have been reported.
+  44:../../libDaisy//src/per/qspi.h ****          *  \param E_HAL_ERROR - HAL code did not return HAL_OK.
+  45:../../libDaisy//src/per/qspi.h ****          *  \param E_SWITCHING_MODES - An error was encountered while switching QSPI peripheral mod
+  46:../../libDaisy//src/per/qspi.h ****          *  \param E_INVALID_MODE - QSPI should not be written to while the program is executing fr
+  47:../../libDaisy//src/per/qspi.h ****          */
+  48:../../libDaisy//src/per/qspi.h ****     enum Status
+  49:../../libDaisy//src/per/qspi.h ****     {
+  50:../../libDaisy//src/per/qspi.h ****         GOOD = 0,
+  51:../../libDaisy//src/per/qspi.h ****         E_HAL_ERROR,
+  52:../../libDaisy//src/per/qspi.h ****         E_SWITCHING_MODES,
+  53:../../libDaisy//src/per/qspi.h ****         E_INVALID_MODE,
+  54:../../libDaisy//src/per/qspi.h ****     };
+  55:../../libDaisy//src/per/qspi.h **** 
+  56:../../libDaisy//src/per/qspi.h ****     /** Configuration structure for interfacing with QSPI Driver */
+  57:../../libDaisy//src/per/qspi.h ****     struct Config
+  58:../../libDaisy//src/per/qspi.h ****     {
+  59:../../libDaisy//src/per/qspi.h ****         /** Flash Devices supported. (Both of these are more-or-less the same, just different sizes
+  60:../../libDaisy//src/per/qspi.h ****         enum Device
+  61:../../libDaisy//src/per/qspi.h ****         {
+  62:../../libDaisy//src/per/qspi.h ****             IS25LP080D,  /**< & */
+  63:../../libDaisy//src/per/qspi.h ****             IS25LP064A,  /**< & */
+  64:../../libDaisy//src/per/qspi.h ****             DEVICE_LAST, /**< & */
+  65:../../libDaisy//src/per/qspi.h ****         };
+  66:../../libDaisy//src/per/qspi.h **** 
+  67:../../libDaisy//src/per/qspi.h ****         /** 
+  68:../../libDaisy//src/per/qspi.h ****         Modes of operation.
+  69:../../libDaisy//src/per/qspi.h ****         Memory Mapped mode: QSPI configured so that the QSPI can be
+  70:../../libDaisy//src/per/qspi.h ****         read from starting address 0x90000000. Writing is not
+  71:../../libDaisy//src/per/qspi.h ****         possible in this mode. \n 
+  72:../../libDaisy//src/per/qspi.h ****         Indirect Polling mode: Device driver enabled. 
+  73:../../libDaisy//src/per/qspi.h ****         */
+  74:../../libDaisy//src/per/qspi.h ****         enum Mode
+  75:../../libDaisy//src/per/qspi.h ****         {
+  76:../../libDaisy//src/per/qspi.h ****             MEMORY_MAPPED,    /**< & */
+  77:../../libDaisy//src/per/qspi.h ****             INDIRECT_POLLING, /**< & */
+  78:../../libDaisy//src/per/qspi.h ****             MODE_LAST,
+  79:../../libDaisy//src/per/qspi.h ****         };
+  80:../../libDaisy//src/per/qspi.h **** 
+  81:../../libDaisy//src/per/qspi.h ****         //SCK,  CE# (active low)
+  82:../../libDaisy//src/per/qspi.h ****         struct
+  83:../../libDaisy//src/per/qspi.h ****         {
+  84:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin io0; /**< & */
+  85:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin io1; /**< & */
+  86:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin io2; /**< & */
+  87:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin io3; /**< & */
+  88:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin clk; /**< & */
+  89:../../libDaisy//src/per/qspi.h ****             dsy_gpio_pin ncs; /**< & */
+  90:../../libDaisy//src/per/qspi.h ****         } pin_config;
+  91:../../libDaisy//src/per/qspi.h **** 
+  92:../../libDaisy//src/per/qspi.h ****         Device device;
+  93:../../libDaisy//src/per/qspi.h ****         Mode   mode;
+  94:../../libDaisy//src/per/qspi.h ****     };
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 41
+
+
+  95:../../libDaisy//src/per/qspi.h **** 
+  96:../../libDaisy//src/per/qspi.h ****     /** 
+  97:../../libDaisy//src/per/qspi.h ****         Initializes QSPI peripheral, and Resets, and prepares memory for access.
+  98:../../libDaisy//src/per/qspi.h ****         \param config should be populated with the mode, device and pin_config before calling this 
+  99:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 100:../../libDaisy//src/per/qspi.h ****         */
+ 101:../../libDaisy//src/per/qspi.h ****     Result Init(const Config& config);
+ 102:../../libDaisy//src/per/qspi.h **** 
+ 103:../../libDaisy//src/per/qspi.h ****     /** Returns the current config. */
+ 104:../../libDaisy//src/per/qspi.h ****     const Config& GetConfig() const;
+ 105:../../libDaisy//src/per/qspi.h **** 
+ 106:../../libDaisy//src/per/qspi.h ****     // Couldn't this just be called before anything else in init? That
+ 107:../../libDaisy//src/per/qspi.h ****     // would make manually calling it unnecessary.
+ 108:../../libDaisy//src/per/qspi.h ****     /** 
+ 109:../../libDaisy//src/per/qspi.h ****         Deinitializes the peripheral
+ 110:../../libDaisy//src/per/qspi.h ****         This should be called before reinitializing QSPI in a different mode.
+ 111:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 112:../../libDaisy//src/per/qspi.h ****         */
+ 113:../../libDaisy//src/per/qspi.h ****     Result DeInit();
+ 114:../../libDaisy//src/per/qspi.h **** 
+ 115:../../libDaisy//src/per/qspi.h ****     /** 
+ 116:../../libDaisy//src/per/qspi.h ****         Writes a single page to to the specified address on the QSPI chip.
+ 117:../../libDaisy//src/per/qspi.h ****         For IS25LP*, page size is 256 bytes.
+ 118:../../libDaisy//src/per/qspi.h ****         \param address Address to write to
+ 119:../../libDaisy//src/per/qspi.h ****         \param size Buffer size
+ 120:../../libDaisy//src/per/qspi.h ****         \param buffer Buffer to write
+ 121:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 122:../../libDaisy//src/per/qspi.h ****         */
+ 123:../../libDaisy//src/per/qspi.h ****     Result WritePage(uint32_t address, uint32_t size, uint8_t* buffer);
+ 124:../../libDaisy//src/per/qspi.h **** 
+ 125:../../libDaisy//src/per/qspi.h ****     /** 
+ 126:../../libDaisy//src/per/qspi.h ****         Writes data in buffer to to the QSPI. Starting at address to address+size 
+ 127:../../libDaisy//src/per/qspi.h ****         \param address Address to write to
+ 128:../../libDaisy//src/per/qspi.h ****         \param size Buffer size
+ 129:../../libDaisy//src/per/qspi.h ****         \param buffer Buffer to write
+ 130:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 131:../../libDaisy//src/per/qspi.h ****         */
+ 132:../../libDaisy//src/per/qspi.h ****     Result Write(uint32_t address, uint32_t size, uint8_t* buffer);
+ 133:../../libDaisy//src/per/qspi.h **** 
+ 134:../../libDaisy//src/per/qspi.h ****     /** 
+ 135:../../libDaisy//src/per/qspi.h ****         Erases the area specified on the chip.
+ 136:../../libDaisy//src/per/qspi.h ****         Erasures will happen by 4K, 32K or 64K increments.
+ 137:../../libDaisy//src/per/qspi.h ****         Smallest erase possible is 4kB at a time. (on IS25LP*)
+ 138:../../libDaisy//src/per/qspi.h ****         \param start_addr Address to begin erasing from
+ 139:../../libDaisy//src/per/qspi.h ****         \param end_addr  Address to stop erasing at
+ 140:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 141:../../libDaisy//src/per/qspi.h ****         */
+ 142:../../libDaisy//src/per/qspi.h ****     Result Erase(uint32_t start_addr, uint32_t end_addr);
+ 143:../../libDaisy//src/per/qspi.h **** 
+ 144:../../libDaisy//src/per/qspi.h ****     /**  
+ 145:../../libDaisy//src/per/qspi.h ****          Erases a single sector of the chip.  
+ 146:../../libDaisy//src/per/qspi.h ****         TODO: Document the size of this function. 
+ 147:../../libDaisy//src/per/qspi.h ****         \param address Address of sector to erase
+ 148:../../libDaisy//src/per/qspi.h ****         \return Result::OK or Result::ERR
+ 149:../../libDaisy//src/per/qspi.h ****         */
+ 150:../../libDaisy//src/per/qspi.h ****     Result EraseSector(uint32_t address);
+ 151:../../libDaisy//src/per/qspi.h **** 
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 42
+
+
+ 152:../../libDaisy//src/per/qspi.h ****     /** Returns the current class status. Useful for debugging.
+ 153:../../libDaisy//src/per/qspi.h ****      *  \returns Status
+ 154:../../libDaisy//src/per/qspi.h ****      */
+ 155:../../libDaisy//src/per/qspi.h ****     Status GetStatus();
+ 156:../../libDaisy//src/per/qspi.h **** 
+ 157:../../libDaisy//src/per/qspi.h ****     /** Returns a pointer to the actual memory used 
+ 158:../../libDaisy//src/per/qspi.h ****      *  The memory at this address is read-only
+ 159:../../libDaisy//src/per/qspi.h ****      *  to write to it use the Write function.
+ 160:../../libDaisy//src/per/qspi.h ****      * 
+ 161:../../libDaisy//src/per/qspi.h ****      *  \param offset returns the pointer starting this 
+ 162:../../libDaisy//src/per/qspi.h ****      *                many bytes into the memory
+ 163:../../libDaisy//src/per/qspi.h ****     */
+ 164:../../libDaisy//src/per/qspi.h ****     void* GetData(uint32_t offset = 0);
+ 165:../../libDaisy//src/per/qspi.h **** 
+ 166:../../libDaisy//src/per/qspi.h ****     QSPIHandle() : pimpl_(nullptr) {}
+ 1091              		.loc 11 166 5 view .LVU267
+ 1092              	.LBB368:
+ 1093              	.LBB369:
+ 1094              		.loc 11 166 20 is_stmt 0 view .LVU268
+ 1095 0000 0023     		movs	r3, #0
+ 1096 0002 0649     		ldr	r1, .L43
+ 1097              	.LBE369:
+ 1098              	.LBE368:
+ 1099              	.LBE367:
+ 1100              	.LBE366:
+ 1101              	.LBE365:
+ 1102              	.LBB386:
+ 1103              	.LBB387:
+ 1104              	.LBB388:
+ 1105              	.LBB389:
+ 1106              	.LBB390:
+ 1107              	.LBB391:
+ 1108              	.LBB392:
+ 1109              	.LBB393:
+ 1110              		.file 12 "../../libDaisy//src/daisy_core.h"
+   1:../../libDaisy//src/daisy_core.h **** #pragma once
+   2:../../libDaisy//src/daisy_core.h **** #ifndef DSY_CORE_HW_H
+   3:../../libDaisy//src/daisy_core.h **** #define DSY_CORE_HW_H /**< & */
+   4:../../libDaisy//src/daisy_core.h **** #include <stdint.h>
+   5:../../libDaisy//src/daisy_core.h **** #include <stdlib.h>
+   6:../../libDaisy//src/daisy_core.h **** 
+   7:../../libDaisy//src/daisy_core.h **** #if defined(_MSC_VER)
+   8:../../libDaisy//src/daisy_core.h **** #define FORCE_INLINE __forceinline /**< & */
+   9:../../libDaisy//src/daisy_core.h **** #elif defined(__clang__)
+  10:../../libDaisy//src/daisy_core.h **** #define FORCE_INLINE inline __attribute__((always_inline)) /**< & */
+  11:../../libDaisy//src/daisy_core.h **** #pragma clang diagnostic ignored "-Wduplicate-decl-specifier"
+  12:../../libDaisy//src/daisy_core.h **** #elif defined(__GNUC__)
+  13:../../libDaisy//src/daisy_core.h **** #define FORCE_INLINE inline __attribute__((always_inline)) /**< & */
+  14:../../libDaisy//src/daisy_core.h **** #else
+  15:../../libDaisy//src/daisy_core.h **** #error unknown compiler
+  16:../../libDaisy//src/daisy_core.h **** #endif
+  17:../../libDaisy//src/daisy_core.h **** 
+  18:../../libDaisy//src/daisy_core.h **** /** @addtogroup utility
+  19:../../libDaisy//src/daisy_core.h ****     @{
+  20:../../libDaisy//src/daisy_core.h **** */
+  21:../../libDaisy//src/daisy_core.h **** 
+  22:../../libDaisy//src/daisy_core.h **** /** Macro for area of memory that is configured as cacheless
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 43
+
+
+  23:../../libDaisy//src/daisy_core.h **** This should be used primarily for DMA buffers, and the like.
+  24:../../libDaisy//src/daisy_core.h **** */
+  25:../../libDaisy//src/daisy_core.h **** #define DMA_BUFFER_MEM_SECTION __attribute__((section(".sram1_bss")))
+  26:../../libDaisy//src/daisy_core.h **** /** 
+  27:../../libDaisy//src/daisy_core.h **** THE DTCM RAM section is also non-cached. However, is not suitable 
+  28:../../libDaisy//src/daisy_core.h **** for DMA transfers. Performance is on par with internal SRAM w/ 
+  29:../../libDaisy//src/daisy_core.h **** cache enabled.
+  30:../../libDaisy//src/daisy_core.h **** */
+  31:../../libDaisy//src/daisy_core.h **** #define DTCM_MEM_SECTION __attribute__((section(".dtcmram_bss")))
+  32:../../libDaisy//src/daisy_core.h **** 
+  33:../../libDaisy//src/daisy_core.h **** #define FBIPMAX 0.999985f             /**< close to 1.0f-LSB at 16 bit */
+  34:../../libDaisy//src/daisy_core.h **** #define FBIPMIN (-FBIPMAX)            /**< - (1 - LSB) */
+  35:../../libDaisy//src/daisy_core.h **** #define U82F_SCALE 0.0078740f         /**< 1 / 127 */
+  36:../../libDaisy//src/daisy_core.h **** #define F2U8_SCALE 127.0f             /**< 128 - 1 */
+  37:../../libDaisy//src/daisy_core.h **** #define S82F_SCALE 0.0078125f         /**< 1 / (2**7) */
+  38:../../libDaisy//src/daisy_core.h **** #define F2S8_SCALE 127.0f             /**< (2 ** 7) - 1 */
+  39:../../libDaisy//src/daisy_core.h **** #define S162F_SCALE 3.0517578125e-05f /**< 1 / (2** 15) */
+  40:../../libDaisy//src/daisy_core.h **** #define F2S16_SCALE 32767.0f          /**< (2 ** 15) - 1 */
+  41:../../libDaisy//src/daisy_core.h **** #define F2S24_SCALE 8388608.0f        /**< 2 ** 23 */
+  42:../../libDaisy//src/daisy_core.h **** #define S242F_SCALE 1.192092896e-07f  /**< 1 / (2 ** 23) */
+  43:../../libDaisy//src/daisy_core.h **** #define S24SIGN 0x800000              /**< 2 ** 23 */
+  44:../../libDaisy//src/daisy_core.h **** #define S322F_SCALE 4.6566129e-10f    /**< 1 / (2** 31) */
+  45:../../libDaisy//src/daisy_core.h **** #define F2S32_SCALE 2147483647.f      /**< (2 ** 31) - 1 */
+  46:../../libDaisy//src/daisy_core.h **** 
+  47:../../libDaisy//src/daisy_core.h **** 
+  48:../../libDaisy//src/daisy_core.h **** /** shorthand macro for simplifying the reading of the left 
+  49:../../libDaisy//src/daisy_core.h ****  *  channel of a non-interleaved output buffer named out */
+  50:../../libDaisy//src/daisy_core.h **** #define OUT_L out[0]
+  51:../../libDaisy//src/daisy_core.h **** 
+  52:../../libDaisy//src/daisy_core.h **** /** shorthand macro for simplifying the reading of the right 
+  53:../../libDaisy//src/daisy_core.h ****  *  channel of a non-interleaved output buffer named out */
+  54:../../libDaisy//src/daisy_core.h **** #define OUT_R out[1]
+  55:../../libDaisy//src/daisy_core.h **** 
+  56:../../libDaisy//src/daisy_core.h **** /** shorthand macro for simplifying the reading of the left 
+  57:../../libDaisy//src/daisy_core.h ****  *  channel of a non-interleaved input buffer named in */
+  58:../../libDaisy//src/daisy_core.h **** #define IN_L in[0]
+  59:../../libDaisy//src/daisy_core.h **** 
+  60:../../libDaisy//src/daisy_core.h **** /** shorthand macro for simplifying the reading of the right 
+  61:../../libDaisy//src/daisy_core.h ****  *  channel of a non-interleaved input buffer named in */
+  62:../../libDaisy//src/daisy_core.h **** #define IN_R in[1]
+  63:../../libDaisy//src/daisy_core.h **** 
+  64:../../libDaisy//src/daisy_core.h **** /** 
+  65:../../libDaisy//src/daisy_core.h ****     Computes cube.
+  66:../../libDaisy//src/daisy_core.h ****     \param x Number to be cubed
+  67:../../libDaisy//src/daisy_core.h ****     \return x ^ 3
+  68:../../libDaisy//src/daisy_core.h **** */
+  69:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float cube(float x)
+  70:../../libDaisy//src/daisy_core.h **** {
+  71:../../libDaisy//src/daisy_core.h ****     return (x * x) * x;
+  72:../../libDaisy//src/daisy_core.h **** }
+  73:../../libDaisy//src/daisy_core.h **** 
+  74:../../libDaisy//src/daisy_core.h **** /** 
+  75:../../libDaisy//src/daisy_core.h ****     Converts unsigned 8-bit to float
+  76:../../libDaisy//src/daisy_core.h ****     \param x Number to be scaled.
+  77:../../libDaisy//src/daisy_core.h ****     \return Scaled number.
+  78:../../libDaisy//src/daisy_core.h **** */
+  79:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float u82f(uint8_t x)
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 44
+
+
+  80:../../libDaisy//src/daisy_core.h **** {
+  81:../../libDaisy//src/daisy_core.h ****     return ((float)x - 127.f) * U82F_SCALE;
+  82:../../libDaisy//src/daisy_core.h **** }
+  83:../../libDaisy//src/daisy_core.h **** 
+  84:../../libDaisy//src/daisy_core.h **** /**
+  85:../../libDaisy//src/daisy_core.h ****     Converts float to unsigned 8-bit
+  86:../../libDaisy//src/daisy_core.h **** */
+  87:../../libDaisy//src/daisy_core.h **** FORCE_INLINE uint8_t f2u8(float x)
+  88:../../libDaisy//src/daisy_core.h **** {
+  89:../../libDaisy//src/daisy_core.h ****     x = x <= FBIPMIN ? FBIPMIN : x;
+  90:../../libDaisy//src/daisy_core.h ****     x = x >= FBIPMAX ? FBIPMAX : x;
+  91:../../libDaisy//src/daisy_core.h ****     return (uint8_t)((x * F2U8_SCALE) + F2U8_SCALE);
+  92:../../libDaisy//src/daisy_core.h **** }
+  93:../../libDaisy//src/daisy_core.h **** 
+  94:../../libDaisy//src/daisy_core.h **** 
+  95:../../libDaisy//src/daisy_core.h **** /** 
+  96:../../libDaisy//src/daisy_core.h ****     Converts Signed 8-bit to float
+  97:../../libDaisy//src/daisy_core.h ****     \param x Number to be scaled.
+  98:../../libDaisy//src/daisy_core.h ****     \return Scaled number.
+  99:../../libDaisy//src/daisy_core.h **** */
+ 100:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float s82f(int8_t x)
+ 101:../../libDaisy//src/daisy_core.h **** {
+ 102:../../libDaisy//src/daisy_core.h ****     return (float)x * S82F_SCALE;
+ 103:../../libDaisy//src/daisy_core.h **** }
+ 104:../../libDaisy//src/daisy_core.h **** 
+ 105:../../libDaisy//src/daisy_core.h **** /**
+ 106:../../libDaisy//src/daisy_core.h ****     Converts float to Signed 8-bit
+ 107:../../libDaisy//src/daisy_core.h **** */
+ 108:../../libDaisy//src/daisy_core.h **** FORCE_INLINE int8_t f2s8(float x)
+ 109:../../libDaisy//src/daisy_core.h **** {
+ 110:../../libDaisy//src/daisy_core.h ****     x = x <= FBIPMIN ? FBIPMIN : x;
+ 111:../../libDaisy//src/daisy_core.h ****     x = x >= FBIPMAX ? FBIPMAX : x;
+ 112:../../libDaisy//src/daisy_core.h ****     return (int32_t)(x * F2S8_SCALE);
+ 113:../../libDaisy//src/daisy_core.h **** }
+ 114:../../libDaisy//src/daisy_core.h **** 
+ 115:../../libDaisy//src/daisy_core.h **** /** 
+ 116:../../libDaisy//src/daisy_core.h ****     Converts Signed 16-bit to float
+ 117:../../libDaisy//src/daisy_core.h ****     \param x Number to be scaled.
+ 118:../../libDaisy//src/daisy_core.h ****     \return Scaled number.
+ 119:../../libDaisy//src/daisy_core.h **** */
+ 120:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float s162f(int16_t x)
+ 121:../../libDaisy//src/daisy_core.h **** {
+ 122:../../libDaisy//src/daisy_core.h ****     return (float)x * S162F_SCALE;
+ 123:../../libDaisy//src/daisy_core.h **** }
+ 124:../../libDaisy//src/daisy_core.h **** 
+ 125:../../libDaisy//src/daisy_core.h **** /**
+ 126:../../libDaisy//src/daisy_core.h ****     Converts float to Signed 16-bit
+ 127:../../libDaisy//src/daisy_core.h **** */
+ 128:../../libDaisy//src/daisy_core.h **** FORCE_INLINE int16_t f2s16(float x)
+ 129:../../libDaisy//src/daisy_core.h **** {
+ 130:../../libDaisy//src/daisy_core.h ****     x = x <= FBIPMIN ? FBIPMIN : x;
+ 131:../../libDaisy//src/daisy_core.h ****     x = x >= FBIPMAX ? FBIPMAX : x;
+ 132:../../libDaisy//src/daisy_core.h ****     return (int32_t)(x * F2S16_SCALE);
+ 133:../../libDaisy//src/daisy_core.h **** }
+ 134:../../libDaisy//src/daisy_core.h **** 
+ 135:../../libDaisy//src/daisy_core.h **** /**
+ 136:../../libDaisy//src/daisy_core.h ****     Converts Signed 24-bit to float
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 45
+
+
+ 137:../../libDaisy//src/daisy_core.h ****  */
+ 138:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float s242f(int32_t x)
+ 139:../../libDaisy//src/daisy_core.h **** {
+ 140:../../libDaisy//src/daisy_core.h ****     x = (x ^ S24SIGN) - S24SIGN; //sign extend aka ((x<<8)>>8)
+ 141:../../libDaisy//src/daisy_core.h ****     return (float)x * S242F_SCALE;
+ 142:../../libDaisy//src/daisy_core.h **** }
+ 143:../../libDaisy//src/daisy_core.h **** /**
+ 144:../../libDaisy//src/daisy_core.h ****     Converts float to Signed 24-bit
+ 145:../../libDaisy//src/daisy_core.h ****  */
+ 146:../../libDaisy//src/daisy_core.h **** FORCE_INLINE int32_t f2s24(float x)
+ 147:../../libDaisy//src/daisy_core.h **** {
+ 148:../../libDaisy//src/daisy_core.h ****     x = x <= FBIPMIN ? FBIPMIN : x;
+ 149:../../libDaisy//src/daisy_core.h ****     x = x >= FBIPMAX ? FBIPMAX : x;
+ 150:../../libDaisy//src/daisy_core.h ****     return (int32_t)(x * F2S24_SCALE);
+ 151:../../libDaisy//src/daisy_core.h **** }
+ 152:../../libDaisy//src/daisy_core.h **** 
+ 153:../../libDaisy//src/daisy_core.h **** /**
+ 154:../../libDaisy//src/daisy_core.h ****     Converts Signed 32-bit to float
+ 155:../../libDaisy//src/daisy_core.h ****  */
+ 156:../../libDaisy//src/daisy_core.h **** FORCE_INLINE float s322f(int32_t x)
+ 157:../../libDaisy//src/daisy_core.h **** {
+ 158:../../libDaisy//src/daisy_core.h ****     return (float)x * S322F_SCALE;
+ 159:../../libDaisy//src/daisy_core.h **** }
+ 160:../../libDaisy//src/daisy_core.h **** /**
+ 161:../../libDaisy//src/daisy_core.h ****     Converts float to Signed 24-bit
+ 162:../../libDaisy//src/daisy_core.h ****  */
+ 163:../../libDaisy//src/daisy_core.h **** FORCE_INLINE int32_t f2s32(float x)
+ 164:../../libDaisy//src/daisy_core.h **** {
+ 165:../../libDaisy//src/daisy_core.h ****     x = x <= FBIPMIN ? FBIPMIN : x;
+ 166:../../libDaisy//src/daisy_core.h ****     x = x >= FBIPMAX ? FBIPMAX : x;
+ 167:../../libDaisy//src/daisy_core.h ****     return (int32_t)(x * F2S32_SCALE);
+ 168:../../libDaisy//src/daisy_core.h **** }
+ 169:../../libDaisy//src/daisy_core.h **** 
+ 170:../../libDaisy//src/daisy_core.h **** 
+ 171:../../libDaisy//src/daisy_core.h **** /** Enums and a simple struct for defining a hardware pin on the MCU
+ 172:../../libDaisy//src/daisy_core.h ****  *  These correlate with the stm32 datasheet, and are used to configure
+ 173:../../libDaisy//src/daisy_core.h ****  *  the hardware.
+ 174:../../libDaisy//src/daisy_core.h ****  * 
+ 175:../../libDaisy//src/daisy_core.h ****  *  This along with the dsy_gpio_pin class should no longer be used.
+ 176:../../libDaisy//src/daisy_core.h ****  *  They are available for backwards compatability. 
+ 177:../../libDaisy//src/daisy_core.h ****  * 
+ 178:../../libDaisy//src/daisy_core.h ****  *  Please use GPIOPort enum and the Pin struct instead.
+ 179:../../libDaisy//src/daisy_core.h ****  */
+ 180:../../libDaisy//src/daisy_core.h **** typedef enum
+ 181:../../libDaisy//src/daisy_core.h **** {
+ 182:../../libDaisy//src/daisy_core.h ****     DSY_GPIOA, /**< & */
+ 183:../../libDaisy//src/daisy_core.h ****     DSY_GPIOB, /**< & */
+ 184:../../libDaisy//src/daisy_core.h ****     DSY_GPIOC, /**< & */
+ 185:../../libDaisy//src/daisy_core.h ****     DSY_GPIOD, /**< & */
+ 186:../../libDaisy//src/daisy_core.h ****     DSY_GPIOE, /**< & */
+ 187:../../libDaisy//src/daisy_core.h ****     DSY_GPIOF, /**< & */
+ 188:../../libDaisy//src/daisy_core.h ****     DSY_GPIOG, /**< & */
+ 189:../../libDaisy//src/daisy_core.h ****     DSY_GPIOH, /**< & */
+ 190:../../libDaisy//src/daisy_core.h ****     DSY_GPIOI, /**< & */
+ 191:../../libDaisy//src/daisy_core.h ****     DSY_GPIOJ, /**< & */
+ 192:../../libDaisy//src/daisy_core.h ****     DSY_GPIOK, /**< & */
+ 193:../../libDaisy//src/daisy_core.h ****     DSY_GPIOX, /** This is a non-existant port for unsupported bits of hardware. */
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 46
+
+
+ 194:../../libDaisy//src/daisy_core.h ****     DSY_GPIO_LAST, /** Final enum member */
+ 195:../../libDaisy//src/daisy_core.h **** } dsy_gpio_port;
+ 196:../../libDaisy//src/daisy_core.h **** 
+ 197:../../libDaisy//src/daisy_core.h **** /** Hardware define pins 
+ 198:../../libDaisy//src/daisy_core.h ****  *  
+ 199:../../libDaisy//src/daisy_core.h ****  *  The dsy_gpio_pin struct should no longer be used, and is only available for
+ 200:../../libDaisy//src/daisy_core.h ****  *  backwards compatability.
+ 201:../../libDaisy//src/daisy_core.h ****  * 
+ 202:../../libDaisy//src/daisy_core.h ****  *  Please use Pin struct instead.
+ 203:../../libDaisy//src/daisy_core.h ****  */
+ 204:../../libDaisy//src/daisy_core.h **** typedef struct
+ 205:../../libDaisy//src/daisy_core.h **** {
+ 206:../../libDaisy//src/daisy_core.h ****     dsy_gpio_port port; /**< & */
+ 207:../../libDaisy//src/daisy_core.h ****     uint8_t       pin;  /**< number 0-15 */
+ 208:../../libDaisy//src/daisy_core.h **** } dsy_gpio_pin;
+ 209:../../libDaisy//src/daisy_core.h **** 
+ 210:../../libDaisy//src/daisy_core.h **** /** Helper for creating pins from port/pin combos easily
+ 211:../../libDaisy//src/daisy_core.h ****  * 
+ 212:../../libDaisy//src/daisy_core.h ****  *  The dsy_gpio_pin struct should no longer be used, and is only available for
+ 213:../../libDaisy//src/daisy_core.h ****  *  backwards compatability.
+ 214:../../libDaisy//src/daisy_core.h ****  * 
+ 215:../../libDaisy//src/daisy_core.h ****  *  Please use Pin struct instead.
+ 216:../../libDaisy//src/daisy_core.h **** */
+ 217:../../libDaisy//src/daisy_core.h **** FORCE_INLINE dsy_gpio_pin dsy_pin(dsy_gpio_port port, uint8_t pin)
+ 218:../../libDaisy//src/daisy_core.h **** {
+ 219:../../libDaisy//src/daisy_core.h ****     dsy_gpio_pin p;
+ 220:../../libDaisy//src/daisy_core.h ****     p.port = port;
+ 221:../../libDaisy//src/daisy_core.h ****     p.pin  = pin;
+ 222:../../libDaisy//src/daisy_core.h ****     return p;
+ 223:../../libDaisy//src/daisy_core.h **** }
+ 224:../../libDaisy//src/daisy_core.h **** 
+ 225:../../libDaisy//src/daisy_core.h **** /** Helper for testing sameness of two dsy_gpio_pins
+ 226:../../libDaisy//src/daisy_core.h ****  *  \return    1 if same, 0 if different
+ 227:../../libDaisy//src/daisy_core.h ****  * 
+ 228:../../libDaisy//src/daisy_core.h ****  *  The dsy_gpio_pin struct should no longer be used, and is only available for
+ 229:../../libDaisy//src/daisy_core.h ****  *  backwards compatability.
+ 230:../../libDaisy//src/daisy_core.h ****  * 
+ 231:../../libDaisy//src/daisy_core.h ****  *  Please use Pin struct instead.
+ 232:../../libDaisy//src/daisy_core.h ****  */
+ 233:../../libDaisy//src/daisy_core.h **** FORCE_INLINE uint8_t dsy_pin_cmp(dsy_gpio_pin *a, dsy_gpio_pin *b)
+ 234:../../libDaisy//src/daisy_core.h **** {
+ 235:../../libDaisy//src/daisy_core.h ****     return ((a->port == b->port) && (a->pin == b->pin));
+ 236:../../libDaisy//src/daisy_core.h **** }
+ 237:../../libDaisy//src/daisy_core.h **** 
+ 238:../../libDaisy//src/daisy_core.h **** #ifdef __cplusplus
+ 239:../../libDaisy//src/daisy_core.h **** 
+ 240:../../libDaisy//src/daisy_core.h **** namespace daisy
+ 241:../../libDaisy//src/daisy_core.h **** {
+ 242:../../libDaisy//src/daisy_core.h **** /** @brief GPIO Port names */
+ 243:../../libDaisy//src/daisy_core.h **** enum GPIOPort
+ 244:../../libDaisy//src/daisy_core.h **** {
+ 245:../../libDaisy//src/daisy_core.h ****     PORTA, /**< Port A */
+ 246:../../libDaisy//src/daisy_core.h ****     PORTB, /**< Port B */
+ 247:../../libDaisy//src/daisy_core.h ****     PORTC, /**< Port C */
+ 248:../../libDaisy//src/daisy_core.h ****     PORTD, /**< Port D */
+ 249:../../libDaisy//src/daisy_core.h ****     PORTE, /**< Port E */
+ 250:../../libDaisy//src/daisy_core.h ****     PORTF, /**< Port F */
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 47
+
+
+ 251:../../libDaisy//src/daisy_core.h ****     PORTG, /**< Port G */
+ 252:../../libDaisy//src/daisy_core.h ****     PORTH, /**< Port H */
+ 253:../../libDaisy//src/daisy_core.h ****     PORTI, /**< Port I */
+ 254:../../libDaisy//src/daisy_core.h ****     PORTJ, /**< Port J */
+ 255:../../libDaisy//src/daisy_core.h ****     PORTK, /**< Port K */
+ 256:../../libDaisy//src/daisy_core.h ****     PORTX, /**< Used as a dummy port to signal an invalid pin. */
+ 257:../../libDaisy//src/daisy_core.h **** };
+ 258:../../libDaisy//src/daisy_core.h **** 
+ 259:../../libDaisy//src/daisy_core.h **** /** @brief representation of hardware port/pin combination */
+ 260:../../libDaisy//src/daisy_core.h **** struct Pin
+ 261:../../libDaisy//src/daisy_core.h **** {
+ 262:../../libDaisy//src/daisy_core.h ****     GPIOPort port;
+ 263:../../libDaisy//src/daisy_core.h ****     uint8_t  pin;
+ 264:../../libDaisy//src/daisy_core.h **** 
+ 265:../../libDaisy//src/daisy_core.h ****     /** @brief Constructor creates a valid pin. 
+ 266:../../libDaisy//src/daisy_core.h ****      *  @param pt GPIOPort between PA, and PK corresponding to STM32 Port.
+ 267:../../libDaisy//src/daisy_core.h ****      *  @param pn pin number in range of 0-15
+ 268:../../libDaisy//src/daisy_core.h ****     */
+ 269:../../libDaisy//src/daisy_core.h ****     constexpr Pin(const GPIOPort pt, const uint8_t pn) : port(pt), pin(pn) {}
+ 270:../../libDaisy//src/daisy_core.h **** 
+ 271:../../libDaisy//src/daisy_core.h ****     /** @brief Basic Constructor creates an invalid Pin object */
+ 272:../../libDaisy//src/daisy_core.h ****     constexpr Pin() : port(PORTX), pin(255) {}
+ 1111              		.loc 12 272 23 view .LVU269
+ 1112 0004 064A     		ldr	r2, .L43+4
+ 1113 0006 4FF60B70 		movw	r0, #65291
+ 1114              	.LBE393:
+ 1115              	.LBE392:
+ 1116              	.LBE391:
+ 1117              	.LBE390:
+ 1118              	.LBE389:
+ 1119              	.LBE388:
+ 1120              	.LBE387:
+ 1121              	.LBE386:
+ 1122              	.LBB405:
+ 1123              	.LBB385:
+ 1124              	.LBB372:
+ 1125              	.LBB371:
+ 1126              	.LBB370:
+ 1127              		.loc 11 166 20 view .LVU270
+ 1128 000a 0B60     		str	r3, [r1]
+ 1129              	.LVL62:
+ 1130              		.loc 11 166 20 view .LVU271
+ 1131              	.LBE370:
+ 1132              	.LBE371:
+ 1133              	.LBE372:
+ 1134              	.LBB373:
+ 1135              	.LBI373:
+  95:../../libDaisy//src/hid/audio.h ****     ~AudioHandle() {}
+ 1136              		.loc 7 95 5 is_stmt 1 view .LVU272
+ 1137              	.LBB374:
+ 1138              	.LBB375:
+  95:../../libDaisy//src/hid/audio.h ****     ~AudioHandle() {}
+ 1139              		.loc 7 95 21 is_stmt 0 view .LVU273
+ 1140 000c 4B61     		str	r3, [r1, #20]
+ 1141              	.LVL63:
+  95:../../libDaisy//src/hid/audio.h ****     ~AudioHandle() {}
+ 1142              		.loc 7 95 21 view .LVU274
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 48
+
+
+ 1143              	.LBE375:
+ 1144              	.LBE374:
+ 1145              	.LBE373:
+ 1146              	.LBB376:
+ 1147              	.LBI376:
+ 109:../../libDaisy//src/per/adc.h ****     ~AdcHandle() {}
+ 1148              		.loc 6 109 5 is_stmt 1 view .LVU275
+ 109:../../libDaisy//src/per/adc.h ****     ~AdcHandle() {}
+ 1149              		.loc 6 109 5 is_stmt 0 view .LVU276
+ 1150              	.LBE376:
+ 1151              	.LBB377:
+ 1152              	.LBI377:
+ 1153              		.file 13 "../../libDaisy//src/per/dac.h"
+   1:../../libDaisy//src/per/dac.h **** #pragma once
+   2:../../libDaisy//src/per/dac.h **** #ifndef DSY_DAC_H
+   3:../../libDaisy//src/per/dac.h **** #define DSY_DAC_H
+   4:../../libDaisy//src/per/dac.h **** 
+   5:../../libDaisy//src/per/dac.h **** #include "daisy_core.h"
+   6:../../libDaisy//src/per/dac.h **** 
+   7:../../libDaisy//src/per/dac.h **** namespace daisy
+   8:../../libDaisy//src/per/dac.h **** {
+   9:../../libDaisy//src/per/dac.h **** /** @brief DAC handle for Built-in DAC Peripheral 
+  10:../../libDaisy//src/per/dac.h ****  *  @ingroup per_analog
+  11:../../libDaisy//src/per/dac.h ****  ** 
+  12:../../libDaisy//src/per/dac.h ****  ** For now only Normal Mode is supported,
+  13:../../libDaisy//src/per/dac.h ****  ** Sample and hold mode provides reduced power consumption, but requires a bit more setup.
+  14:../../libDaisy//src/per/dac.h ****  **
+  15:../../libDaisy//src/per/dac.h ****  ** For now connecting the DAC through other internal peripherals is also not supported.
+  16:../../libDaisy//src/per/dac.h ****  **
+  17:../../libDaisy//src/per/dac.h ****  ** Since the DAC channels have dedicated pins we don't need to pass in a pin config like with
+  18:../../libDaisy//src/per/dac.h ****  ** other modules. However, it is still important to not try to use the DAC pins for anything else.
+  19:../../libDaisy//src/per/dac.h ****  ** DAC Channel 1 is on PA4, and DAC Channel 2 is on PA5
+  20:../../libDaisy//src/per/dac.h ****  ***/
+  21:../../libDaisy//src/per/dac.h **** class DacHandle
+  22:../../libDaisy//src/per/dac.h **** {
+  23:../../libDaisy//src/per/dac.h ****   public:
+  24:../../libDaisy//src/per/dac.h ****     /** Return Values for the DacHandle class */
+  25:../../libDaisy//src/per/dac.h ****     enum class Result
+  26:../../libDaisy//src/per/dac.h ****     {
+  27:../../libDaisy//src/per/dac.h ****         OK,
+  28:../../libDaisy//src/per/dac.h ****         ERR,
+  29:../../libDaisy//src/per/dac.h ****     };
+  30:../../libDaisy//src/per/dac.h **** 
+  31:../../libDaisy//src/per/dac.h ****     /** Selects which channel(s) will be configured for use. */
+  32:../../libDaisy//src/per/dac.h ****     enum class Channel
+  33:../../libDaisy//src/per/dac.h ****     {
+  34:../../libDaisy//src/per/dac.h ****         ONE,
+  35:../../libDaisy//src/per/dac.h ****         TWO,
+  36:../../libDaisy//src/per/dac.h ****         BOTH,
+  37:../../libDaisy//src/per/dac.h ****     };
+  38:../../libDaisy//src/per/dac.h **** 
+  39:../../libDaisy//src/per/dac.h ****     /** Sets the Mode for the DAC channels.
+  40:../../libDaisy//src/per/dac.h ****      **
+  41:../../libDaisy//src/per/dac.h ****      ** Polling mode uses the blocking mode to transmit a single value at a time.
+  42:../../libDaisy//src/per/dac.h ****      **
+  43:../../libDaisy//src/per/dac.h ****      ** DMA mode uses a buffer, and periodically transmits it triggering a 
+  44:../../libDaisy//src/per/dac.h ****      ** callback to fill the buffer when it is ready for more samples.
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 49
+
+
+  45:../../libDaisy//src/per/dac.h ****      ***/
+  46:../../libDaisy//src/per/dac.h ****     enum class Mode
+  47:../../libDaisy//src/per/dac.h ****     {
+  48:../../libDaisy//src/per/dac.h ****         POLLING,
+  49:../../libDaisy//src/per/dac.h ****         DMA,
+  50:../../libDaisy//src/per/dac.h ****     };
+  51:../../libDaisy//src/per/dac.h **** 
+  52:../../libDaisy//src/per/dac.h ****     /** Sets the number of bits per sample transmitted out of the DAC.
+  53:../../libDaisy//src/per/dac.h ****      ** The output range will be: 0V - VDDA
+  54:../../libDaisy//src/per/dac.h ****      ** The resolution will be roughly: bitdepth / (VDDA - 0V) 
+  55:../../libDaisy//src/per/dac.h ****      ***/
+  56:../../libDaisy//src/per/dac.h ****     enum class BitDepth
+  57:../../libDaisy//src/per/dac.h ****     {
+  58:../../libDaisy//src/per/dac.h ****         BITS_8,
+  59:../../libDaisy//src/per/dac.h ****         BITS_12
+  60:../../libDaisy//src/per/dac.h ****     };
+  61:../../libDaisy//src/per/dac.h **** 
+  62:../../libDaisy//src/per/dac.h ****     /** Sets whether the DAC output is buffered for higher drive ability. */
+  63:../../libDaisy//src/per/dac.h ****     enum class BufferState
+  64:../../libDaisy//src/per/dac.h ****     {
+  65:../../libDaisy//src/per/dac.h ****         ENABLED,
+  66:../../libDaisy//src/per/dac.h ****         DISABLED,
+  67:../../libDaisy//src/per/dac.h ****     };
+  68:../../libDaisy//src/per/dac.h **** 
+  69:../../libDaisy//src/per/dac.h ****     /** Configuration structure for initializing the DAC structure. */
+  70:../../libDaisy//src/per/dac.h ****     struct Config
+  71:../../libDaisy//src/per/dac.h ****     {
+  72:../../libDaisy//src/per/dac.h ****         /** Target Samplerate in Hz used to configure the internal 
+  73:../../libDaisy//src/per/dac.h ****          ** timebase for DMA mode. Does nothing in POLLING mode.
+  74:../../libDaisy//src/per/dac.h ****          ** If the value is 0 at Init time this will default to 48000Hz 
+  75:../../libDaisy//src/per/dac.h ****          ** otherwise the driver will attempt meet the target.*/
+  76:../../libDaisy//src/per/dac.h ****         uint32_t target_samplerate;
+  77:../../libDaisy//src/per/dac.h **** 
+  78:../../libDaisy//src/per/dac.h ****         Channel     chn;
+  79:../../libDaisy//src/per/dac.h ****         Mode        mode;
+  80:../../libDaisy//src/per/dac.h ****         BitDepth    bitdepth;
+  81:../../libDaisy//src/per/dac.h ****         BufferState buff_state;
+  82:../../libDaisy//src/per/dac.h ****     };
+  83:../../libDaisy//src/per/dac.h **** 
+  84:../../libDaisy//src/per/dac.h ****     DacHandle() : pimpl_(nullptr) {}
+ 1154              		.loc 13 84 5 is_stmt 1 view .LVU277
+ 1155              	.LBB378:
+ 1156              	.LBB379:
+ 1157              		.loc 13 84 19 is_stmt 0 view .LVU278
+ 1158 000e 0B62     		str	r3, [r1, #32]
+ 1159              	.LVL64:
+ 1160              		.loc 13 84 19 view .LVU279
+ 1161              	.LBE379:
+ 1162              	.LBE378:
+ 1163              	.LBE377:
+ 1164              	.LBB380:
+ 1165              	.LBI380:
+  40:../../libDaisy//src/hid/usb.h **** 
+ 1166              		.loc 5 40 5 is_stmt 1 view .LVU280
+  40:../../libDaisy//src/hid/usb.h **** 
+ 1167              		.loc 5 40 5 is_stmt 0 view .LVU281
+ 1168              	.LBE380:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 50
+
+
+ 1169              	.LBB381:
+ 1170              	.LBI381:
+  96:../../libDaisy//src/sys/system.h ****     ~System() {}
+ 1171              		.loc 4 96 5 is_stmt 1 view .LVU282
+  96:../../libDaisy//src/sys/system.h ****     ~System() {}
+ 1172              		.loc 4 96 5 is_stmt 0 view .LVU283
+ 1173              	.LBE381:
+ 1174              	.LBB382:
+ 1175              	.LBI382:
+ 1176              		.file 14 "../../libDaisy//src/per/sai.h"
+   1:../../libDaisy//src/per/sai.h **** #pragma once
+   2:../../libDaisy//src/per/sai.h **** #ifndef DSY_SAI_H
+   3:../../libDaisy//src/per/sai.h **** #define DSY_SAI_H
+   4:../../libDaisy//src/per/sai.h **** 
+   5:../../libDaisy//src/per/sai.h **** #include "daisy_core.h"
+   6:../../libDaisy//src/per/sai.h **** 
+   7:../../libDaisy//src/per/sai.h **** namespace daisy
+   8:../../libDaisy//src/per/sai.h **** {
+   9:../../libDaisy//src/per/sai.h **** /** 
+  10:../../libDaisy//src/per/sai.h ****  * Support for I2S Audio Protocol with different bit-depth, samplerate options
+  11:../../libDaisy//src/per/sai.h ****  * Allows for master or slave, as well as freedom of selecting direction, 
+  12:../../libDaisy//src/per/sai.h ****  * and other behavior for each peripheral, and block.
+  13:../../libDaisy//src/per/sai.h ****  * 
+  14:../../libDaisy//src/per/sai.h ****  * DMA Transfer commands must use buffers located within non-cached memory or use cache maintenance
+  15:../../libDaisy//src/per/sai.h ****  * To declare an unitialized global element in the DMA memory section:
+  16:../../libDaisy//src/per/sai.h ****  *    int32_t DSY_DMA_BUFFER_SECTOR my_buffer[96];
+  17:../../libDaisy//src/per/sai.h ****  *
+  18:../../libDaisy//src/per/sai.h ****  * Callback functions will be called once per half of the buffer. In the above example, 
+  19:../../libDaisy//src/per/sai.h ****  * the callback function would be called once for every 48 samples.
+  20:../../libDaisy//src/per/sai.h ****  * 
+  21:../../libDaisy//src/per/sai.h ****  * Use SAI Handle like this:
+  22:../../libDaisy//src/per/sai.h ****  * 
+  23:../../libDaisy//src/per/sai.h ****  *  SaiHandle::Config sai_config;
+  24:../../libDaisy//src/per/sai.h ****  *  sai_config.periph          = SaiHandle::Config::Peripheral::SAI_1;
+  25:../../libDaisy//src/per/sai.h ****  *  sai_config.sr              = SaiHandle::Config::SampleRate::SAI_48KHZ;
+  26:../../libDaisy//src/per/sai.h ****  *  sai_config.bit_depth       = SaiHandle::Config::BitDepth::SAI_24BIT;
+  27:../../libDaisy//src/per/sai.h ****  *  sai_config.a_sync          = SaiHandle::Config::Sync::MASTER;
+  28:../../libDaisy//src/per/sai.h ****  *  sai_config.b_sync          = SaiHandle::Config::Sync::SLAVE;
+  29:../../libDaisy//src/per/sai.h ****  *  sai_config.a_dir           = SaiHandle::Config::Direction::RECEIVE;
+  30:../../libDaisy//src/per/sai.h ****  *  sai_config.b_dir           = SaiHandle::Config::Direction::TRANSMIT;
+  31:../../libDaisy//src/per/sai.h ****  *  sai_config.pin_config.fs   = {DSY_GPIOE, 4};
+  32:../../libDaisy//src/per/sai.h ****  *  sai_config.pin_config.mclk = {DSY_GPIOE, 2};
+  33:../../libDaisy//src/per/sai.h ****  *  sai_config.pin_config.sck  = {DSY_GPIOE, 5};
+  34:../../libDaisy//src/per/sai.h ****  *  sai_config.pin_config.sa   = {DSY_GPIOE, 6};
+  35:../../libDaisy//src/per/sai.h ****  *  sai_config.pin_config.sb   = {DSY_GPIOE, 3};
+  36:../../libDaisy//src/per/sai.h ****  *  // Then Initialize
+  37:../../libDaisy//src/per/sai.h ****  *  SaiHandle sai;
+  38:../../libDaisy//src/per/sai.h ****  *  sai.Init(sai_config);
+  39:../../libDaisy//src/per/sai.h ****  *  // Now you can use it:
+  40:../../libDaisy//src/per/sai.h ****  *  sai.StartDma(. . .);
+  41:../../libDaisy//src/per/sai.h ****  */
+  42:../../libDaisy//src/per/sai.h **** class SaiHandle
+  43:../../libDaisy//src/per/sai.h **** {
+  44:../../libDaisy//src/per/sai.h ****   public:
+  45:../../libDaisy//src/per/sai.h ****     /** Contains settings for initialising an SAI Interface */
+  46:../../libDaisy//src/per/sai.h ****     struct Config
+  47:../../libDaisy//src/per/sai.h ****     {
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 51
+
+
+  48:../../libDaisy//src/per/sai.h ****         /** Specifies the internal peripheral to use (mapped to different hardware pins) */
+  49:../../libDaisy//src/per/sai.h ****         enum class Peripheral
+  50:../../libDaisy//src/per/sai.h ****         {
+  51:../../libDaisy//src/per/sai.h ****             SAI_1,
+  52:../../libDaisy//src/per/sai.h ****             SAI_2,
+  53:../../libDaisy//src/per/sai.h ****         };
+  54:../../libDaisy//src/per/sai.h **** 
+  55:../../libDaisy//src/per/sai.h ****         /** Rate at which samples will be streaming to/from the device. */
+  56:../../libDaisy//src/per/sai.h ****         enum class SampleRate
+  57:../../libDaisy//src/per/sai.h ****         {
+  58:../../libDaisy//src/per/sai.h ****             SAI_8KHZ,
+  59:../../libDaisy//src/per/sai.h ****             SAI_16KHZ,
+  60:../../libDaisy//src/per/sai.h ****             SAI_32KHZ,
+  61:../../libDaisy//src/per/sai.h ****             SAI_48KHZ,
+  62:../../libDaisy//src/per/sai.h ****             SAI_96KHZ,
+  63:../../libDaisy//src/per/sai.h ****         };
+  64:../../libDaisy//src/per/sai.h **** 
+  65:../../libDaisy//src/per/sai.h ****         /** Bit Depth that the hardware expects to be transferred to/from the device. */
+  66:../../libDaisy//src/per/sai.h ****         enum class BitDepth
+  67:../../libDaisy//src/per/sai.h ****         {
+  68:../../libDaisy//src/per/sai.h ****             SAI_16BIT,
+  69:../../libDaisy//src/per/sai.h ****             SAI_24BIT,
+  70:../../libDaisy//src/per/sai.h ****             SAI_32BIT,
+  71:../../libDaisy//src/per/sai.h ****         };
+  72:../../libDaisy//src/per/sai.h **** 
+  73:../../libDaisy//src/per/sai.h ****         /** Specifies whether a particular block is the master or the slave 
+  74:../../libDaisy//src/per/sai.h ****          ** If both are set to slave, no MCLK signal will be used, and it is
+  75:../../libDaisy//src/per/sai.h ****          ** expected that the codec will have its own xtal.
+  76:../../libDaisy//src/per/sai.h ****          */
+  77:../../libDaisy//src/per/sai.h ****         enum class Sync
+  78:../../libDaisy//src/per/sai.h ****         {
+  79:../../libDaisy//src/per/sai.h ****             MASTER,
+  80:../../libDaisy//src/per/sai.h ****             SLAVE,
+  81:../../libDaisy//src/per/sai.h ****         };
+  82:../../libDaisy//src/per/sai.h **** 
+  83:../../libDaisy//src/per/sai.h ****         /** Specifies the direction for each peripheral block. */
+  84:../../libDaisy//src/per/sai.h ****         enum class Direction
+  85:../../libDaisy//src/per/sai.h ****         {
+  86:../../libDaisy//src/per/sai.h ****             TRANSMIT,
+  87:../../libDaisy//src/per/sai.h ****             RECEIVE,
+  88:../../libDaisy//src/per/sai.h ****         };
+  89:../../libDaisy//src/per/sai.h **** 
+  90:../../libDaisy//src/per/sai.h ****         Peripheral periph;
+  91:../../libDaisy//src/per/sai.h ****         struct
+  92:../../libDaisy//src/per/sai.h ****         {
+  93:../../libDaisy//src/per/sai.h ****             dsy_gpio_pin mclk, fs, sck, sa, sb;
+  94:../../libDaisy//src/per/sai.h ****         } pin_config;
+  95:../../libDaisy//src/per/sai.h ****         SampleRate sr;
+  96:../../libDaisy//src/per/sai.h ****         BitDepth   bit_depth;
+  97:../../libDaisy//src/per/sai.h ****         Sync       a_sync, b_sync;
+  98:../../libDaisy//src/per/sai.h ****         Direction  a_dir, b_dir;
+  99:../../libDaisy//src/per/sai.h ****     };
+ 100:../../libDaisy//src/per/sai.h **** 
+ 101:../../libDaisy//src/per/sai.h ****     /** Return values for SAI functions */
+ 102:../../libDaisy//src/per/sai.h ****     enum class Result
+ 103:../../libDaisy//src/per/sai.h ****     {
+ 104:../../libDaisy//src/per/sai.h ****         OK,
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 52
+
+
+ 105:../../libDaisy//src/per/sai.h ****         ERR,
+ 106:../../libDaisy//src/per/sai.h ****     };
+ 107:../../libDaisy//src/per/sai.h **** 
+ 108:../../libDaisy//src/per/sai.h ****     SaiHandle() : pimpl_(nullptr) {}
+ 1177              		.loc 14 108 5 is_stmt 1 view .LVU284
+ 1178              	.LBB383:
+ 1179              	.LBB384:
+ 1180              		.loc 14 108 19 is_stmt 0 view .LVU285
+ 1181 0010 CB63     		str	r3, [r1, #60]
+ 1182              	.LVL65:
+ 1183              		.loc 14 108 19 view .LVU286
+ 1184              	.LBE384:
+ 1185              	.LBE383:
+ 1186              	.LBE382:
+ 1187              	.LBE385:
+ 1188              	.LBE405:
+ 1189              	.LBB406:
+ 1190              	.LBI406:
+  29:../../DaisySP//Source/Filters/onepole.h ****     ~OnePole() {}
+ 1191              		.loc 9 29 5 is_stmt 1 view .LVU287
+  29:../../DaisySP//Source/Filters/onepole.h ****     ~OnePole() {}
+ 1192              		.loc 9 29 5 is_stmt 0 view .LVU288
+ 1193              	.LBE406:
+ 1194              	.LBB407:
+ 1195              	.LBI407:
+  96:../../DaisySP//Source/Effects/chorus.h ****     ~Chorus() {}
+ 1196              		.loc 8 96 5 is_stmt 1 view .LVU289
+  96:../../DaisySP//Source/Effects/chorus.h ****     ~Chorus() {}
+ 1197              		.loc 8 96 5 is_stmt 0 view .LVU290
+ 1198              	.LBE407:
+ 1199              	.LBB408:
+ 1200              	.LBI386:
+ 1201              		.file 15 "../../libDaisy//src/per/gpio.h"
+   1:../../libDaisy//src/per/gpio.h **** #pragma once
+   2:../../libDaisy//src/per/gpio.h **** #ifndef DSY_GPIO_H
+   3:../../libDaisy//src/per/gpio.h **** #define DSY_GPIO_H
+   4:../../libDaisy//src/per/gpio.h **** #include "daisy_core.h"
+   5:../../libDaisy//src/per/gpio.h **** 
+   6:../../libDaisy//src/per/gpio.h **** #ifdef __cplusplus
+   7:../../libDaisy//src/per/gpio.h **** 
+   8:../../libDaisy//src/per/gpio.h **** namespace daisy
+   9:../../libDaisy//src/per/gpio.h **** {
+  10:../../libDaisy//src/per/gpio.h **** /** @brief General Purpose I/O control 
+  11:../../libDaisy//src/per/gpio.h ****  *  @details peripheral control over a single GPIO
+  12:../../libDaisy//src/per/gpio.h ****  *  @ingroup peripheral
+  13:../../libDaisy//src/per/gpio.h ****  *   
+  14:../../libDaisy//src/per/gpio.h ****  *  Button Input (with internal Pullup resistor)
+  15:../../libDaisy//src/per/gpio.h ****  *  @include GPIO_Input.cpp 
+  16:../../libDaisy//src/per/gpio.h ****  * 
+  17:../../libDaisy//src/per/gpio.h ****  *  Output Example (perfect for blinking an LED)
+  18:../../libDaisy//src/per/gpio.h ****  *  @include GPIO_Output.cpp
+  19:../../libDaisy//src/per/gpio.h ****  * 
+  20:../../libDaisy//src/per/gpio.h **** */
+  21:../../libDaisy//src/per/gpio.h **** class GPIO
+  22:../../libDaisy//src/per/gpio.h **** {
+  23:../../libDaisy//src/per/gpio.h ****   public:
+  24:../../libDaisy//src/per/gpio.h ****     /** @brief Mode of operation for the specified GPIO */
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 53
+
+
+  25:../../libDaisy//src/per/gpio.h ****     enum class Mode
+  26:../../libDaisy//src/per/gpio.h ****     {
+  27:../../libDaisy//src/per/gpio.h ****         INPUT,     /**< Input for reading state of pin */
+  28:../../libDaisy//src/per/gpio.h ****         OUTPUT,    /**< Output w/ push-pull configuration */
+  29:../../libDaisy//src/per/gpio.h ****         OUTPUT_OD, /**< Output w/ open-drain configuration */
+  30:../../libDaisy//src/per/gpio.h ****         ANALOG,    /**< Analog for connection to ADC or DAC peripheral */
+  31:../../libDaisy//src/per/gpio.h ****     };
+  32:../../libDaisy//src/per/gpio.h **** 
+  33:../../libDaisy//src/per/gpio.h ****     /** @brief Configures whether an internal Pull up or Pull down resistor is used. 
+  34:../../libDaisy//src/per/gpio.h ****      *  
+  35:../../libDaisy//src/per/gpio.h ****      * Internal Pull up/down resistors are typically 40k ohms, and will be between
+  36:../../libDaisy//src/per/gpio.h ****      * 30k and 50k
+  37:../../libDaisy//src/per/gpio.h ****      * 
+  38:../../libDaisy//src/per/gpio.h ****      * When the Pin is configured in Analog mode, the pull up/down resistors are
+  39:../../libDaisy//src/per/gpio.h ****      * disabled by hardware. 
+  40:../../libDaisy//src/per/gpio.h ****      */
+  41:../../libDaisy//src/per/gpio.h ****     enum class Pull
+  42:../../libDaisy//src/per/gpio.h ****     {
+  43:../../libDaisy//src/per/gpio.h ****         NOPULL,   /**< No pull up resistor */
+  44:../../libDaisy//src/per/gpio.h ****         PULLUP,   /**< Internal pull up enabled */
+  45:../../libDaisy//src/per/gpio.h ****         PULLDOWN, /**< Internal pull down enabled*/
+  46:../../libDaisy//src/per/gpio.h ****     };
+  47:../../libDaisy//src/per/gpio.h **** 
+  48:../../libDaisy//src/per/gpio.h ****     /** @brief Output speed controls the drive strength, and slew rate of the pin */
+  49:../../libDaisy//src/per/gpio.h ****     enum class Speed
+  50:../../libDaisy//src/per/gpio.h ****     {
+  51:../../libDaisy//src/per/gpio.h ****         LOW,
+  52:../../libDaisy//src/per/gpio.h ****         MEDIUM,
+  53:../../libDaisy//src/per/gpio.h ****         HIGH,
+  54:../../libDaisy//src/per/gpio.h ****         VERY_HIGH,
+  55:../../libDaisy//src/per/gpio.h ****     };
+  56:../../libDaisy//src/per/gpio.h **** 
+  57:../../libDaisy//src/per/gpio.h ****     /** @brief Configuration for a given GPIO */
+  58:../../libDaisy//src/per/gpio.h ****     struct Config
+  59:../../libDaisy//src/per/gpio.h ****     {
+  60:../../libDaisy//src/per/gpio.h ****         Pin   pin;
+  61:../../libDaisy//src/per/gpio.h ****         Mode  mode;
+  62:../../libDaisy//src/per/gpio.h ****         Pull  pull;
+  63:../../libDaisy//src/per/gpio.h ****         Speed speed;
+  64:../../libDaisy//src/per/gpio.h **** 
+  65:../../libDaisy//src/per/gpio.h ****         /** Constructor with no arguments will prepare an invalid GPIO set as
+  66:../../libDaisy//src/per/gpio.h ****          *  an input, with no pullup. 
+  67:../../libDaisy//src/per/gpio.h ****          */
+  68:../../libDaisy//src/per/gpio.h ****         Config()
+  69:../../libDaisy//src/per/gpio.h ****         : pin(), mode(Mode::INPUT), pull(Pull::NOPULL), speed(Speed::LOW)
+  70:../../libDaisy//src/per/gpio.h ****         {
+  71:../../libDaisy//src/per/gpio.h ****         }
+  72:../../libDaisy//src/per/gpio.h ****     };
+  73:../../libDaisy//src/per/gpio.h **** 
+  74:../../libDaisy//src/per/gpio.h ****     GPIO() {}
+ 1202              		.loc 15 74 5 is_stmt 1 view .LVU291
+ 1203              	.LBB403:
+ 1204              	.LBB401:
+ 1205              	.LBI388:
+  68:../../libDaisy//src/per/gpio.h ****         : pin(), mode(Mode::INPUT), pull(Pull::NOPULL), speed(Speed::LOW)
+ 1206              		.loc 15 68 9 view .LVU292
+ 1207              	.LBB399:
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 54
+
+
+ 1208              	.LBB397:
+ 1209              	.LBB396:
+ 1210              	.LBI391:
+ 1211              		.loc 12 272 15 view .LVU293
+ 1212              	.LBB395:
+ 1213              	.LBB394:
+ 1214              		.loc 12 272 23 is_stmt 0 view .LVU294
+ 1215 0012 1080     		strh	r0, [r2]	@ movhi
+ 1216              	.LVL66:
+ 1217              		.loc 12 272 23 view .LVU295
+ 1218              	.LBE394:
+ 1219              	.LBE395:
+ 1220              	.LBE396:
+  69:../../libDaisy//src/per/gpio.h ****         {
+ 1221              		.loc 15 69 57 discriminator 1 view .LVU296
+ 1222 0014 D360     		str	r3, [r2, #12]
+ 1223              	.LVL67:
+  69:../../libDaisy//src/per/gpio.h ****         {
+ 1224              		.loc 15 69 57 discriminator 1 view .LVU297
+ 1225              	.LBE397:
+ 1226              	.LBE399:
+ 1227              	.LBE401:
+ 1228              	.LBE403:
+ 1229              	.LBE408:
+ 1230              	.LBB409:
+ 1231              	.LBI409:
+  41:../../libDaisy//src/hid/switch.h ****     ~Switch() {}
+ 1232              		.loc 2 41 5 is_stmt 1 view .LVU298
+  41:../../libDaisy//src/hid/switch.h ****     ~Switch() {}
+ 1233              		.loc 2 41 5 is_stmt 0 view .LVU299
+ 1234              	.LBE409:
+ 1235              	.LBB410:
+ 1236              	.LBB404:
+ 1237              	.LBB402:
+ 1238              	.LBB400:
+ 1239              	.LBB398:
+  69:../../libDaisy//src/per/gpio.h ****         {
+ 1240              		.loc 15 69 37 discriminator 1 view .LVU300
+ 1241 0016 C2E90133 		strd	r3, r3, [r2, #4]
+ 1242              	.LBE398:
+ 1243              	.LBE400:
+ 1244              	.LBE402:
+ 1245              	.LBE404:
+ 1246              	.LBE410:
+ 1247              	.LBE364:
+ 1248              	.LBE363:
+ 1249              		.loc 1 147 1 view .LVU301
+ 1250 001a 7047     		bx	lr
+ 1251              	.L44:
+ 1252              		.align	2
+ 1253              	.L43:
+ 1254 001c 00000000 		.word	hw
+ 1255 0020 00000000 		.word	led
+ 1256              		.cfi_endproc
+ 1257              	.LFE5322:
+ 1259              		.section	.init_array,"aw",%init_array
+ 1260              		.align	2
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 55
+
+
+ 1261 0000 00000000 		.word	_GLOBAL__sub_I_hw(target1)
+ 1262              		.global	footswitch
+ 1263              		.section	.bss.footswitch,"aw",%nobits
+ 1264              		.align	2
+ 1267              	footswitch:
+ 1268 0000 00000000 		.space	16
+ 1268      00000000 
+ 1268      00000000 
+ 1268      00000000 
+ 1269              		.global	bypass
+ 1270              		.section	.data.bypass,"aw"
+ 1273              	bypass:
+ 1274 0000 01       		.byte	1
+ 1275              		.global	led
+ 1276              		.section	.bss.led,"aw",%nobits
+ 1277              		.align	2
+ 1280              	led:
+ 1281 0000 00000000 		.space	20
+ 1281      00000000 
+ 1281      00000000 
+ 1281      00000000 
+ 1281      00000000 
+ 1282              		.global	cutoff
+ 1283              		.section	.data.cutoff,"aw"
+ 1284              		.align	2
+ 1287              	cutoff:
+ 1288 0000 00401C46 		.word	1176256512
+ 1289              		.global	depth
+ 1290              		.section	.data.depth,"aw"
+ 1291              		.align	2
+ 1294              	depth:
+ 1295 0000 9A99993E 		.word	1050253722
+ 1296              		.global	rate
+ 1297              		.section	.data.rate,"aw"
+ 1298              		.align	2
+ 1301              	rate:
+ 1302 0000 CDCC4C3F 		.word	1061997773
+ 1303              		.global	chrous_delayms
+ 1304              		.section	.data.chrous_delayms,"aw"
+ 1305              		.align	2
+ 1308              	chrous_delayms:
+ 1309 0000 00007041 		.word	1097859072
+ 1310              		.global	feedback
+ 1311              		.section	.data.feedback,"aw"
+ 1312              		.align	2
+ 1315              	feedback:
+ 1316 0000 9A99993E 		.word	1050253722
+ 1317              		.global	chorus
+ 1318              		.section	.bss.chorus,"aw",%nobits
+ 1319              		.align	2
+ 1322              	chorus:
+ 1323 0000 00000000 		.space	19292
+ 1323      00000000 
+ 1323      00000000 
+ 1323      00000000 
+ 1323      00000000 
+ 1324              		.global	lpf
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 56
+
+
+ 1325              		.section	.bss.lpf,"aw",%nobits
+ 1326              		.align	2
+ 1329              	lpf:
+ 1330 0000 00000000 		.space	16
+ 1330      00000000 
+ 1330      00000000 
+ 1330      00000000 
+ 1331              		.global	hardClip
+ 1332              		.section	.data.hardClip,"aw"
+ 1335              	hardClip:
+ 1336 0000 01       		.byte	1
+ 1337              		.global	distortionAmount
+ 1338              		.section	.data.distortionAmount,"aw"
+ 1339              		.align	2
+ 1342              	distortionAmount:
+ 1343 0000 0000A040 		.word	1084227584
+ 1344              		.global	hw
+ 1345              		.section	.bss.hw,"aw",%nobits
+ 1346              		.align	2
+ 1349              	hw:
+ 1350 0000 00000000 		.space	64
+ 1350      00000000 
+ 1350      00000000 
+ 1350      00000000 
+ 1350      00000000 
+ 1351              		.text
+ 1352              	.Letext0:
+ 1353              		.file 16 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/machine/_def
+ 1354              		.file 17 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/sys/_stdint.
+ 1355              		.file 18 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/stdint.h"
+ 1356              		.file 19 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/lib/gcc/arm-none-eabi/15.2.1/inclu
+ 1357              		.file 20 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1358              		.file 21 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/b
+ 1359              		.file 22 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1360              		.file 23 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1361              		.file 24 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/t
+ 1362              		.file 25 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/b
+ 1363              		.file 26 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/b
+ 1364              		.file 27 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/d
+ 1365              		.file 28 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1366              		.file 29 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1367              		.file 30 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1368              		.file 31 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1369              		.file 32 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/c
+ 1370              		.file 33 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/b
+ 1371              		.file 34 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/sys/_types.h
+ 1372              		.file 35 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/sys/reent.h"
+ 1373              		.file 36 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/sys/lock.h"
+ 1374              		.file 37 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/math.h"
+ 1375              		.file 38 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/stdlib.h"
+ 1376              		.file 39 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/m
+ 1377              		.file 40 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/s
+ 1378              		.file 41 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/a
+ 1379              		.file 42 "../../libDaisy//src/util/wav_format.h"
+ 1380              		.file 43 "../../libDaisy//src/dev/max11300.h"
+ 1381              		.file 44 "../../libDaisy//src/dev/sdram.h"
+ 1382              		.file 45 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/c++/15.2.1/b
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 57
+
+
+ 1383              		.file 46 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/lib/gcc/arm-none-eabi/15.2.1/inclu
+ 1384              		.file 47 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/stdio.h"
+ 1385              		.file 48 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/string.h"
+ 1386              		.file 49 "../../DaisySP//Source/Control/adenv.h"
+ 1387              		.file 50 "../../DaisySP//Source/Utility/delayline.h"
+ 1388              		.file 51 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/wchar.h"
+ 1389              		.file 52 "C:/Users/Owner/scoop/apps/gcc-arm-none-eabi/15.2.rel1/arm-none-eabi/include/locale.h"
+ 1390              		.file 53 "../../libDaisy//src/dev/sr_595.h"
+ 1391              		.file 54 "<built-in>"
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 58
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 myFirstPedal.cpp
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:20     .text._ZN5daisy6SwitchD2Ev:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:27     .text._ZN5daisy6SwitchD2Ev:00000000 _ZN5daisy6SwitchD2Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:27     .text._ZN5daisy6SwitchD2Ev:00000000 _ZN5daisy6SwitchD1Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:44     .text._ZN5daisy9DaisySeedD2Ev:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:51     .text._ZN5daisy9DaisySeedD2Ev:00000000 _ZN5daisy9DaisySeedD2Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:51     .text._ZN5daisy9DaisySeedD2Ev:00000000 _ZN5daisy9DaisySeedD1Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:94     .text._ZN7daisysp6ChorusD2Ev:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:101    .text._ZN7daisysp6ChorusD2Ev:00000000 _ZN7daisysp6ChorusD2Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:101    .text._ZN7daisysp6ChorusD2Ev:00000000 _ZN7daisysp6ChorusD1Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:118    .text._ZN7daisysp7OnePoleD2Ev:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:125    .text._ZN7daisysp7OnePoleD2Ev:00000000 _ZN7daisysp7OnePoleD2Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:125    .text._ZN7daisysp7OnePoleD2Ev:00000000 _ZN7daisysp7OnePoleD1Ev
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:142    .text._Z12InitalizeADCv:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:149    .text._Z12InitalizeADCv:00000000 _Z12InitalizeADCv
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:242    .text._Z12InitalizeADCv:00000090 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1280   .bss.led:00000000 led
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1267   .bss.footswitch:00000000 footswitch
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1273   .data.bypass:00000000 bypass
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1349   .bss.hw:00000000 hw
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:252    .text.startup.main:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:259    .text.startup.main:00000000 main
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:468    .text.startup.main:000000b0 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1329   .bss.lpf:00000000 lpf
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1322   .bss.chorus:00000000 chorus
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1315   .data.feedback:00000000 feedback
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1308   .data.chrous_delayms:00000000 chrous_delayms
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1294   .data.depth:00000000 depth
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1301   .data.rate:00000000 rate
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1287   .data.cutoff:00000000 cutoff
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:916    .text._Z13AudioCallbackPKPKfPPfj:00000000 _Z13AudioCallbackPKPKfPPfj
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:483    .text._Z10ProcessADCv:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:490    .text._Z10ProcessADCv:00000000 _Z10ProcessADCv
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:888    .text._Z10ProcessADCv:00000104 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:909    .text._Z13AudioCallbackPKPKfPPfj:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1058   .text._Z13AudioCallbackPKPKfPPfj:00000084 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1066   .text.startup._GLOBAL__sub_I_hw:00000000 $t
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1072   .text.startup._GLOBAL__sub_I_hw:00000000 _GLOBAL__sub_I_hw
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1254   .text.startup._GLOBAL__sub_I_hw:0000001c $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1260   .init_array:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1264   .bss.footswitch:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1277   .bss.led:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1284   .data.cutoff:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1291   .data.depth:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1298   .data.rate:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1305   .data.chrous_delayms:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1312   .data.feedback:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1319   .bss.chorus:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1326   .bss.lpf:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1335   .data.hardClip:00000000 hardClip
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1342   .data.distortionAmount:00000000 distortionAmount
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1339   .data.distortionAmount:00000000 $d
+C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s:1346   .bss.hw:00000000 $d
+                           .group:00000000 _ZN5daisy6SwitchD5Ev
+                           .group:00000000 _ZN5daisy9DaisySeedD5Ev
+                           .group:00000000 _ZN7daisysp6ChorusD5Ev
+ARM GAS  C:\Users\Owner\AppData\Local\Temp\ccWl9amd.s 			page 59
+
+
+                           .group:00000000 _ZN7daisysp7OnePoleD5Ev
+
+UNDEFINED SYMBOLS
+_ZN5daisy16AdcChannelConfig10InitSingleE12dsy_gpio_pinNS0_15ConversionSpeedE
+_ZN5daisy4GPIO4InitENS_3PinENS0_4ModeENS0_4PullENS0_5SpeedE
+_ZN5daisy6Switch4InitE12dsy_gpio_pinf
+_ZN5daisy9DaisySeed6SetLedEb
+_ZN5daisy9AdcHandle4InitEPNS_16AdcChannelConfigEjNS0_12OverSamplingE
+_ZN5daisy9AdcHandle5StartEv
+_ZN5daisy9DaisySeed4InitEb
+_ZN5daisy9DaisySeed17SetAudioBlockSizeEj
+_ZN5daisy9DaisySeed18SetAudioSampleRateENS_9SaiHandle6Config10SampleRateE
+_ZN5daisy9DaisySeed15AudioSampleRateEv
+_ZN7daisysp6Chorus4InitEf
+_ZN7daisysp6Chorus11SetFeedbackEf
+_ZN7daisysp6Chorus10SetDelayMsEf
+_ZN7daisysp6Chorus11SetLfoDepthEf
+_ZN7daisysp6Chorus10SetLfoFreqEf
+tanf
+_ZN5daisy9DaisySeed10StartAudioEPFvPKPKfPPfjE
+_ZN5daisy6Switch8DebounceEv
+_ZNK5daisy9AdcHandle8GetFloatEh
+_ZN7daisysp6Chorus7ProcessEf
