@@ -1,0 +1,14 @@
+# KiCad temporary and backup files
+*.bak
+*.bck
+*.rpt
+*.tmp
+*.000
+*.lck
+*.net
+*-backups/
+_autosave-*
+
+# KiCad 6+ job/project/gerber noise (adjust if you intentionally track fab outputs)
+*.kicad_prl
+fp-info-cache
