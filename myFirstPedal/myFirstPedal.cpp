@@ -19,12 +19,12 @@ void InitalizeADC();
 void ProcessADC();
 
 //Hardware specifications
-#define POT1 A11 // was A1
-#define POT2 A1 // was A11
-#define POT3 A8 // was A10
+#define POT1 A1 // was A1
+#define POT2 A1 1// was A11
+#define POT3 A10 // was A10
 // #define POT4 TBD .... // Controls distortion amount
-#define LED D14 // was D8
-#define SWITCH D5 // footswitch was D13
+#define LED D8 // was D8
+#define SWITCH D13 // footswitch was D13
 
 //Controls distortion amount applied to signal
 float distortionAmount = 5.0f;
@@ -65,7 +65,7 @@ void AudioCallback(AudioHandle::InputBuffer in, AudioHandle::OutputBuffer out, s
 			out[0][i] = in[0][i];
 
 		}else{
-			out[0][i] = wet;
+			out[0][i] = (wet * 0.75) + (in[0][i] * 0.25);
 		}
 
 	}
@@ -138,7 +138,7 @@ void ProcessADC(){
 	//For Chorus...
 	rate = fmap(hw.adc.GetFloat(KnobOne), 0.1f, 5.0f, Mapping::EXP);
 	depth = fmap(hw.adc.GetFloat(KnobTwo), 0.0f, 1.0f, Mapping::EXP);
-	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::EXP); //Uncommnet when you get third knob
+	cutoff = fmap(hw.adc.GetFloat(KnobThree), 500.0f, 15000.0f, Mapping::LOG); //Uncommnet when you get third knob
 
 	chorus.SetLfoFreq(rate);
 	chorus.SetLfoDepth(depth);

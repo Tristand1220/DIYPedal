@@ -21,10 +21,10 @@ void ProcessADC();
 //Hardware specifications
 #define POT1 A11 // was A1
 #define POT2 A1 // was A11
-#define POT3 A8 // was A10
+#define POT3 A10 // was A10
 // #define POT4 TBD .... // Controls distortion amount
-#define LED D14 // was D8
-#define SWITCH D5 // footswitch was D13
+#define LED D8 // was D8
+#define SWITCH D13 // footswitch was D13
 
 //Controls distortion amount applied to signal
 float distortionAmount = 5.0f;

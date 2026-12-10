@@ -1,13 +1,13 @@
 (footprint "CUSTOM_POT"
-	(version 20241229)
+	(version 20260206)
 	(generator "pcbnew")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -3 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "d3658330-4bf3-4ac0-adf1-ab128fe70b0d")
+		(uuid "61dc9aba-fb75-4ffa-b4b7-2216340aa995")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 2 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "365c341f-3cbf-4f2f-bc26-d24a64d95ee3")
+		(uuid "40e9f5e5-5528-4703-8348-b01239b7d139")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0e9a4eaa-d6c1-4ede-918d-82cede9dba82")
+		(uuid "620f9960-8ced-48e9-897c-cbebc7cddfd3")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "895df5f8-61c6-48db-996b-09f442f1aa64")
+		(uuid "dc5d577c-867d-4d56-95e4-5f370f549f47")
 		(effects
 			(font
 				(size 1 1)
@@ -54,6 +54,7 @@
 		)
 	)
 	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
 	(fp_rect
 		(start -7 -2)
 		(end 7 2)
@@ -63,18 +64,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "88af34be-8d81-4d66-a765-b64ccb57007c")
-	)
-	(fp_circle
-		(center 0 -16)
-		(end 8.25 -16)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "fd3495c3-0251-4fd4-8653-7cef7376c7cd")
+		(uuid "df61f6e1-8754-4f6b-80bd-e3357c32519b")
 	)
 	(fp_rect
 		(start -7 -2)
@@ -85,13 +75,13 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "20ecfc04-3728-4f10-84a7-28369690a578")
+		(uuid "71e33b22-d661-449e-8b4e-456e5ac193cb")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 4.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "cad2de56-0e2a-46a9-b869-2b812ee1f7e7")
+		(uuid "456d6133-1e2d-41d6-89ef-3e8de30362ac")
 		(effects
 			(font
 				(size 1 1)
@@ -101,27 +91,27 @@
 	)
 	(pad "1" thru_hole circle
 		(at -5 0)
-		(size 2.2 2.2)
-		(drill 1.2)
+		(size 1.7 1.7)
+		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "5eddc8cc-61d2-4258-9bf2-d668950f2494")
+		(uuid "454aeacf-bb5a-481e-b09b-d9ae5b1b5172")
 	)
 	(pad "2" thru_hole circle
 		(at 0 0)
-		(size 2.2 2.2)
-		(drill 1.2)
+		(size 1.7 1.7)
+		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "08d9a969-0b0d-4f78-a178-ba64086669d4")
+		(uuid "25e2efc1-2835-4f66-8d2a-fa2df1afd032")
 	)
 	(pad "3" thru_hole rect
 		(at 5 0)
-		(size 2.2 2.2)
-		(drill 1.2)
+		(size 1.524 1.524)
+		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ed077f28-d94e-4336-ae80-7990be9f0bd4")
+		(uuid "b479439b-970f-4e0b-8d47-2c8ba8fc9395")
 	)
 	(embedded_fonts no)
 )
